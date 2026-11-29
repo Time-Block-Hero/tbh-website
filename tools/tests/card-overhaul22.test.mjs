@@ -44,29 +44,33 @@ const eventUids={
   "033": "dc1d8667-a035-4699-ab8e-a019d9fd8d79",
   "034": "3ab4140d-6887-459b-8d54-18ea2e45b9e9",
   "035": "a8ee2808-a01b-4e0c-9b93-cd9f7c27ee59",
-  "037": "dda7b0e4-5a5f-47b0-b6a0-18ca7f743b21"
+  "036": "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8",
+  "037": "dda7b0e4-5a5f-47b0-b6a0-18ca7f743b21",
+  "038": "68881020-17bf-4286-b3eb-3afe80faf51b",
+  "039": "01b84584-821b-40e5-8eb2-bd317d420c11",
+  "040": "e3136c1c-f8f7-4839-aff0-46bed6ff4a3b"
 };
 const nodes=x=>x&&typeof x==='object'?[x,...Object.values(x).flatMap(nodes)]:[];
 const values=(id,kind)=>nodes(byUid.get(id).execution).filter(n=>n.call?.name==='EffectValue'&&n.call.metadata.kind===kind).map(n=>n.call.args[0]);
 const applies=(id,pkg)=>nodes(byUid.get(id).execution).filter(n=>n.apply?.package===pkg).map(n=>n.apply.args);
 const author=()=>toAuthoringDocument(source,{contentId:'test',contentVersion:'overhaul22'});
 
-test('approved identity inventory and bound selection admit exactly 52 originals, 51 upgrades and 36 events',()=>{
- assert.equal(source.cards.length,242);
+test('approved identity inventory and bound selection admit exactly 56 originals, 55 upgrades and 40 events',()=>{
+ assert.equal(source.cards.length,253);
  const bridgeBytes=read('data/card-identity-migration.json');
  validateSourceRevision(read('data/card-design-source-revision.json'),bridgeBytes,JSON.parse(bridgeBytes),source);
- assert.equal(selected.cards.length,139);
- assert.deepEqual(selected.cards.map(c=>c.uid).sort(),JSON.parse(read('tools/tests/fixtures/issue167-playtest139-uids.json')));
+ assert.equal(selected.cards.length,151);
+ assert.deepEqual(selected.cards.map(c=>c.uid).sort(),JSON.parse(read('tools/tests/fixtures/issue167-playtest151-uids.json')));
  assert.deepEqual(selected.cards.filter(c=>c.cardType==='Event').map(c=>c.uid).sort(),Object.values(eventUids).sort());
  const originals=new Map(source.cards.map(c=>[c.uid,c]));
  for(const c of source.cards){
   const ready=(originals.get(c.upgradeOfUid)||c).playtestReady;
   assert.equal(byUid.has(c.uid),ready,c.uid);
  }
- assert.equal(selected.cards.filter(c=>c.upgradeOfUid).length,51);
- assert.equal(selected.cards.filter(c=>c.cardType==='Event').length,36);
- assert.equal(selected.cards.filter(c=>!c.upgradeOfUid&&c.cardType!=='Event').length,52);
- assert.equal(selected.cards.filter(c=>c.collectable&&c.classId==='Neutral').length,42);
+ assert.equal(selected.cards.filter(c=>c.upgradeOfUid).length,55);
+ assert.equal(selected.cards.filter(c=>c.cardType==='Event').length,40);
+ assert.equal(selected.cards.filter(c=>!c.upgradeOfUid&&c.cardType!=='Event').length,56);
+ assert.equal(selected.cards.filter(c=>c.collectable&&c.classId==='Neutral').length,45);
  assert.equal(selected.cards.filter(c=>c.collectionKind==='Hero').length,4);
 });
 
@@ -101,10 +105,10 @@ test('schema22 upgrade links, hero exclusions, disruption exclusion and costless
  for(const id of ['85fa412a-ca02-420f-8d4a-1f5f6b4cc56c','032a44b1-bc3c-474a-b326-c6e4681e6f55'])assert.equal(cards.find(c=>c.uid===id).selfCellSupport,1);
  const fire=cards.find(c=>c.uid==='11c4a471-c45c-4055-b1a7-a335f6833976');assert.equal(fire.canTriple,false);assert.equal(fire.tripleUpgradeUid,null);
  const dog=cards.find(c=>c.uid==='c1032302-69f7-45be-8b84-43e574c8aad5');assert.deepEqual(dog.arrows,['E']);assert.deepEqual(dog.arrowRules,[]);
- assert.deepEqual(cards.filter(c=>c.eventUnique).map(c=>c.uid).sort(),['d9c97499-7382-49de-b277-80633c541fbb','193040b4-77e0-410b-b19e-4d06f280784a'].sort());
+ assert.deepEqual(cards.filter(c=>c.eventUnique).map(c=>c.uid).sort(),['d9c97499-7382-49de-b277-80633c541fbb','193040b4-77e0-410b-b19e-4d06f280784a','e3136c1c-f8f7-4839-aff0-46bed6ff4a3b'].sort());
 });
 test('reviewed balance changes alter actual Plan amounts and quotas, not only review hashes',()=>{
- for(const [id,kind,n]of[['df060f7e-59a2-4f3b-8a60-572fbed47dec','Damage',3],['fe9569d6-b84c-4fe5-bcd4-03054d21ded5','Attribute',1],['15ce0bd0-83ad-413b-9cc1-829390efaef4','Heal',3],['619301f9-72b0-4f86-a36c-e55046d138f5','Armor',5],['df4f769d-486c-4233-a0ca-f1827c7521c4','Heal',3],['2fe2a799-7add-4d00-bc41-b3c61792e7c4','Heal',6],['bb527e34-62c6-4fa5-abaf-83be062a01c1','Damage',8],['793190df-3f0c-47d3-ba3d-d918f11badd8','Star',12]]){
+ for(const [id,kind,n]of[['df060f7e-59a2-4f3b-8a60-572fbed47dec','Damage',1],['fe9569d6-b84c-4fe5-bcd4-03054d21ded5','Attribute',1],['15ce0bd0-83ad-413b-9cc1-829390efaef4','Heal',3],['619301f9-72b0-4f86-a36c-e55046d138f5','Armor',5],['df4f769d-486c-4233-a0ca-f1827c7521c4','Heal',3],['2fe2a799-7add-4d00-bc41-b3c61792e7c4','Heal',6],['bb527e34-62c6-4fa5-abaf-83be062a01c1','Damage',8],['793190df-3f0c-47d3-ba3d-d918f11badd8','Star',9]]){
   const found=values(id,kind);assert.ok(found.length,id);assert.ok(found.every(v=>v===n),id);
  }
  for(const [id,n]of[['3b4ba62f-c700-4411-8c51-a901df1cb57c',1],['fca9f475-1780-48a6-842e-78f7c8b0efaf',2]])assert.ok(nodes(byUid.get(id).execution).filter(n=>n.select?.saveAs==='grids').every(node=>node.select.policy.max===n));
@@ -117,6 +121,12 @@ test('reviewed balance changes alter actual Plan amounts and quotas, not only re
  for(const id of ['fe9569d6-b84c-4fe5-bcd4-03054d21ded5','225d6de7-b416-479c-9268-e36699168649'])assert.deepEqual(applies(id,'ModifierBatch')[0].items.map(i=>i.stat),['Attack','Move','Health']);
 });
 test('cargo grants refresh instead of slots, scanner produces correct form, fruit restores allowance',()=>{
+ for(const uid of ['d289c150-36c5-4e96-8f5d-97bc2c81a2ad','a3963260-514a-4ea9-a5a9-65fb307d6b2f']){
+  const e=byUid.get(uid).execution;assert.equal(e.plans.length,1);
+  const selection=e.plans[0].steps[0].select;assert.equal(selection.scope.query,'TerritoryGrids');assert.equal(selection.policy.max,3);
+  assert.ok(selection.scope.filters.some(f=>f.field==='isEmpty'&&f.value===true));
+  assert.equal(e.continuousEffects[0].contributions[0].triggeredEffect.preparationPlanRef,undefined);
+ }
  for(const [id,n]of[['774620fa-d879-4c02-8c43-bde70f4c2bb3',1],['0bd5e5be-fb41-48b4-80a0-f839e50afcad',2]]){
   assert.deepEqual(applies(id,'ShopService'),[{operation:'GrantRefresh',amount:n}]);
   assert.ok(!nodes(byUid.get(id).execution).some(n=>n.type==='ShopSlot'));
@@ -130,8 +140,8 @@ test('cargo grants refresh instead of slots, scanner produces correct form, frui
 });
 test('event plans preserve discount scopes, FIFO filters, permanent growth and once-arrow configuration',()=>{
  for(const [id,op]of[['005','DiscountCurrent'],['006','DiscountCurrent'],['007','DiscountRound'],['021','FreeNextRefresh']])assert.equal(applies(eventUids[id],'ShopService')[0].operation,op);
- assert.equal(applies('2dc5bf17-996e-4b08-b2ce-ee1b293f4f62','ShopService')[0].costLessThan,3);
- assert.equal(applies('d51e55e0-9165-4007-b4ff-ba0f2ef9c219','ShopService')[0].costGreaterThan,5);
+ assert.equal(applies('2dc5bf17-996e-4b08-b2ce-ee1b293f4f62','ShopService')[0].costLessThan,5);
+ assert.equal(applies('d51e55e0-9165-4007-b4ff-ba0f2ef9c219','ShopService')[0].costGreaterThan,4);
  const arrow=applies('f68f43ba-287a-4062-8bab-2aac6bc2a777','AddModifier')[0];assert.equal(arrow.arrowKind,'Consumable');assert.equal(arrow.lifetime.type,'CardPermanent');
  assert.equal(applies('c9c59ee2-4230-40c6-9a59-0f23ed62a698','AddModifier').length,2);
  assert.equal(applies('ad8238ae-fe70-4526-a978-f0907f933d34','AddModifier')[0].rule,'RequiredPlacementArrowCount');
@@ -144,6 +154,11 @@ test('synthesis forms reference ordinary products and have independently owned e
   const form=applies(id,'FormShift')[0];assert.equal(form.toCard,byUid.get(target).uid);assert.equal(form.permanence,'Permanent');
  }
  assert.deepEqual(byUid.get('27518a43-d84a-4853-a6aa-b6c310e5726f').execution.properties.upgradeToCardIds,[byUid.get('c6b00125-47ad-438e-b1b5-721fce7ccf49').uid,byUid.get('a212685b-0c59-46bb-85bb-bf7e43d2b3c2').uid]);
+ for(const [uid,target] of [['55107dce-7e80-46bf-89b9-a339eb051f7d','5f1f657c-8ccf-4296-bfbf-7be64aa4c2be'],['785a20ae-1c6f-4876-8bf2-7df3d436645a','9e4b95f3-d09c-4577-a05d-b8e5612d2d5e'],['cfc5ed14-7af3-43f6-b5f2-c9fa71782e8d','f5a7b77c-f3b4-4bf5-8566-26687e299bac']]){
+  assert.deepEqual(applies(uid,'FormShift'),[{target:'Source',toCard:target,permanence:'Permanent'}]);
+  assert.equal(byUid.get(uid).execution.continuousEffects[0].contributions[0].triggeredEffect.trigger.eventKind,'CardSynthesized');
+ }
+ assert.deepEqual(byUid.get('657e3271-851f-4bc5-bffa-602f92c2de49').execution.keywordTags,['Retain']);
  const ids=selected.cards.flatMap(c=>c.execution.plans.map(p=>p.planId));assert.equal(ids.length,new Set(ids).size);
 });
 
@@ -208,8 +223,8 @@ test('November miner rewards obtain star-stone cards in discard instead of immed
 
 test('confirmed pool events, direct upgrade and fruit effect restrictions export executable definitions',()=>{
  for(const [uid,minCost,maxCost,count] of [
-  ['73a6604d-68d6-4e08-b0a1-4357cf8e3e02',0,2,1],['dc1d8667-a035-4699-ab8e-a019d9fd8d79',3,5,1],
-  ['3ab4140d-6887-459b-8d54-18ea2e45b9e9',6,8,1],['a8ee2808-a01b-4e0c-9b93-cd9f7c27ee59',7,10,2]]){
+  ['73a6604d-68d6-4e08-b0a1-4357cf8e3e02',2,4,1],['dc1d8667-a035-4699-ab8e-a019d9fd8d79',5,7,1],
+  ['3ab4140d-6887-459b-8d54-18ea2e45b9e9',8,10,1],['a8ee2808-a01b-4e0c-9b93-cd9f7c27ee59',10,10,2]]){
    assert.deepEqual(applies(uid,'GainRandomCardFromPool'),[{minCost,maxCost,count}]);
  }
  for(const [uid,minTier,maxTier] of [['d3134867-6906-454c-b930-2dcfeda22aa4',1,2],['c21e1ae3-9056-4cfd-aff2-930801e59923',2,3]]){

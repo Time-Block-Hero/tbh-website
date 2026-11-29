@@ -582,7 +582,7 @@
       "costResource": "Star",
       "costAmount": 4,
       "durability": 0,
-      "rulesText": "入场：[快速] 获得4星能。",
+      "rulesText": "入场：[快速] 获得3星能。",
       "arrows": [
         "W"
       ],
@@ -597,7 +597,7 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "b2a6fd73fbad9451e3a8b90e4f0a107ba396703e6afa58d5be650db1badc98c5",
+        "reviewedDesignHash": "dc5d2dc6508925106ea1e456316faf3e2cac8020b38c37e9a22b9b43785cc025",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -661,7 +661,7 @@
                       "call": {
                         "name": "EffectValue",
                         "args": [
-                          4
+                          3
                         ],
                         "metadata": {
                           "kind": "Star"
@@ -675,7 +675,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "入场：[快速] 获得4星能。",
+              "rawRulesText": "入场：[快速] 获得3星能。",
               "sourceClauseIds": [
                 "clause-01"
               ]
@@ -863,7 +863,7 @@
       "costResource": "Star",
       "costAmount": 7,
       "durability": 0,
-      "rulesText": "入场：[快速] 获得7星能。",
+      "rulesText": "入场：[快速] 获得6星能。",
       "arrows": [
         "W"
       ],
@@ -878,7 +878,7 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "4a07a756f1e8d15e73f5463417cb7d65962a2114fc4282f59d41dc54d14e9239",
+        "reviewedDesignHash": "69550bc64e4c44b04a01bc4a035d49a549bfd3d8b989d4772c7422d59b123965",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -942,7 +942,7 @@
                       "call": {
                         "name": "EffectValue",
                         "args": [
-                          7
+                          6
                         ],
                         "metadata": {
                           "kind": "Star"
@@ -956,7 +956,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "入场：[快速] 获得7星能。",
+              "rawRulesText": "入场：[快速] 获得6星能。",
               "sourceClauseIds": [
                 "clause-01"
               ]
@@ -978,7 +978,7 @@
       "costResource": "Star",
       "costAmount": 7,
       "durability": 0,
-      "rulesText": "入场：[快速] 获得12星能。",
+      "rulesText": "入场：[快速] 获得9星能。",
       "arrows": [
         "W"
       ],
@@ -992,7 +992,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "e92c2b568dc4df06980b04a6eb469a202caa093845189f48245e77e25f1d6cb3",
+        "reviewedDesignHash": "fb5d40e67e9073ff146d953ad4d0fe45c34300d3f5d2ef740937b0eba781a124",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -1056,7 +1056,7 @@
                       "call": {
                         "name": "EffectValue",
                         "args": [
-                          12
+                          9
                         ],
                         "metadata": {
                           "kind": "Star"
@@ -1070,7 +1070,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "入场：[快速] 获得12星能。",
+              "rawRulesText": "入场：[快速] 获得9星能。",
               "sourceClauseIds": [
                 "clause-01"
               ]
@@ -1309,7 +1309,7 @@
       "costResource": "Star",
       "costAmount": 0,
       "durability": 0,
-      "rulesText": "入场：选择一个方向，以该方向上第一个随从为目标，对其造成2点伤害。",
+      "rulesText": "合成此卡时：将其永久变形为强力穿甲弹的普通版。",
       "arrows": [
         "S"
       ],
@@ -1323,29 +1323,30 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "a11ae6cdac8d58158ebc3e2357e91cc89490dacd073e7c5d08b2e7d28d1dc789",
+        "reviewedDesignHash": "45ca4c278d38010013f8257a8f7491c4a199a9c161da0ccc92206a9de1406e16",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
           "upgradeToCardId": null,
-          "upgradeToCardIds": [],
+          "upgradeToCardIds": [
+            "5f1f657c-8ccf-4296-bfbf-7be64aa4c2be"
+          ],
           "placeCost": null,
           "arrowRules": [],
           "quantitizedCardTags": [],
           "continuousEffectRefs": [
-            "55107dce-7e80-46bf-89b9-a339eb051f7d:entry"
+            "55107dce-7e80-46bf-89b9-a339eb051f7d:synthesized"
           ],
           "grantableContinuousEffectRefs": [],
-          "abilityRefs": [],
-          "textValueBindings": []
+          "abilityRefs": []
         },
         "keywordTags": [],
         "arrowMode": "Permanent",
         "abilities": [],
         "continuousEffects": [
           {
-            "id": "55107dce-7e80-46bf-89b9-a339eb051f7d:entry",
-            "lifetime": "WhileHostInBattlefield",
+            "id": "55107dce-7e80-46bf-89b9-a339eb051f7d:synthesized",
+            "lifetime": "WhileHostExists",
             "activeCondition": {
               "type": "Always"
             },
@@ -1356,20 +1357,18 @@
             "contributions": [
               {
                 "type": "TriggeredEffect",
-                "contributionId": "55107dce-7e80-46bf-89b9-a339eb051f7d:entry:contribution",
+                "contributionId": "55107dce-7e80-46bf-89b9-a339eb051f7d:synthesized:contribution",
                 "triggeredEffect": {
-                  "id": "55107dce-7e80-46bf-89b9-a339eb051f7d:entry:trigger",
+                  "id": "55107dce-7e80-46bf-89b9-a339eb051f7d:synthesized:trigger",
                   "trigger": {
                     "type": "Passive",
-                    "eventKind": "CardPlaced",
+                    "eventKind": "CardSynthesized",
                     "subject": "Self",
                     "listenScope": "Self",
                     "priority": 0,
                     "filters": []
                   },
-                  "bodyPlanRef": "55107dce-7e80-46bf-89b9-a339eb051f7d:entry:body",
-                  "executionTiming": "Slow",
-                  "preparationPlanRef": "55107dce-7e80-46bf-89b9-a339eb051f7d:entry:prepare"
+                  "bodyPlanRef": "55107dce-7e80-46bf-89b9-a339eb051f7d:synthesized:body"
                 }
               }
             ]
@@ -1378,123 +1377,22 @@
         "plans": [
           {
             "planVersion": 1,
-            "planId": "55107dce-7e80-46bf-89b9-a339eb051f7d:entry:body",
+            "planId": "55107dce-7e80-46bf-89b9-a339eb051f7d:synthesized:body",
             "steps": [
               {
-                "elementId": "choose-target",
-                "select": {
-                  "saveAs": "target",
-                  "valueType": "Entity",
-                  "scope": {
-                    "query": "FirstMinionOnRay",
-                    "origin": "$origin",
-                    "filters": [
-                      {
-                        "field": "cardType",
-                        "op": "Equals",
-                        "value": "Minion"
-                      }
-                    ],
-                    "direction": "$ray"
-                  },
-                  "policy": {
-                    "kind": "All",
-                    "min": 0,
-                    "max": 1,
-                    "canCancel": false
-                  },
-                  "promptRole": "Controller",
-                  "cancelPolicy": "Continue"
-                }
-              },
-              {
-                "elementId": "damage-first-hit",
-                "forEach": {
-                  "values": {
-                    "var": "target"
-                  },
-                  "as": "hit",
-                  "body": [
-                    {
-                      "elementId": "damage-selected",
-                      "apply": {
-                        "package": "Damage",
-                        "args": {
-                          "target": "$hit",
-                          "amount": {
-                            "call": {
-                              "name": "EffectValue",
-                              "args": [
-                                2
-                              ],
-                              "metadata": {
-                                "kind": "Damage"
-                              }
-                            }
-                          },
-                          "damageType": "Spell"
-                        }
-                      }
-                    }
-                  ]
-                }
-              }
-            ],
-            "annotations": {
-              "rawRulesText": "入场：选择一个方向，以该方向上第一个随从为目标，对其造成2点伤害。",
-              "sourceClauseIds": [
-                "clause-01"
-              ],
-              "inputs": [
-                "origin",
-                "ray"
-              ]
-            }
-          },
-          {
-            "planVersion": 1,
-            "planId": "55107dce-7e80-46bf-89b9-a339eb051f7d:entry:prepare",
-            "steps": [
-              {
-                "elementId": "freeze-ray-origin",
-                "let": {
-                  "saveAs": "origin",
-                  "value": {
-                    "call": {
-                      "name": "SourceGrid",
-                      "args": []
-                    }
+                "elementId": "formshift",
+                "apply": {
+                  "package": "FormShift",
+                  "args": {
+                    "target": "Source",
+                    "toCard": "5f1f657c-8ccf-4296-bfbf-7be64aa4c2be",
+                    "permanence": "Permanent"
                   }
                 }
-              },
-              {
-                "elementId": "choose-ray",
-                "select": {
-                  "saveAs": "ray",
-                  "valueType": "Direction",
-                  "scope": {
-                    "query": "RayDirections",
-                    "origin": "$origin",
-                    "allowEmpty": true
-                  },
-                  "policy": {
-                    "kind": "PlayerSelect",
-                    "min": 1,
-                    "max": 1,
-                    "canCancel": false
-                  },
-                  "promptRole": "Controller",
-                  "cancelPolicy": "Continue"
-                }
               }
             ],
             "annotations": {
-              "semanticRole": "ActivationPreparation",
-              "exports": [
-                "origin",
-                "ray"
-              ],
-              "rawRulesText": "入场：选择一个方向，以该方向上第一个随从为目标，对其造成2点伤害。"
+              "rawRulesText": "合成此卡时：将其永久变形为强力穿甲弹的普通版。"
             }
           }
         ]
@@ -1667,7 +1565,7 @@
       "costResource": "Star",
       "costAmount": 0,
       "durability": 0,
-      "rulesText": "入场：[快速] 令一个单位获得2护甲。",
+      "rulesText": "合成此卡时：将其永久变形为领域防护罩的普通版。",
       "arrows": [
         "E"
       ],
@@ -1681,17 +1579,19 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "1d8837ea77386753721e4cef2767146e558ccea8a86e355ef2c228702d6d4e9b",
+        "reviewedDesignHash": "0b0c3f25251ac942d06e3deb0e649ae1248a547a22a5a28cd198eb516fd331a9",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
           "upgradeToCardId": null,
-          "upgradeToCardIds": [],
+          "upgradeToCardIds": [
+            "9e4b95f3-d09c-4577-a05d-b8e5612d2d5e"
+          ],
           "placeCost": null,
           "arrowRules": [],
           "quantitizedCardTags": [],
           "continuousEffectRefs": [
-            "785a20ae-1c6f-4876-8bf2-7df3d436645a:entry"
+            "785a20ae-1c6f-4876-8bf2-7df3d436645a:synthesized"
           ],
           "grantableContinuousEffectRefs": [],
           "abilityRefs": []
@@ -1701,8 +1601,8 @@
         "abilities": [],
         "continuousEffects": [
           {
-            "id": "785a20ae-1c6f-4876-8bf2-7df3d436645a:entry",
-            "lifetime": "WhileHostInBattlefield",
+            "id": "785a20ae-1c6f-4876-8bf2-7df3d436645a:synthesized",
+            "lifetime": "WhileHostExists",
             "activeCondition": {
               "type": "Always"
             },
@@ -1713,21 +1613,18 @@
             "contributions": [
               {
                 "type": "TriggeredEffect",
-                "contributionId": "785a20ae-1c6f-4876-8bf2-7df3d436645a:entry:contribution",
+                "contributionId": "785a20ae-1c6f-4876-8bf2-7df3d436645a:synthesized:contribution",
                 "triggeredEffect": {
-                  "id": "785a20ae-1c6f-4876-8bf2-7df3d436645a:entry:trigger",
+                  "id": "785a20ae-1c6f-4876-8bf2-7df3d436645a:synthesized:trigger",
                   "trigger": {
                     "type": "Passive",
-                    "eventKind": "CardPlaced",
+                    "eventKind": "CardSynthesized",
                     "subject": "Self",
                     "listenScope": "Self",
-                    "controllerRole": "Subject",
                     "priority": 0,
                     "filters": []
                   },
-                  "bodyPlanRef": "785a20ae-1c6f-4876-8bf2-7df3d436645a:entry:body",
-                  "preparationPlanRef": "785a20ae-1c6f-4876-8bf2-7df3d436645a:entry:prepare",
-                  "executionTiming": "Quick"
+                  "bodyPlanRef": "785a20ae-1c6f-4876-8bf2-7df3d436645a:synthesized:body"
                 }
               }
             ]
@@ -1736,72 +1633,22 @@
         "plans": [
           {
             "planVersion": 1,
-            "planId": "785a20ae-1c6f-4876-8bf2-7df3d436645a:entry:body",
+            "planId": "785a20ae-1c6f-4876-8bf2-7df3d436645a:synthesized:body",
             "steps": [
               {
-                "elementId": "grant-armor",
+                "elementId": "formshift",
                 "apply": {
-                  "package": "ModifyUnitAttribute",
+                  "package": "FormShift",
                   "args": {
-                    "target": "$target",
-                    "attribute": "Armor",
-                    "operation": "Add",
-                    "amount": {
-                      "call": {
-                        "name": "EffectValue",
-                        "args": [
-                          2
-                        ],
-                        "metadata": {
-                          "kind": "Armor"
-                        }
-                      }
-                    }
+                    "target": "Source",
+                    "toCard": "9e4b95f3-d09c-4577-a05d-b8e5612d2d5e",
+                    "permanence": "Permanent"
                   }
                 }
               }
             ],
             "annotations": {
-              "rawRulesText": "入场：[快速] 令一个单位获得2护甲。",
-              "inputs": [
-                "target"
-              ]
-            }
-          },
-          {
-            "planVersion": 1,
-            "planId": "785a20ae-1c6f-4876-8bf2-7df3d436645a:entry:prepare",
-            "steps": [
-              {
-                "elementId": "select-target",
-                "select": {
-                  "saveAs": "target",
-                  "valueType": "Entity",
-                  "scope": {
-                    "query": "BattlefieldEntities",
-                    "filters": [
-                      {
-                        "field": "cardType",
-                        "op": "Equals",
-                        "value": "Minion"
-                      }
-                    ]
-                  },
-                  "policy": {
-                    "kind": "PlayerSelect",
-                    "min": 1,
-                    "max": 1,
-                    "canCancel": false
-                  }
-                }
-              }
-            ],
-            "annotations": {
-              "semanticRole": "ActivationPreparation",
-              "exports": [
-                "target"
-              ],
-              "rawRulesText": "入场：[快速] 令一个单位获得2护甲。"
+              "rawRulesText": "合成此卡时：将其永久变形为领域防护罩的普通版。"
             }
           }
         ]
@@ -1834,14 +1681,14 @@
       "health": 6,
       "movement": 3,
       "tribes": [
-        "人类"
+        "军队"
       ],
       "uid": "dd21e939-7227-4e9e-87ef-e020d66c80ca",
       "parentUid": null,
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "647713e4c8c7b4660c45b8801642605d94b5131289baa3243e18c98bed3d2199",
+        "reviewedDesignHash": "3a0c04af726c35c5222ff4bced9c421bde8314b31d4b7cbaa06a26f99761dec6",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -2008,14 +1855,14 @@
       "health": 10,
       "movement": 4,
       "tribes": [
-        "人类"
+        "军队"
       ],
       "uid": "c740ca57-412c-4a8a-b9bb-5a051a27f4de",
       "parentUid": null,
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "5675cf4c5b5a00700ffbf6a922a2edd48599dbf008ee73c9b88cbd7be159016b",
+        "reviewedDesignHash": "b1d83cad40fa5ae22affc1d53e2441e822f15c27a9ba28b64cdd5eee0ddf348b",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -4353,7 +4200,7 @@
       "costAmount": 2,
       "attack": 2,
       "health": 3,
-      "movement": 4,
+      "movement": 5,
       "durability": 0,
       "rulesText": "[冲撞移动]",
       "arrows": [],
@@ -4371,7 +4218,7 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "d35d6d977f3493692f9c34ac99a8672ab4c134dc019666c585b6420b6e322ce0",
+        "reviewedDesignHash": "8b82b3740210af16ccb854dfbafae56b596ce2d7d3f9dd3b181c0f2dc1ab838a",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -4431,7 +4278,7 @@
       "costAmount": 2,
       "attack": 3,
       "health": 4,
-      "movement": 8,
+      "movement": 10,
       "durability": 0,
       "rulesText": "[冲撞移动]",
       "arrows": [],
@@ -4448,7 +4295,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "695ee65bddc9f701380dd57deca4ef38eefd1f9e29da1bab3fd1180f8c16b212",
+        "reviewedDesignHash": "8c8785bb5c4784bd758792e69f6689ffe846ad24894dd933ed32a92162065fba",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -4783,8 +4630,7 @@
                     "filters": []
                   },
                   "bodyPlanRef": "d289c150-36c5-4e96-8f5d-97bc2c81a2ad:entry:body",
-                  "executionTiming": "Slow",
-                  "preparationPlanRef": "d289c150-36c5-4e96-8f5d-97bc2c81a2ad:entry:prepare"
+                  "executionTiming": "Slow"
                 }
               }
             ]
@@ -4795,6 +4641,30 @@
             "planVersion": 1,
             "planId": "d289c150-36c5-4e96-8f5d-97bc2c81a2ad:entry:body",
             "steps": [
+              {
+                "elementId": "select-empty-territory",
+                "select": {
+                  "saveAs": "destinations",
+                  "valueType": "Grid",
+                  "scope": {
+                    "query": "TerritoryGrids",
+                    "relation": "Friendly",
+                    "filters": [
+                      {
+                        "field": "isEmpty",
+                        "op": "Equals",
+                        "value": true
+                      }
+                    ]
+                  },
+                  "policy": {
+                    "kind": "RandomSelect",
+                    "min": 0,
+                    "max": 3,
+                    "canCancel": false
+                  }
+                }
+              },
               {
                 "elementId": "generate-each",
                 "forEach": {
@@ -4858,49 +4728,6 @@
               "rawRulesText": "入场：在你的领土内随机生成三个「遗失的智慧」。",
               "sourceClauseIds": [
                 "clause-01"
-              ],
-              "inputs": [
-                "destinations"
-              ]
-            }
-          },
-          {
-            "planVersion": 1,
-            "planId": "d289c150-36c5-4e96-8f5d-97bc2c81a2ad:entry:prepare",
-            "steps": [
-              {
-                "elementId": "select-empty-territory",
-                "select": {
-                  "saveAs": "destinations",
-                  "valueType": "Grid",
-                  "scope": {
-                    "query": "TerritoryGrids",
-                    "relation": "Friendly",
-                    "filters": [
-                      {
-                        "field": "isEmpty",
-                        "op": "Equals",
-                        "value": true
-                      }
-                    ]
-                  },
-                  "policy": {
-                    "kind": "RandomSelect",
-                    "min": 0,
-                    "max": 3,
-                    "canCancel": false
-                  }
-                }
-              }
-            ],
-            "annotations": {
-              "rawRulesText": "入场：在你的领土内随机生成三个「遗失的智慧」。",
-              "sourceClauseIds": [
-                "clause-01"
-              ],
-              "semanticRole": "ActivationPreparation",
-              "exports": [
-                "destinations"
               ]
             }
           }
@@ -4978,8 +4805,7 @@
                     "filters": []
                   },
                   "bodyPlanRef": "a3963260-514a-4ea9-a5a9-65fb307d6b2f:entry:body",
-                  "executionTiming": "Slow",
-                  "preparationPlanRef": "a3963260-514a-4ea9-a5a9-65fb307d6b2f:entry:prepare"
+                  "executionTiming": "Slow"
                 }
               }
             ]
@@ -4990,6 +4816,30 @@
             "planVersion": 1,
             "planId": "a3963260-514a-4ea9-a5a9-65fb307d6b2f:entry:body",
             "steps": [
+              {
+                "elementId": "select-empty-territory",
+                "select": {
+                  "saveAs": "destinations",
+                  "valueType": "Grid",
+                  "scope": {
+                    "query": "TerritoryGrids",
+                    "relation": "Friendly",
+                    "filters": [
+                      {
+                        "field": "isEmpty",
+                        "op": "Equals",
+                        "value": true
+                      }
+                    ]
+                  },
+                  "policy": {
+                    "kind": "RandomSelect",
+                    "min": 0,
+                    "max": 3,
+                    "canCancel": false
+                  }
+                }
+              },
               {
                 "elementId": "generate-each",
                 "forEach": {
@@ -5053,49 +4903,6 @@
               "rawRulesText": "入场：在你的领土内随机生成三个升级版「遗失的智慧」。",
               "sourceClauseIds": [
                 "clause-01"
-              ],
-              "inputs": [
-                "destinations"
-              ]
-            }
-          },
-          {
-            "planVersion": 1,
-            "planId": "a3963260-514a-4ea9-a5a9-65fb307d6b2f:entry:prepare",
-            "steps": [
-              {
-                "elementId": "select-empty-territory",
-                "select": {
-                  "saveAs": "destinations",
-                  "valueType": "Grid",
-                  "scope": {
-                    "query": "TerritoryGrids",
-                    "relation": "Friendly",
-                    "filters": [
-                      {
-                        "field": "isEmpty",
-                        "op": "Equals",
-                        "value": true
-                      }
-                    ]
-                  },
-                  "policy": {
-                    "kind": "RandomSelect",
-                    "min": 0,
-                    "max": 3,
-                    "canCancel": false
-                  }
-                }
-              }
-            ],
-            "annotations": {
-              "rawRulesText": "入场：在你的领土内随机生成三个升级版「遗失的智慧」。",
-              "sourceClauseIds": [
-                "clause-01"
-              ],
-              "semanticRole": "ActivationPreparation",
-              "exports": [
-                "destinations"
               ]
             }
           }
@@ -5330,7 +5137,7 @@
       "rarity": "Rare",
       "collectable": true,
       "costResource": "Star",
-      "costAmount": 4,
+      "costAmount": 3,
       "attack": 1,
       "health": 3,
       "movement": 1,
@@ -5351,7 +5158,7 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "9d0bfe16180a53afcf4b0ae9810444a4372e00a6715c8c5372daa8145fe39d7c",
+        "reviewedDesignHash": "67fcc8f9cc381cd1ffa2d23dff52c4aa14efc02269d80ab01e7b3bcc86ef7ba5",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -5430,7 +5237,7 @@
       "rarity": "Rare",
       "collectable": false,
       "costResource": "Star",
-      "costAmount": 4,
+      "costAmount": 3,
       "attack": 1,
       "health": 5,
       "movement": 1,
@@ -5450,7 +5257,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "ef5d6e12741292ce380a29afbc99554983d61b51595d379f929a95b1482fa9e6",
+        "reviewedDesignHash": "3059c7246d548516576483ceab561b254b7e018ad7486b090073a4755a70afdb",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -6071,7 +5878,7 @@
       "rarity": "Rare",
       "collectable": true,
       "costResource": "Star",
-      "costAmount": 4,
+      "costAmount": 3,
       "attack": 3,
       "health": 3,
       "movement": 2,
@@ -6092,7 +5899,7 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "3c9df74726177c9c451cdc4f614b1de26f201a804ed27b6efad15ce8130d2c73",
+        "reviewedDesignHash": "b95e3c29b2462c968f7c9d22bb13acfc5aad216150cc42b738b44a3deb754982",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -6124,8 +5931,8 @@
       "rarity": "Rare",
       "collectable": false,
       "costResource": "Star",
-      "costAmount": 4,
-      "attack": 4,
+      "costAmount": 3,
+      "attack": 5,
       "health": 4,
       "movement": 3,
       "durability": 0,
@@ -6144,7 +5951,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "a1a51387588552a5849e46ba24d592a42420932481460ecb454eec9e802c2025",
+        "reviewedDesignHash": "deb0a08fc8744a5029ee5c43f088653267e144f7ddc043a0599609c6ab027a39",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -6176,10 +5983,10 @@
       "rarity": "Rare",
       "collectable": true,
       "costResource": "Star",
-      "costAmount": 3,
+      "costAmount": 2,
       "attack": 1,
       "health": 2,
-      "movement": 2,
+      "movement": 1,
       "durability": 0,
       "rulesText": "发动：选择一个方向，以该方向上第一个随从为目标，对其造成1点伤害。",
       "arrows": [],
@@ -6197,7 +6004,7 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "cc8d8ccff987cdcb5ec0a57ee570d50c9adf0d816148e30ec31b86d3a591162f",
+        "reviewedDesignHash": "0623588b9bf58a0bb6bebd3465e90000ca971e8fb61f93e6e2983f9e3fbd9322",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -6366,9 +6173,9 @@
       "rarity": "Rare",
       "collectable": false,
       "costResource": "Star",
-      "costAmount": 3,
+      "costAmount": 2,
       "attack": 2,
-      "health": 4,
+      "health": 3,
       "movement": 2,
       "durability": 0,
       "rulesText": "发动：选择一个方向，以该方向上第一个随从为目标，对其造成2点伤害。",
@@ -6386,7 +6193,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "b932e013c8e80211eec099067662efcf5b11b87540631dc9662a854ca7801450",
+        "reviewedDesignHash": "9b18e580b69503d5dc4b826bb3bd18e4811215d3076ce7345cbe63a378939fa0",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -6561,9 +6368,7 @@
       "movement": 1,
       "durability": 0,
       "rulesText": "发动：从你的牌堆随机展示最多三张牌，选择一张，无视通常放置规则将其放置于自身⬆️方格子，并触发其入场效果。",
-      "arrows": [
-        "N"
-      ],
+      "arrows": [],
       "tribes": [
         "晶灵"
       ],
@@ -6578,7 +6383,7 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "470f5e578b6e80717b4bbcb51c61c5c08cd2547696b3a8eb236250894616c552",
+        "reviewedDesignHash": "4406279b44893014eedd555a467e7c699508849a9a91f92b27238e4384120f2e",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -6727,9 +6532,7 @@
       "movement": 2,
       "durability": 0,
       "rulesText": "发动：每回合限两次，从你的牌堆随机展示最多三张牌，选择一张，无视通常放置规则将其放置于自身⬆️方格子，并触发其入场效果。",
-      "arrows": [
-        "N"
-      ],
+      "arrows": [],
       "tribes": [
         "晶灵"
       ],
@@ -6743,7 +6546,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "d179789d659756a9132adb81628a7df13105d373f305cd348c342c27e6dfaf22",
+        "reviewedDesignHash": "c39cbec2cd953c9f2acb2437520a5f6f70fe0dde477eaf59d776e0609175ce57",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -6895,10 +6698,9 @@
       "health": 5,
       "movement": 1,
       "durability": 0,
-      "rulesText": "[传送移动]该单位以瞬移代替普通路线移动，消耗1行动点，移动至任意敌方单位相邻的合法格子。该单位每次完成移动后，对其3x3范围内的所有敌方目标造成3点伤害。",
+      "rulesText": "[传送移动]该单位以瞬移代替普通路线移动，消耗1行动点，移动至任意敌方单位相邻的合法格子。该单位每次完成移动后，对其3x3范围内的所有敌方目标造成1点伤害。",
       "arrows": [
-        "W",
-        "E"
+        "SW"
       ],
       "tribes": [
         "星云体"
@@ -6914,7 +6716,7 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "4d5076f53299d18bea4cb025b4de787725d058f3c32e7bd82feae591d476d37d",
+        "reviewedDesignHash": "7f9aa624617aa58c5876e28b4c758c32e8463485551a3378e10ae4126f2c06f1",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -7026,7 +6828,7 @@
                       "call": {
                         "name": "EffectValue",
                         "args": [
-                          3
+                          1
                         ],
                         "metadata": {
                           "kind": "Damage"
@@ -7039,7 +6841,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "[传送移动]该单位以瞬移代替普通路线移动，消耗1行动点，移动至任意敌方单位相邻的合法格子。该单位每次完成移动后，对其3x3范围内的所有敌方目标造成3点伤害。",
+              "rawRulesText": "[传送移动]该单位以瞬移代替普通路线移动，消耗1行动点，移动至任意敌方单位相邻的合法格子。该单位每次完成移动后，对其3x3范围内的所有敌方目标造成1点伤害。",
               "sourceClauseIds": [
                 "clause-01"
               ]
@@ -7064,10 +6866,9 @@
       "health": 10,
       "movement": 2,
       "durability": 0,
-      "rulesText": "[传送移动]该单位以瞬移代替普通路线移动，消耗1行动点，移动至任意敌方单位相邻的合法格子。该单位每次完成移动后，对其3x3范围内的所有敌方目标造成3点伤害。",
+      "rulesText": "[传送移动]该单位以瞬移代替普通路线移动，消耗1行动点，移动至任意敌方单位相邻的合法格子。该单位每次完成移动后，对其3x3范围内的所有敌方目标造成1点伤害。",
       "arrows": [
-        "W",
-        "E"
+        "SW"
       ],
       "tribes": [
         "星云体"
@@ -7082,7 +6883,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "ddfeb094354eaed677cee50413a99df4dbb8c08abe1312bd96333ded9e97bbdb",
+        "reviewedDesignHash": "2197fe3ebdae5fc3f72ad4d031899e7220e7b8aef35a368e9a8ae708a7cb0026",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -7194,7 +6995,7 @@
                       "call": {
                         "name": "EffectValue",
                         "args": [
-                          3
+                          1
                         ],
                         "metadata": {
                           "kind": "Damage"
@@ -7207,7 +7008,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "[传送移动]该单位以瞬移代替普通路线移动，消耗1行动点，移动至任意敌方单位相邻的合法格子。该单位每次完成移动后，对其3x3范围内的所有敌方目标造成3点伤害。",
+              "rawRulesText": "[传送移动]该单位以瞬移代替普通路线移动，消耗1行动点，移动至任意敌方单位相邻的合法格子。该单位每次完成移动后，对其3x3范围内的所有敌方目标造成1点伤害。",
               "sourceClauseIds": [
                 "clause-01"
               ]
@@ -7227,7 +7028,7 @@
       "rarity": "Rare",
       "collectable": true,
       "costResource": "Star",
-      "costAmount": 4,
+      "costAmount": 3,
       "attack": 2,
       "health": 3,
       "movement": 2,
@@ -7250,7 +7051,7 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "0285193d993ee34c777617cfbf9dd88bcf6d7aa1f3e78a8063bfbf757a948fcc",
+        "reviewedDesignHash": "94c2c832cbd8a673b9f9a32d83681af5de649e7df0ce2ce6114b7b4067cdd7d3",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -7442,12 +7243,12 @@
       "rarity": "Rare",
       "collectable": false,
       "costResource": "Star",
-      "costAmount": 4,
+      "costAmount": 3,
       "attack": 4,
       "health": 5,
       "movement": 2,
       "durability": 0,
-      "rulesText": "入场：令一个非英雄机械永久获得+1攻击&速度&生命。",
+      "rulesText": "入场：令一个非英雄机械获得+2攻击&速度&生命。",
       "arrows": [
         "W"
       ],
@@ -7464,10 +7265,9 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "054a84ed39646ab38939f0c7960fa54d7e676fc883f487f657ea513f6f7260b4",
+        "reviewedDesignHash": "5e72aae9b4051a1d01901ed211139a9ac0bf905c4f0219610720a45dc98d0a2b",
         "properties": {
           "constructionTarget": null,
-          "runtimeSupportNote": null,
           "upgradeToCardId": null,
           "upgradeToCardIds": [],
           "placeCost": null,
@@ -7536,15 +7336,12 @@
                           "call": {
                             "name": "EffectValue",
                             "args": [
-                              1
+                              2
                             ],
                             "metadata": {
                               "kind": "Attribute"
                             }
                           }
-                        },
-                        "lifetime": {
-                          "type": "CardPermanent"
                         }
                       },
                       {
@@ -7556,15 +7353,12 @@
                           "call": {
                             "name": "EffectValue",
                             "args": [
-                              1
+                              2
                             ],
                             "metadata": {
                               "kind": "Attribute"
                             }
                           }
-                        },
-                        "lifetime": {
-                          "type": "CardPermanent"
                         }
                       },
                       {
@@ -7576,15 +7370,12 @@
                           "call": {
                             "name": "EffectValue",
                             "args": [
-                              1
+                              2
                             ],
                             "metadata": {
                               "kind": "Attribute"
                             }
                           }
-                        },
-                        "lifetime": {
-                          "type": "CardPermanent"
                         }
                       }
                     ]
@@ -7593,7 +7384,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "入场：令一个非英雄机械永久获得+1攻击&速度&生命。",
+              "rawRulesText": "入场：令一个非英雄机械获得+2攻击&速度&生命。",
               "inputs": [
                 "target"
               ]
@@ -7642,7 +7433,7 @@
               "exports": [
                 "target"
               ],
-              "rawRulesText": "入场：令一个非英雄机械永久获得+1攻击&速度&生命。"
+              "rawRulesText": "入场：令一个非英雄机械获得+2攻击&速度&生命。"
             }
           }
         ]
@@ -7660,8 +7451,8 @@
       "collectable": true,
       "costResource": "Star",
       "costAmount": 7,
-      "attack": 5,
-      "health": 6,
+      "attack": 6,
+      "health": 7,
       "movement": 4,
       "durability": 0,
       "rulesText": "[圣盾]",
@@ -7680,7 +7471,7 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "a4c2ff3aa05cb8e72978c1732e6037b805b2ff7a525229ddea1ea3d4ec51d337",
+        "reviewedDesignHash": "383e3ebfefe02593f893a4b9c65278191567e1839b28f8e3f1ef5d9d167921f4",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -7714,8 +7505,8 @@
       "collectable": false,
       "costResource": "Star",
       "costAmount": 7,
-      "attack": 8,
-      "health": 9,
+      "attack": 9,
+      "health": 10,
       "movement": 6,
       "durability": 0,
       "rulesText": "[圣盾]",
@@ -7733,7 +7524,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "87554e6a59b9465c1e2612216e77e96376e479466386cdae3003acef06605373",
+        "reviewedDesignHash": "65f148248a6807a19771d6d3946596d53c344023120abbe67b5dbfaf32173a4b",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -7767,7 +7558,7 @@
       "collectable": true,
       "costResource": "Star",
       "costAmount": 8,
-      "attack": 6,
+      "attack": 7,
       "health": 5,
       "movement": 10,
       "durability": 0,
@@ -7787,7 +7578,7 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "ae57f6092df4000e738ffbc9a42d1952430b0c7b81815ab07f458468df8ebb64",
+        "reviewedDesignHash": "ea7bd6c9ae0dcb916a133392a0472bac075db3d99e6ddf5705b83174981e6978",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -7847,7 +7638,7 @@
       "collectable": false,
       "costResource": "Star",
       "costAmount": 8,
-      "attack": 9,
+      "attack": 10,
       "health": 8,
       "movement": 20,
       "durability": 0,
@@ -7866,7 +7657,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "62772d5dbd516463d4b4457ebbd74b74f9806665a4e2708781f69c56fc0420aa",
+        "reviewedDesignHash": "c2b8aca7525071c4a13db365462e5349e570f59e0ae6c835c5422307e54e4a7d",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -8472,7 +8263,7 @@
       "collectable": true,
       "costResource": "Star",
       "costAmount": 6,
-      "attack": 4,
+      "attack": 3,
       "health": 4,
       "movement": 3,
       "durability": 0,
@@ -8492,7 +8283,7 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "693426c28199ecbe0e1baaa89e4a6dbabbd521e7a31668219a8c5ce0b47dd50a",
+        "reviewedDesignHash": "48c07c3a56a26a11b4132084ca0ca6123fa8578f460d90ec4b0db8165183bf42",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -9168,9 +8959,9 @@
       "collectable": true,
       "costResource": "Star",
       "costAmount": 8,
-      "attack": 7,
+      "attack": 8,
       "health": 2,
-      "movement": 5,
+      "movement": 7,
       "durability": 0,
       "rulesText": "",
       "arrows": [],
@@ -9188,7 +8979,7 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "1b799f1033b9c549deb9720f7b16039e6db33c54c9a9961d3e6ecbed7fa5719d",
+        "reviewedDesignHash": "6457c2f6916bcf9e920f2c9f8065c43b77a6bf63cb2449909c6db5b3465e0ef8",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -9222,7 +9013,7 @@
       "costAmount": 8,
       "attack": 12,
       "health": 4,
-      "movement": 8,
+      "movement": 9,
       "durability": 0,
       "rulesText": "",
       "arrows": [],
@@ -9239,7 +9030,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "5f71f51cc745bc5228af95b6573faf21a07ea72eb24460082ce57f8d0a19d0b7",
+        "reviewedDesignHash": "8728820aca42272f3e6ede4d407e9906f4d8f349f9118508dce5e88512ad59f2",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -9262,7 +9053,7 @@
       "playtestReady": true
     },
     {
-      "id": "FNG-034",
+      "id": "FNG-035",
       "nameKey": "「百事通」蒂芙尼",
       "englishName": "Know-It-All Tiffany",
       "cardType": "Minion",
@@ -9326,7 +9117,7 @@
       "playtestReady": true
     },
     {
-      "id": "FNG-034-UP",
+      "id": "FNG-035-UP",
       "nameKey": "「百事通」蒂芙尼",
       "englishName": "Know-It-All Tiffany Upgraded",
       "cardType": "Minion",
@@ -9378,7 +9169,7 @@
       "playtestReady": true
     },
     {
-      "id": "FNG-035",
+      "id": "FNG-034",
       "nameKey": "迷你卫星",
       "englishName": "Mini Satellite",
       "cardType": "Minion",
@@ -9438,7 +9229,7 @@
       "playtestReady": true
     },
     {
-      "id": "FNG-035-UP",
+      "id": "FNG-034-UP",
       "nameKey": "迷你卫星",
       "englishName": "Mini Satellite Upgraded",
       "cardType": "Minion",
@@ -9501,7 +9292,7 @@
       "costResource": "Star",
       "costAmount": 4,
       "durability": 0,
-      "rulesText": "入场：[快速] 为友方随从分配4点护甲。",
+      "rulesText": "入场：[快速] 为友方随从分配3点护甲。",
       "arrows": [
         "S"
       ],
@@ -9516,7 +9307,7 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "3b38458086afea88f28fcf4f8c2ee698f7da0a58e98cd2f1399bb9479f96aaff",
+        "reviewedDesignHash": "74e086dcb47592e6d15a6ca3b391d2101026ddc7c4235f663ec3a343d014c799",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -9638,7 +9429,7 @@
                             "call": {
                               "name": "EffectValue",
                               "args": [
-                                4
+                                3
                               ],
                               "metadata": {
                                 "kind": "Armor"
@@ -9650,7 +9441,7 @@
                             "call": {
                               "name": "EffectValue",
                               "args": [
-                                4
+                                3
                               ],
                               "metadata": {
                                 "kind": "Armor"
@@ -9665,7 +9456,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "入场：[快速] 为友方随从分配4点护甲。",
+              "rawRulesText": "入场：[快速] 为友方随从分配3点护甲。",
               "semanticRole": "ActivationPreparation",
               "exports": [
                 "allocation"
@@ -9707,7 +9498,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "入场：[快速] 为友方随从分配4点护甲。",
+              "rawRulesText": "入场：[快速] 为友方随从分配3点护甲。",
               "inputs": [
                 "allocation"
               ]
@@ -9729,7 +9520,7 @@
       "costResource": "Star",
       "costAmount": 4,
       "durability": 0,
-      "rulesText": "入场：[快速] 为友方随从分配7点护甲。",
+      "rulesText": "入场：[快速] 为友方随从分配6点护甲。",
       "arrows": [
         "S"
       ],
@@ -9743,7 +9534,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "6863316ea78cb6daf5fced6669d4fa457f225b5c0189df06f5bb70ad0dc2b4e8",
+        "reviewedDesignHash": "e350ac4ec1eafb27f53877f1ea99e7834976bca24d48f2f116ab80ed2ffa118f",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -9865,7 +9656,7 @@
                             "call": {
                               "name": "EffectValue",
                               "args": [
-                                7
+                                6
                               ],
                               "metadata": {
                                 "kind": "Armor"
@@ -9877,7 +9668,7 @@
                             "call": {
                               "name": "EffectValue",
                               "args": [
-                                7
+                                6
                               ],
                               "metadata": {
                                 "kind": "Armor"
@@ -9892,7 +9683,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "入场：[快速] 为友方随从分配7点护甲。",
+              "rawRulesText": "入场：[快速] 为友方随从分配6点护甲。",
               "semanticRole": "ActivationPreparation",
               "exports": [
                 "allocation"
@@ -9934,7 +9725,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "入场：[快速] 为友方随从分配7点护甲。",
+              "rawRulesText": "入场：[快速] 为友方随从分配6点护甲。",
               "inputs": [
                 "allocation"
               ]
@@ -9955,7 +9746,7 @@
       "collectable": true,
       "costResource": "Star",
       "costAmount": 6,
-      "attack": 2,
+      "attack": 4,
       "health": 4,
       "movement": 2,
       "durability": 0,
@@ -9975,7 +9766,7 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "bfe0307907d9f354058036061f4dd6a4129edef2c4ef01ad973289a8719243b1",
+        "reviewedDesignHash": "fcd447cfddecc66ec011666b010d26a0e1d4e9a63908b54bce2c747105339ecc",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -10365,7 +10156,7 @@
       "collectable": false,
       "costResource": "Star",
       "costAmount": 6,
-      "attack": 3,
+      "attack": 6,
       "health": 6,
       "movement": 3,
       "durability": 0,
@@ -10384,7 +10175,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "f52a17a16a74d7206c195bfceb08e752fc1dba8f79c85d5df8234d423ba46397",
+        "reviewedDesignHash": "9b7408b2b08c45eb6452e232d18fe90fe62c74b73848aebacf59ceacac744e88",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -11629,8 +11420,8 @@
       "playtestReady": true,
       "costResource": "Star",
       "costAmount": 4,
-      "attack": 3,
-      "health": 4,
+      "attack": 4,
+      "health": 6,
       "movement": 4,
       "durability": 0,
       "rulesText": "每回合可攻击两次，本随从在己方领土时才能攻击。",
@@ -11649,7 +11440,7 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "5dca7fc56741e7a6fb77a01d458dd07377420027678a1addcfd0e1a48ce83173",
+        "reviewedDesignHash": "b4980534a443d2cd17024d756367f45f2a93881b1a4c6e513164040c1623b7d2",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -11699,7 +11490,7 @@
       "costResource": "Star",
       "costAmount": 4,
       "attack": 6,
-      "health": 6,
+      "health": 8,
       "movement": 5,
       "durability": 0,
       "rulesText": "每回合可攻击两次，本随从在己方领土时才能攻击。",
@@ -11717,7 +11508,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "24da9d3666db7d86e88d3e718c0e369969570a53f1401ec009a5d2103d99890e",
+        "reviewedDesignHash": "96d76d423d5a730bbacce74798eb032172673024440477f17f3efc73fd47dbef",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -14378,7 +14169,7 @@
       }
     },
     {
-      "id": "FNG-UN-007",
+      "id": "FNG-UN-008",
       "nameKey": "迷离的空亡体",
       "englishName": "Lost Hollow Null",
       "cardType": "Minion",
@@ -14677,7 +14468,7 @@
       }
     },
     {
-      "id": "FNG-UN-008",
+      "id": "FNG-UN-009",
       "nameKey": "飞翔型空亡体",
       "englishName": "Flying Hollow-Null",
       "cardType": "Minion",
@@ -14793,7 +14584,7 @@
       "playtestReady": false
     },
     {
-      "id": "FNG-UN-009",
+      "id": "FNG-UN-010",
       "nameKey": "咆哮型空亡体",
       "englishName": "Roaring Hollow-Null",
       "cardType": "Minion",
@@ -14921,7 +14712,7 @@
       "costResource": "Star",
       "costAmount": 1,
       "durability": 0,
-      "rulesText": "选择套牌中的一个非英雄随从，令其永久获得+1生命值。",
+      "rulesText": "选择套牌中的一个非英雄随从，令其永久获得+1攻击力&+1生命值。",
       "arrows": [],
       "tags": [],
       "artPath": "",
@@ -14934,7 +14725,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "466bb9439a00327845bdd60d974769c901f29ab5e2d5c19817d65b099ca41cd6",
+        "reviewedDesignHash": "25d06e7c255896049ade022068c33c159017b6b0dd2d642486da1bb0999338d4",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -15023,13 +14814,14 @@
                   "package": "GrowCardBase",
                   "args": {
                     "target": "$card",
-                    "health": 1
+                    "health": 1,
+                    "attack": 1
                   }
                 }
               }
             ],
             "annotations": {
-              "rawRulesText": "选择套牌中的一个非英雄随从，令其永久获得+1生命值。"
+              "rawRulesText": "选择套牌中的一个非英雄随从，令其永久获得+1攻击力&+1生命值。"
             }
           }
         ]
@@ -15164,7 +14956,7 @@
       }
     },
     {
-      "id": "FNG-UN-010",
+      "id": "FNG-UN-011",
       "nameKey": "空亡时主",
       "englishName": "Hollow Time Lord",
       "cardType": "Minion",
@@ -16201,7 +15993,7 @@
       "costResource": "Star",
       "costAmount": 1,
       "durability": 0,
-      "rulesText": "你下一次商店刷新的所有商品均为星能消耗<3的卡牌，获得一次商店刷新。",
+      "rulesText": "你下一次商店刷新的所有商品均为星能消耗0～4的卡牌，获得一次商店刷新。",
       "arrows": [],
       "tags": [],
       "artPath": "",
@@ -16214,7 +16006,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "ebded8ae305b4bf0c74fc9fe9d75497ed2c574950d292f22bb89268a36d196bb",
+        "reviewedDesignHash": "63de7c7ca243d2bf67d9e08d3098313cd8a94fd9c10893961d308bef3a2641ff",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -16269,7 +16061,7 @@
                   "package": "ShopService",
                   "args": {
                     "operation": "QueueRefreshFilter",
-                    "costLessThan": 3
+                    "costLessThan": 5
                   }
                 }
               },
@@ -16285,7 +16077,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "你下一次商店刷新的所有商品均为星能消耗<3的卡牌，获得一次商店刷新。"
+              "rawRulesText": "你下一次商店刷新的所有商品均为星能消耗0～4的卡牌，获得一次商店刷新。"
             }
           }
         ]
@@ -16304,7 +16096,7 @@
       "costResource": "Star",
       "costAmount": 2,
       "durability": 0,
-      "rulesText": "你下一次商店刷新的所有商品均为星能消耗>5的卡牌，获得一次商店刷新。",
+      "rulesText": "你下一次商店刷新的所有商品均为星能消耗>=5的卡牌，获得一次商店刷新。",
       "arrows": [],
       "tags": [],
       "artPath": "",
@@ -16317,7 +16109,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "0d0f146a34bb393b5cbedfa447e53aaba569fd0bbb20524fc52c573121ddaf1c",
+        "reviewedDesignHash": "7d4b4caafd088a22f0fe7621d9a82347c91940780e9528cee1871329a40a6eb3",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -16372,7 +16164,7 @@
                   "package": "ShopService",
                   "args": {
                     "operation": "QueueRefreshFilter",
-                    "costGreaterThan": 5
+                    "costGreaterThan": 4
                   }
                 }
               },
@@ -16388,7 +16180,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "你下一次商店刷新的所有商品均为星能消耗>5的卡牌，获得一次商店刷新。"
+              "rawRulesText": "你下一次商店刷新的所有商品均为星能消耗>=5的卡牌，获得一次商店刷新。"
             }
           }
         ]
@@ -17807,7 +17599,7 @@
       "costResource": "Star",
       "costAmount": 1,
       "durability": 0,
-      "rulesText": "从你的商店卡池（含中立占位牌）中等概率随机获得1张原始费用为0～2的卡牌，加入弃牌堆。",
+      "rulesText": "从你的商店卡池（含中立占位牌）中等概率随机获得1张原始费用为2~4的卡牌，加入弃牌堆。",
       "arrows": [],
       "tags": [],
       "artPath": "",
@@ -17820,7 +17612,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "475c47cb9d17e7f8652c5821b52ee8e3aa19052b0bd8843e945f791fce4b1ee7",
+        "reviewedDesignHash": "b9767aa34564458d3a5643a1ecd0377ebcbdef2071e537caa4202d6417b3d6ef",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -17874,15 +17666,15 @@
                 "apply": {
                   "package": "GainRandomCardFromPool",
                   "args": {
-                    "minCost": 0,
-                    "maxCost": 2,
+                    "minCost": 2,
+                    "maxCost": 4,
                     "count": 1
                   }
                 }
               }
             ],
             "annotations": {
-              "rawRulesText": "从你的商店卡池（含中立占位牌）中等概率随机获得1张原始费用为0～2的卡牌，加入弃牌堆。"
+              "rawRulesText": "从你的商店卡池（含中立占位牌）中等概率随机获得1张原始费用为2~4的卡牌，加入弃牌堆。"
             }
           }
         ]
@@ -17901,7 +17693,7 @@
       "costResource": "Star",
       "costAmount": 2,
       "durability": 0,
-      "rulesText": "从你的商店卡池（含中立占位牌）中等概率随机获得1张原始费用为3～5的卡牌，加入弃牌堆。",
+      "rulesText": "从你的商店卡池（含中立占位牌）中等概率随机获得1张原始费用为5~7的卡牌，加入弃牌堆。",
       "arrows": [],
       "tags": [],
       "artPath": "",
@@ -17914,7 +17706,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "cbe4af8151941ccc3bd69d3969f3c95285a92a45b44c4166ddfcd603fdae5998",
+        "reviewedDesignHash": "6d2c6c6eb45814a77b8ae57cfae887435a2d4ad5415c9ff578df4e60ab751871",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -17968,15 +17760,15 @@
                 "apply": {
                   "package": "GainRandomCardFromPool",
                   "args": {
-                    "minCost": 3,
-                    "maxCost": 5,
+                    "minCost": 5,
+                    "maxCost": 7,
                     "count": 1
                   }
                 }
               }
             ],
             "annotations": {
-              "rawRulesText": "从你的商店卡池（含中立占位牌）中等概率随机获得1张原始费用为3～5的卡牌，加入弃牌堆。"
+              "rawRulesText": "从你的商店卡池（含中立占位牌）中等概率随机获得1张原始费用为5~7的卡牌，加入弃牌堆。"
             }
           }
         ]
@@ -17995,7 +17787,7 @@
       "costResource": "Star",
       "costAmount": 3,
       "durability": 0,
-      "rulesText": "从你的商店卡池（含中立占位牌）中等概率随机获得1张原始费用为6～8的卡牌，加入弃牌堆。",
+      "rulesText": "从你的商店卡池（含中立占位牌）中等概率随机获得1张原始费用为8~10的卡牌，加入弃牌堆。",
       "arrows": [],
       "tags": [],
       "artPath": "",
@@ -18008,7 +17800,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "995fc5f71207257cec6f248440985c3ad91a02fb944859099b18cd4bcffef8a9",
+        "reviewedDesignHash": "69e848229ef698d97964893472cc944ea10c2815d76a19ee28591d9795471510",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -18062,15 +17854,15 @@
                 "apply": {
                   "package": "GainRandomCardFromPool",
                   "args": {
-                    "minCost": 6,
-                    "maxCost": 8,
+                    "minCost": 8,
+                    "maxCost": 10,
                     "count": 1
                   }
                 }
               }
             ],
             "annotations": {
-              "rawRulesText": "从你的商店卡池（含中立占位牌）中等概率随机获得1张原始费用为6～8的卡牌，加入弃牌堆。"
+              "rawRulesText": "从你的商店卡池（含中立占位牌）中等概率随机获得1张原始费用为8~10的卡牌，加入弃牌堆。"
             }
           }
         ]
@@ -18089,7 +17881,7 @@
       "costResource": "Star",
       "costAmount": 4,
       "durability": 0,
-      "rulesText": "从你的商店卡池（含中立占位牌）中等概率随机获得2张原始费用为7～10的卡牌，加入弃牌堆。两张可以同名。",
+      "rulesText": "从你的商店卡池（含中立占位牌）中等概率随机获得2张原始费用为10的卡牌，加入弃牌堆。（两张可以同名）",
       "arrows": [],
       "tags": [],
       "artPath": "",
@@ -18102,7 +17894,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "346fdf1208c7ff9c3410b2a15a494af140f5f829cfa48927c3994e0fd6c5bfdc",
+        "reviewedDesignHash": "e52973b20c8f11dec8ac024865374c4c94d70a5ea9c686c88dfd4a1304c5b1d3",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -18156,7 +17948,7 @@
                 "apply": {
                   "package": "GainRandomCardFromPool",
                   "args": {
-                    "minCost": 7,
+                    "minCost": 10,
                     "maxCost": 10,
                     "count": 2
                   }
@@ -18164,7 +17956,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "从你的商店卡池（含中立占位牌）中等概率随机获得2张原始费用为7～10的卡牌，加入弃牌堆。两张可以同名。"
+              "rawRulesText": "从你的商店卡池（含中立占位牌）中等概率随机获得2张原始费用为10的卡牌，加入弃牌堆。（两张可以同名）"
             }
           }
         ]
@@ -18173,13 +17965,13 @@
     {
       "id": "FNG-EV-036",
       "nameKey": "黛紫色星云",
-      "englishName": "",
+      "englishName": "Violet Nebula",
       "cardType": "Event",
       "classId": "Neutral",
       "rarity": "Epic",
       "collectable": false,
       "upgradeOfUid": null,
-      "playtestReady": false,
+      "playtestReady": true,
       "costResource": "Star",
       "costAmount": 3,
       "durability": 0,
@@ -18197,12 +17989,81 @@
       "execution": {
         "runtimeSupport": "Planned",
         "reviewedDesignHash": null,
-        "properties": {},
+        "properties": {
+          "constructionTarget": null,
+          "upgradeToCardIds": [],
+          "continuousEffectRefs": [
+            "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8:event"
+          ],
+          "abilityRefs": [],
+          "eventUnique": false,
+          "runtimeSupportNote": "Awaiting generic mechanism integration and acceptance (2026-11-29)."
+        },
         "keywordTags": [],
         "arrowMode": "Permanent",
         "abilities": [],
-        "continuousEffects": [],
-        "plans": []
+        "continuousEffects": [
+          {
+            "id": "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8:event",
+            "lifetime": "WhileHostExists",
+            "activeCondition": {
+              "type": "Always"
+            },
+            "affectedScope": {
+              "query": "Self",
+              "host": "Host"
+            },
+            "contributions": [
+              {
+                "type": "TriggeredEffect",
+                "contributionId": "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8:event:contribution",
+                "triggeredEffect": {
+                  "id": "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8:event:trigger",
+                  "trigger": {
+                    "type": "Passive",
+                    "eventKind": "EventResolved",
+                    "subject": "Self",
+                    "listenScope": "Self",
+                    "priority": 0,
+                    "filters": []
+                  },
+                  "bodyPlanRef": "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8:event:body"
+                }
+              }
+            ]
+          }
+        ],
+        "plans": [
+          {
+            "planVersion": 1,
+            "planId": "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8:event:body",
+            "steps": [
+              {
+                "elementId": "shopservice",
+                "apply": {
+                  "package": "ShopService",
+                  "args": {
+                    "operation": "QueueRefreshFilter",
+                    "rarity": "Epic"
+                  }
+                }
+              },
+              {
+                "elementId": "grant-refresh",
+                "apply": {
+                  "package": "ShopService",
+                  "args": {
+                    "operation": "GrantRefresh",
+                    "amount": 3
+                  }
+                }
+              }
+            ],
+            "annotations": {
+              "rawRulesText": "你下一次商店刷新的所有商品均为史诗品质卡牌，获得三次商店刷新。"
+            }
+          }
+        ]
       }
     },
     {
@@ -33946,6 +33807,1616 @@
       },
       "upgradeOfUid": "602b4a3a-0b69-4816-80a0-94a66bd61d1b",
       "playtestReady": false
+    },
+    {
+      "id": "FNG-046",
+      "nameKey": "强力穿甲弹",
+      "englishName": "Heavy Armor-Piercing Round",
+      "cardType": "Spell",
+      "classId": "Neutral",
+      "rarity": "Rare",
+      "collectable": true,
+      "upgradeOfUid": null,
+      "playtestReady": true,
+      "costResource": "Star",
+      "costAmount": 4,
+      "durability": 0,
+      "rulesText": "入场：选择一个方向，以该方向上第一个随从为目标，减少其2点护甲，然后对其造成2点伤害。",
+      "arrows": [
+        "S"
+      ],
+      "tags": [],
+      "artPath": "",
+      "artworkKey": "",
+      "artDescription": "",
+      "artDescriptionNeedsPolish": true,
+      "artRequest": 1,
+      "uid": "5f1f657c-8ccf-4296-bfbf-7be64aa4c2be",
+      "parentUid": null,
+      "collectionKind": "Collectible",
+      "execution": {
+        "runtimeSupport": "Implemented",
+        "reviewedDesignHash": "c2845ca98b39bbad7279f8dd7a795771f614c7cbd81abaffee567f70142504d5",
+        "properties": {
+          "constructionTarget": null,
+          "runtimeSupportNote": null,
+          "upgradeToCardId": null,
+          "upgradeToCardIds": [],
+          "placeCost": null,
+          "arrowRules": [],
+          "quantitizedCardTags": [],
+          "continuousEffectRefs": [
+            "5f1f657c-8ccf-4296-bfbf-7be64aa4c2be:entry"
+          ],
+          "grantableContinuousEffectRefs": [],
+          "abilityRefs": [],
+          "textValueBindings": [
+            {
+              "id": "armor-reduction",
+              "anchor": "减少其2点护甲",
+              "token": "2",
+              "sources": [
+                {
+                  "kind": "EffectValue",
+                  "sourceId": "5f1f657c-8ccf-4296-bfbf-7be64aa4c2be:entry:body",
+                  "elementId": "strip-armor",
+                  "path": "/apply/args/amount"
+                }
+              ]
+            },
+            {
+              "id": "damage",
+              "anchor": "造成2点伤害",
+              "token": "2",
+              "sources": [
+                {
+                  "kind": "EffectValue",
+                  "sourceId": "5f1f657c-8ccf-4296-bfbf-7be64aa4c2be:entry:body",
+                  "elementId": "damage-targets",
+                  "path": "/apply/args/amount"
+                }
+              ]
+            }
+          ]
+        },
+        "keywordTags": [],
+        "arrowMode": "Permanent",
+        "abilities": [],
+        "continuousEffects": [
+          {
+            "id": "5f1f657c-8ccf-4296-bfbf-7be64aa4c2be:entry",
+            "lifetime": "WhileHostInBattlefield",
+            "activeCondition": {
+              "type": "Always"
+            },
+            "affectedScope": {
+              "query": "Self",
+              "host": "Host"
+            },
+            "contributions": [
+              {
+                "type": "TriggeredEffect",
+                "contributionId": "5f1f657c-8ccf-4296-bfbf-7be64aa4c2be:entry:contribution",
+                "triggeredEffect": {
+                  "id": "5f1f657c-8ccf-4296-bfbf-7be64aa4c2be:entry:trigger",
+                  "trigger": {
+                    "type": "Passive",
+                    "eventKind": "CardPlaced",
+                    "subject": "Self",
+                    "listenScope": "Self",
+                    "priority": 0,
+                    "filters": []
+                  },
+                  "bodyPlanRef": "5f1f657c-8ccf-4296-bfbf-7be64aa4c2be:entry:body",
+                  "executionTiming": "Slow",
+                  "preparationPlanRef": "5f1f657c-8ccf-4296-bfbf-7be64aa4c2be:entry:prepare"
+                }
+              }
+            ]
+          }
+        ],
+        "plans": [
+          {
+            "planVersion": 1,
+            "planId": "5f1f657c-8ccf-4296-bfbf-7be64aa4c2be:entry:body",
+            "steps": [
+              {
+                "elementId": "select-ray-targets",
+                "select": {
+                  "saveAs": "targets",
+                  "valueType": "Entity",
+                  "scope": {
+                    "query": "FirstMinionOnRay",
+                    "origin": "$origin",
+                    "filters": [
+                      {
+                        "field": "cardType",
+                        "op": "Equals",
+                        "value": "Minion"
+                      }
+                    ],
+                    "direction": "$ray"
+                  },
+                  "policy": {
+                    "kind": "All",
+                    "min": 0,
+                    "max": 1,
+                    "canCancel": false
+                  },
+                  "promptRole": "Controller",
+                  "cancelPolicy": "Continue"
+                }
+              },
+              {
+                "elementId": "strip-armor",
+                "apply": {
+                  "package": "ModifyUnitAttribute",
+                  "args": {
+                    "target": "$targets",
+                    "attribute": "Armor",
+                    "operation": "Subtract",
+                    "amount": {
+                      "call": {
+                        "name": "EffectValue",
+                        "args": [
+                          2
+                        ],
+                        "metadata": {
+                          "kind": "Armor"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "elementId": "damage-targets",
+                "apply": {
+                  "package": "DamageBatch",
+                  "args": {
+                    "targets": "$targets",
+                    "amount": {
+                      "call": {
+                        "name": "EffectValue",
+                        "args": [
+                          2
+                        ],
+                        "metadata": {
+                          "kind": "Damage"
+                        }
+                      }
+                    },
+                    "damageType": "Spell"
+                  }
+                }
+              }
+            ],
+            "annotations": {
+              "rawRulesText": "入场：选择一个方向，以该方向上第一个随从为目标，减少其2点护甲，然后对其造成2点伤害。",
+              "sourceClauseIds": [
+                "clause-01"
+              ],
+              "inputs": [
+                "origin",
+                "ray"
+              ]
+            }
+          },
+          {
+            "planVersion": 1,
+            "planId": "5f1f657c-8ccf-4296-bfbf-7be64aa4c2be:entry:prepare",
+            "steps": [
+              {
+                "elementId": "freeze-ray-origin",
+                "let": {
+                  "saveAs": "origin",
+                  "value": {
+                    "call": {
+                      "name": "SourceGrid",
+                      "args": []
+                    }
+                  }
+                }
+              },
+              {
+                "elementId": "choose-ray",
+                "select": {
+                  "saveAs": "ray",
+                  "valueType": "Direction",
+                  "scope": {
+                    "query": "RayDirections",
+                    "origin": "$origin",
+                    "allowEmpty": true
+                  },
+                  "policy": {
+                    "kind": "PlayerSelect",
+                    "min": 1,
+                    "max": 1,
+                    "canCancel": false
+                  },
+                  "promptRole": "Controller",
+                  "cancelPolicy": "Continue"
+                }
+              }
+            ],
+            "annotations": {
+              "semanticRole": "ActivationPreparation",
+              "exports": [
+                "origin",
+                "ray"
+              ],
+              "rawRulesText": "入场：选择一个方向，以该方向上第一个随从为目标，减少其2点护甲，然后对其造成2点伤害。"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "FNG-046-UP",
+      "nameKey": "强力穿甲弹",
+      "englishName": "Heavy Armor-Piercing Round Upgraded",
+      "cardType": "Spell",
+      "classId": "Neutral",
+      "rarity": "Rare",
+      "collectable": false,
+      "upgradeOfUid": "5f1f657c-8ccf-4296-bfbf-7be64aa4c2be",
+      "playtestReady": true,
+      "costResource": "Star",
+      "costAmount": 4,
+      "durability": 0,
+      "rulesText": "合成此卡时：将其永久变形为光能贯穿炮的普通版。",
+      "arrows": [
+        "S"
+      ],
+      "tags": [],
+      "artworkKey": "",
+      "artDescription": "",
+      "artDescriptionNeedsPolish": true,
+      "artRequest": 0,
+      "uid": "cfc5ed14-7af3-43f6-b5f2-c9fa71782e8d",
+      "parentUid": null,
+      "collectionKind": "NonCollectible",
+      "execution": {
+        "runtimeSupport": "Implemented",
+        "reviewedDesignHash": "73c00412df273c947dac2a3c795dea1b961be0355d5562b64050c35637b33b3d",
+        "properties": {
+          "constructionTarget": null,
+          "runtimeSupportNote": null,
+          "upgradeToCardId": null,
+          "upgradeToCardIds": [
+            "f5a7b77c-f3b4-4bf5-8566-26687e299bac"
+          ],
+          "placeCost": null,
+          "arrowRules": [],
+          "quantitizedCardTags": [],
+          "continuousEffectRefs": [
+            "cfc5ed14-7af3-43f6-b5f2-c9fa71782e8d:synthesized"
+          ],
+          "grantableContinuousEffectRefs": [],
+          "abilityRefs": []
+        },
+        "keywordTags": [],
+        "arrowMode": "Permanent",
+        "abilities": [],
+        "continuousEffects": [
+          {
+            "id": "cfc5ed14-7af3-43f6-b5f2-c9fa71782e8d:synthesized",
+            "lifetime": "WhileHostExists",
+            "activeCondition": {
+              "type": "Always"
+            },
+            "affectedScope": {
+              "query": "Self",
+              "host": "Host"
+            },
+            "contributions": [
+              {
+                "type": "TriggeredEffect",
+                "contributionId": "cfc5ed14-7af3-43f6-b5f2-c9fa71782e8d:synthesized:contribution",
+                "triggeredEffect": {
+                  "id": "cfc5ed14-7af3-43f6-b5f2-c9fa71782e8d:synthesized:trigger",
+                  "trigger": {
+                    "type": "Passive",
+                    "eventKind": "CardSynthesized",
+                    "subject": "Self",
+                    "listenScope": "Self",
+                    "priority": 0,
+                    "filters": []
+                  },
+                  "bodyPlanRef": "cfc5ed14-7af3-43f6-b5f2-c9fa71782e8d:synthesized:body"
+                }
+              }
+            ]
+          }
+        ],
+        "plans": [
+          {
+            "planVersion": 1,
+            "planId": "cfc5ed14-7af3-43f6-b5f2-c9fa71782e8d:synthesized:body",
+            "steps": [
+              {
+                "elementId": "formshift",
+                "apply": {
+                  "package": "FormShift",
+                  "args": {
+                    "target": "Source",
+                    "toCard": "f5a7b77c-f3b4-4bf5-8566-26687e299bac",
+                    "permanence": "Permanent"
+                  }
+                }
+              }
+            ],
+            "annotations": {
+              "rawRulesText": "合成此卡时：将其永久变形为光能贯穿炮的普通版。"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "FNG-047",
+      "nameKey": "光能贯穿炮",
+      "englishName": "Photon Piercing Cannon",
+      "cardType": "Spell",
+      "classId": "Neutral",
+      "rarity": "Epic",
+      "collectable": true,
+      "upgradeOfUid": null,
+      "playtestReady": true,
+      "costResource": "Star",
+      "costAmount": 7,
+      "durability": 0,
+      "rulesText": "入场：选择一个方向，以该方向上所有随从为目标，减少其2点护甲，然后对其造成3点伤害。",
+      "arrows": [
+        "S"
+      ],
+      "tags": [],
+      "artPath": "",
+      "artworkKey": "",
+      "artDescription": "",
+      "artDescriptionNeedsPolish": true,
+      "artRequest": 1,
+      "uid": "f5a7b77c-f3b4-4bf5-8566-26687e299bac",
+      "parentUid": null,
+      "collectionKind": "Collectible",
+      "execution": {
+        "runtimeSupport": "Planned",
+        "reviewedDesignHash": null,
+        "properties": {
+          "constructionTarget": null,
+          "runtimeSupportNote": "Awaiting generic mechanism integration and acceptance (2026-11-29).",
+          "upgradeToCardId": null,
+          "upgradeToCardIds": [],
+          "placeCost": null,
+          "arrowRules": [],
+          "quantitizedCardTags": [],
+          "continuousEffectRefs": [
+            "f5a7b77c-f3b4-4bf5-8566-26687e299bac:entry"
+          ],
+          "grantableContinuousEffectRefs": [],
+          "abilityRefs": [],
+          "textValueBindings": [
+            {
+              "id": "armor-reduction",
+              "anchor": "减少其2点护甲",
+              "token": "2",
+              "sources": [
+                {
+                  "kind": "EffectValue",
+                  "sourceId": "f5a7b77c-f3b4-4bf5-8566-26687e299bac:entry:body",
+                  "elementId": "strip-armor",
+                  "path": "/apply/args/amount"
+                }
+              ]
+            },
+            {
+              "id": "damage",
+              "anchor": "造成3点伤害",
+              "token": "3",
+              "sources": [
+                {
+                  "kind": "EffectValue",
+                  "sourceId": "f5a7b77c-f3b4-4bf5-8566-26687e299bac:entry:body",
+                  "elementId": "damage-targets",
+                  "path": "/apply/args/amount"
+                }
+              ]
+            }
+          ]
+        },
+        "keywordTags": [],
+        "arrowMode": "Permanent",
+        "abilities": [],
+        "continuousEffects": [
+          {
+            "id": "f5a7b77c-f3b4-4bf5-8566-26687e299bac:entry",
+            "lifetime": "WhileHostInBattlefield",
+            "activeCondition": {
+              "type": "Always"
+            },
+            "affectedScope": {
+              "query": "Self",
+              "host": "Host"
+            },
+            "contributions": [
+              {
+                "type": "TriggeredEffect",
+                "contributionId": "f5a7b77c-f3b4-4bf5-8566-26687e299bac:entry:contribution",
+                "triggeredEffect": {
+                  "id": "f5a7b77c-f3b4-4bf5-8566-26687e299bac:entry:trigger",
+                  "trigger": {
+                    "type": "Passive",
+                    "eventKind": "CardPlaced",
+                    "subject": "Self",
+                    "listenScope": "Self",
+                    "priority": 0,
+                    "filters": []
+                  },
+                  "bodyPlanRef": "f5a7b77c-f3b4-4bf5-8566-26687e299bac:entry:body",
+                  "executionTiming": "Slow",
+                  "preparationPlanRef": "f5a7b77c-f3b4-4bf5-8566-26687e299bac:entry:prepare"
+                }
+              }
+            ]
+          }
+        ],
+        "plans": [
+          {
+            "planVersion": 1,
+            "planId": "f5a7b77c-f3b4-4bf5-8566-26687e299bac:entry:body",
+            "steps": [
+              {
+                "elementId": "select-ray-targets",
+                "select": {
+                  "saveAs": "targets",
+                  "valueType": "Entity",
+                  "scope": {
+                    "query": "AllMinionsOnRay",
+                    "origin": "$origin",
+                    "filters": [
+                      {
+                        "field": "cardType",
+                        "op": "Equals",
+                        "value": "Minion"
+                      }
+                    ],
+                    "direction": "$ray"
+                  },
+                  "policy": {
+                    "kind": "All",
+                    "min": 0,
+                    "max": 2147483647,
+                    "canCancel": false
+                  },
+                  "promptRole": "Controller",
+                  "cancelPolicy": "Continue"
+                }
+              },
+              {
+                "elementId": "strip-armor",
+                "apply": {
+                  "package": "ModifyUnitAttribute",
+                  "args": {
+                    "target": "$targets",
+                    "attribute": "Armor",
+                    "operation": "Subtract",
+                    "amount": {
+                      "call": {
+                        "name": "EffectValue",
+                        "args": [
+                          2
+                        ],
+                        "metadata": {
+                          "kind": "Armor"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "elementId": "damage-targets",
+                "apply": {
+                  "package": "DamageBatch",
+                  "args": {
+                    "targets": "$targets",
+                    "amount": {
+                      "call": {
+                        "name": "EffectValue",
+                        "args": [
+                          3
+                        ],
+                        "metadata": {
+                          "kind": "Damage"
+                        }
+                      }
+                    },
+                    "damageType": "Spell"
+                  }
+                }
+              }
+            ],
+            "annotations": {
+              "rawRulesText": "入场：选择一个方向，以该方向上所有随从为目标，减少其2点护甲，然后对其造成3点伤害。",
+              "sourceClauseIds": [
+                "clause-01"
+              ],
+              "inputs": [
+                "origin",
+                "ray"
+              ]
+            }
+          },
+          {
+            "planVersion": 1,
+            "planId": "f5a7b77c-f3b4-4bf5-8566-26687e299bac:entry:prepare",
+            "steps": [
+              {
+                "elementId": "freeze-ray-origin",
+                "let": {
+                  "saveAs": "origin",
+                  "value": {
+                    "call": {
+                      "name": "SourceGrid",
+                      "args": []
+                    }
+                  }
+                }
+              },
+              {
+                "elementId": "choose-ray",
+                "select": {
+                  "saveAs": "ray",
+                  "valueType": "Direction",
+                  "scope": {
+                    "query": "RayDirections",
+                    "origin": "$origin",
+                    "allowEmpty": true
+                  },
+                  "policy": {
+                    "kind": "PlayerSelect",
+                    "min": 1,
+                    "max": 1,
+                    "canCancel": false
+                  },
+                  "promptRole": "Controller",
+                  "cancelPolicy": "Continue"
+                }
+              }
+            ],
+            "annotations": {
+              "semanticRole": "ActivationPreparation",
+              "exports": [
+                "origin",
+                "ray"
+              ],
+              "rawRulesText": "入场：选择一个方向，以该方向上所有随从为目标，减少其2点护甲，然后对其造成3点伤害。"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "FNG-047-UP",
+      "nameKey": "光能贯穿炮",
+      "englishName": "Photon Piercing Cannon Upgraded",
+      "cardType": "Spell",
+      "classId": "Neutral",
+      "rarity": "Epic",
+      "collectable": false,
+      "upgradeOfUid": "f5a7b77c-f3b4-4bf5-8566-26687e299bac",
+      "playtestReady": true,
+      "costResource": "Star",
+      "costAmount": 7,
+      "durability": 0,
+      "rulesText": "入场：选择一个方向，以该方向上所有随从为目标，减少其3点护甲，然后对其造成4点伤害。",
+      "arrows": [
+        "S"
+      ],
+      "tags": [],
+      "artworkKey": "",
+      "artDescription": "",
+      "artDescriptionNeedsPolish": true,
+      "artRequest": 0,
+      "uid": "20376ef3-51b6-4318-8650-a06824f630ad",
+      "parentUid": null,
+      "collectionKind": "NonCollectible",
+      "execution": {
+        "runtimeSupport": "Planned",
+        "reviewedDesignHash": null,
+        "properties": {
+          "constructionTarget": null,
+          "runtimeSupportNote": "Awaiting generic mechanism integration and acceptance (2026-11-29).",
+          "upgradeToCardId": null,
+          "upgradeToCardIds": [],
+          "placeCost": null,
+          "arrowRules": [],
+          "quantitizedCardTags": [],
+          "continuousEffectRefs": [
+            "20376ef3-51b6-4318-8650-a06824f630ad:entry"
+          ],
+          "grantableContinuousEffectRefs": [],
+          "abilityRefs": [],
+          "textValueBindings": [
+            {
+              "id": "armor-reduction",
+              "anchor": "减少其3点护甲",
+              "token": "3",
+              "sources": [
+                {
+                  "kind": "EffectValue",
+                  "sourceId": "20376ef3-51b6-4318-8650-a06824f630ad:entry:body",
+                  "elementId": "strip-armor",
+                  "path": "/apply/args/amount"
+                }
+              ]
+            },
+            {
+              "id": "damage",
+              "anchor": "造成4点伤害",
+              "token": "4",
+              "sources": [
+                {
+                  "kind": "EffectValue",
+                  "sourceId": "20376ef3-51b6-4318-8650-a06824f630ad:entry:body",
+                  "elementId": "damage-targets",
+                  "path": "/apply/args/amount"
+                }
+              ]
+            }
+          ]
+        },
+        "keywordTags": [],
+        "arrowMode": "Permanent",
+        "abilities": [],
+        "continuousEffects": [
+          {
+            "id": "20376ef3-51b6-4318-8650-a06824f630ad:entry",
+            "lifetime": "WhileHostInBattlefield",
+            "activeCondition": {
+              "type": "Always"
+            },
+            "affectedScope": {
+              "query": "Self",
+              "host": "Host"
+            },
+            "contributions": [
+              {
+                "type": "TriggeredEffect",
+                "contributionId": "20376ef3-51b6-4318-8650-a06824f630ad:entry:contribution",
+                "triggeredEffect": {
+                  "id": "20376ef3-51b6-4318-8650-a06824f630ad:entry:trigger",
+                  "trigger": {
+                    "type": "Passive",
+                    "eventKind": "CardPlaced",
+                    "subject": "Self",
+                    "listenScope": "Self",
+                    "priority": 0,
+                    "filters": []
+                  },
+                  "bodyPlanRef": "20376ef3-51b6-4318-8650-a06824f630ad:entry:body",
+                  "executionTiming": "Slow",
+                  "preparationPlanRef": "20376ef3-51b6-4318-8650-a06824f630ad:entry:prepare"
+                }
+              }
+            ]
+          }
+        ],
+        "plans": [
+          {
+            "planVersion": 1,
+            "planId": "20376ef3-51b6-4318-8650-a06824f630ad:entry:body",
+            "steps": [
+              {
+                "elementId": "select-ray-targets",
+                "select": {
+                  "saveAs": "targets",
+                  "valueType": "Entity",
+                  "scope": {
+                    "query": "AllMinionsOnRay",
+                    "origin": "$origin",
+                    "filters": [
+                      {
+                        "field": "cardType",
+                        "op": "Equals",
+                        "value": "Minion"
+                      }
+                    ],
+                    "direction": "$ray"
+                  },
+                  "policy": {
+                    "kind": "All",
+                    "min": 0,
+                    "max": 2147483647,
+                    "canCancel": false
+                  },
+                  "promptRole": "Controller",
+                  "cancelPolicy": "Continue"
+                }
+              },
+              {
+                "elementId": "strip-armor",
+                "apply": {
+                  "package": "ModifyUnitAttribute",
+                  "args": {
+                    "target": "$targets",
+                    "attribute": "Armor",
+                    "operation": "Subtract",
+                    "amount": {
+                      "call": {
+                        "name": "EffectValue",
+                        "args": [
+                          3
+                        ],
+                        "metadata": {
+                          "kind": "Armor"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "elementId": "damage-targets",
+                "apply": {
+                  "package": "DamageBatch",
+                  "args": {
+                    "targets": "$targets",
+                    "amount": {
+                      "call": {
+                        "name": "EffectValue",
+                        "args": [
+                          4
+                        ],
+                        "metadata": {
+                          "kind": "Damage"
+                        }
+                      }
+                    },
+                    "damageType": "Spell"
+                  }
+                }
+              }
+            ],
+            "annotations": {
+              "rawRulesText": "入场：选择一个方向，以该方向上所有随从为目标，减少其3点护甲，然后对其造成4点伤害。",
+              "sourceClauseIds": [
+                "clause-01"
+              ],
+              "inputs": [
+                "origin",
+                "ray"
+              ]
+            }
+          },
+          {
+            "planVersion": 1,
+            "planId": "20376ef3-51b6-4318-8650-a06824f630ad:entry:prepare",
+            "steps": [
+              {
+                "elementId": "freeze-ray-origin",
+                "let": {
+                  "saveAs": "origin",
+                  "value": {
+                    "call": {
+                      "name": "SourceGrid",
+                      "args": []
+                    }
+                  }
+                }
+              },
+              {
+                "elementId": "choose-ray",
+                "select": {
+                  "saveAs": "ray",
+                  "valueType": "Direction",
+                  "scope": {
+                    "query": "RayDirections",
+                    "origin": "$origin",
+                    "allowEmpty": true
+                  },
+                  "policy": {
+                    "kind": "PlayerSelect",
+                    "min": 1,
+                    "max": 1,
+                    "canCancel": false
+                  },
+                  "promptRole": "Controller",
+                  "cancelPolicy": "Continue"
+                }
+              }
+            ],
+            "annotations": {
+              "semanticRole": "ActivationPreparation",
+              "exports": [
+                "origin",
+                "ray"
+              ],
+              "rawRulesText": "入场：选择一个方向，以该方向上所有随从为目标，减少其3点护甲，然后对其造成4点伤害。"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "FNG-048",
+      "nameKey": "泰坦Z-原型机",
+      "englishName": "Titan Z Prototype",
+      "cardType": "Minion",
+      "classId": "Neutral",
+      "rarity": "Legendary",
+      "collectable": true,
+      "upgradeOfUid": null,
+      "playtestReady": true,
+      "costResource": "Star",
+      "costAmount": 10,
+      "attack": 3,
+      "health": 3,
+      "movement": 3,
+      "durability": 0,
+      "rulesText": "该随从获得的非永久加成变为永久加成。",
+      "arrows": [],
+      "tribes": [
+        "机械"
+      ],
+      "tags": [],
+      "artPath": "",
+      "artworkKey": "",
+      "artDescription": "",
+      "artDescriptionNeedsPolish": true,
+      "artRequest": 1,
+      "uid": "ffb8df23-e4bf-4f4a-b54f-b51049122859",
+      "parentUid": null,
+      "collectionKind": "Collectible",
+      "execution": {
+        "runtimeSupport": "Planned",
+        "reviewedDesignHash": null,
+        "properties": {
+          "constructionTarget": null,
+          "upgradeToCardIds": [],
+          "continuousEffectRefs": [],
+          "abilityRefs": [],
+          "runtimeSupportNote": "Awaiting generic mechanism integration and acceptance (2026-11-29).",
+          "positiveGainsPermanent": true,
+          "positiveGainMultiplier": 1
+        },
+        "keywordTags": [],
+        "arrowMode": "Permanent",
+        "abilities": [],
+        "continuousEffects": [],
+        "plans": []
+      }
+    },
+    {
+      "id": "FNG-048-UP",
+      "nameKey": "泰坦Z-原型机",
+      "englishName": "Titan Z Prototype Upgraded",
+      "cardType": "Minion",
+      "classId": "Neutral",
+      "rarity": "Legendary",
+      "collectable": false,
+      "upgradeOfUid": "ffb8df23-e4bf-4f4a-b54f-b51049122859",
+      "playtestReady": true,
+      "costResource": "Star",
+      "costAmount": 10,
+      "attack": 3,
+      "health": 3,
+      "movement": 3,
+      "durability": 0,
+      "rulesText": "该随从获得的非永久加成变为永久加成。该随从获得的所有加成数值翻倍。",
+      "arrows": [],
+      "tribes": [
+        "机械"
+      ],
+      "tags": [],
+      "artworkKey": "",
+      "artDescription": "",
+      "artDescriptionNeedsPolish": true,
+      "artRequest": 0,
+      "uid": "942f4f6e-3e62-40b0-bab0-fa28cf1a6cf7",
+      "parentUid": null,
+      "collectionKind": "NonCollectible",
+      "execution": {
+        "runtimeSupport": "Planned",
+        "reviewedDesignHash": null,
+        "properties": {
+          "constructionTarget": null,
+          "upgradeToCardIds": [],
+          "continuousEffectRefs": [],
+          "abilityRefs": [],
+          "runtimeSupportNote": "Awaiting generic mechanism integration and acceptance (2026-11-29).",
+          "positiveGainsPermanent": true,
+          "positiveGainMultiplier": 2
+        },
+        "keywordTags": [],
+        "arrowMode": "Permanent",
+        "abilities": [],
+        "continuousEffects": [],
+        "plans": []
+      }
+    },
+    {
+      "id": "FNG-UN-007",
+      "nameKey": "世界线橡皮擦",
+      "englishName": "Worldline Eraser",
+      "cardType": "Spell",
+      "classId": "Neutral",
+      "rarity": "Legendary",
+      "collectable": false,
+      "upgradeOfUid": null,
+      "playtestReady": true,
+      "costResource": "Star",
+      "costAmount": 10,
+      "durability": 0,
+      "rulesText": "入场：从己方套牌中选择一张非英雄牌，将双方套牌中该种类的所有普通版和升级版移除，并使该种类不再出现在己方后续刷新的商店中。",
+      "arrows": [
+        "NE"
+      ],
+      "tags": [],
+      "artPath": "",
+      "artworkKey": "",
+      "artDescription": "",
+      "artDescriptionNeedsPolish": true,
+      "artRequest": 1,
+      "uid": "70eb8fa0-6144-400c-b57e-7cbeb6849ea8",
+      "parentUid": null,
+      "collectionKind": "NonCollectible",
+      "execution": {
+        "runtimeSupport": "Planned",
+        "reviewedDesignHash": null,
+        "properties": {
+          "constructionTarget": null,
+          "runtimeSupportNote": "Awaiting generic mechanism integration and acceptance (2026-11-29).",
+          "upgradeToCardId": null,
+          "upgradeToCardIds": [],
+          "placeCost": null,
+          "arrowRules": [],
+          "quantitizedCardTags": [],
+          "continuousEffectRefs": [
+            "70eb8fa0-6144-400c-b57e-7cbeb6849ea8:entry"
+          ],
+          "grantableContinuousEffectRefs": [],
+          "abilityRefs": [],
+          "textValueBindings": []
+        },
+        "keywordTags": [],
+        "arrowMode": "Permanent",
+        "abilities": [],
+        "continuousEffects": [
+          {
+            "id": "70eb8fa0-6144-400c-b57e-7cbeb6849ea8:entry",
+            "lifetime": "WhileHostInBattlefield",
+            "activeCondition": {
+              "type": "Always"
+            },
+            "affectedScope": {
+              "query": "Self",
+              "host": "Host"
+            },
+            "contributions": [
+              {
+                "type": "TriggeredEffect",
+                "contributionId": "70eb8fa0-6144-400c-b57e-7cbeb6849ea8:entry:contribution",
+                "triggeredEffect": {
+                  "id": "70eb8fa0-6144-400c-b57e-7cbeb6849ea8:entry:trigger",
+                  "trigger": {
+                    "type": "Passive",
+                    "eventKind": "CardPlaced",
+                    "subject": "Self",
+                    "listenScope": "Self",
+                    "controllerRole": "Subject",
+                    "priority": 0,
+                    "filters": []
+                  },
+                  "bodyPlanRef": "70eb8fa0-6144-400c-b57e-7cbeb6849ea8:entry:body",
+                  "preparationPlanRef": "70eb8fa0-6144-400c-b57e-7cbeb6849ea8:entry:prepare",
+                  "executionTiming": "Slow"
+                }
+              }
+            ]
+          }
+        ],
+        "plans": [
+          {
+            "planVersion": 1,
+            "planId": "70eb8fa0-6144-400c-b57e-7cbeb6849ea8:entry:body",
+            "steps": [
+              {
+                "elementId": "exclude-own-shop-kind",
+                "apply": {
+                  "package": "ShopService",
+                  "args": {
+                    "operation": "ExcludeShopKind",
+                    "target": "$card"
+                  }
+                }
+              },
+              {
+                "elementId": "erase-owned-family",
+                "apply": {
+                  "package": "RemoveCardFamily",
+                  "args": {
+                    "target": "$card",
+                    "includeOpponent": true
+                  }
+                }
+              }
+            ],
+            "annotations": {
+              "rawRulesText": "入场：从己方套牌中选择一张非英雄牌，将双方套牌中该种类的所有普通版和升级版移除，并使该种类不再出现在己方后续刷新的商店中。",
+              "inputs": [
+                "card"
+              ]
+            }
+          },
+          {
+            "planVersion": 1,
+            "planId": "70eb8fa0-6144-400c-b57e-7cbeb6849ea8:entry:prepare",
+            "steps": [
+              {
+                "elementId": "select-card",
+                "select": {
+                  "saveAs": "card",
+                  "valueType": "Card",
+                  "scope": {
+                    "query": "OwnedZones",
+                    "zones": [
+                      "DrawPile",
+                      "DiscardPile",
+                      "Hand",
+                      "Battlefield"
+                    ],
+                    "filters": [
+                      {
+                        "field": "isHero",
+                        "op": "Equals",
+                        "value": false
+                      }
+                    ]
+                  },
+                  "policy": {
+                    "kind": "PlayerSelect",
+                    "min": 1,
+                    "max": 1,
+                    "canCancel": false
+                  }
+                }
+              }
+            ],
+            "annotations": {
+              "semanticRole": "ActivationPreparation",
+              "exports": [
+                "card"
+              ],
+              "rawRulesText": "入场：从己方套牌中选择一张非英雄牌，将双方套牌中该种类的所有普通版和升级版移除，并使该种类不再出现在己方后续刷新的商店中。"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "FNG-UN-007-UP",
+      "nameKey": "世界线橡皮擦",
+      "englishName": "Worldline Eraser Upgraded",
+      "cardType": "Spell",
+      "classId": "Neutral",
+      "rarity": "Legendary",
+      "collectable": false,
+      "upgradeOfUid": "70eb8fa0-6144-400c-b57e-7cbeb6849ea8",
+      "playtestReady": true,
+      "costResource": "Star",
+      "costAmount": 10,
+      "durability": 0,
+      "rulesText": "[保留] 入场：从己方套牌中选择一张非英雄牌，将双方套牌中该种类的所有普通版和升级版移除，并使该种类不再出现在己方后续刷新的商店中。",
+      "arrows": [
+        "NE"
+      ],
+      "tags": [],
+      "artPath": "",
+      "artworkKey": "",
+      "artDescription": "",
+      "artDescriptionNeedsPolish": true,
+      "artRequest": 0,
+      "uid": "657e3271-851f-4bc5-bffa-602f92c2de49",
+      "parentUid": null,
+      "collectionKind": "NonCollectible",
+      "execution": {
+        "runtimeSupport": "Planned",
+        "reviewedDesignHash": null,
+        "properties": {
+          "constructionTarget": null,
+          "runtimeSupportNote": "Awaiting generic mechanism integration and acceptance (2026-11-29).",
+          "upgradeToCardId": null,
+          "upgradeToCardIds": [],
+          "placeCost": null,
+          "arrowRules": [],
+          "quantitizedCardTags": [],
+          "continuousEffectRefs": [
+            "657e3271-851f-4bc5-bffa-602f92c2de49:entry"
+          ],
+          "grantableContinuousEffectRefs": [],
+          "abilityRefs": [],
+          "textValueBindings": []
+        },
+        "keywordTags": [
+          "Retain"
+        ],
+        "arrowMode": "Permanent",
+        "abilities": [],
+        "continuousEffects": [
+          {
+            "id": "657e3271-851f-4bc5-bffa-602f92c2de49:entry",
+            "lifetime": "WhileHostInBattlefield",
+            "activeCondition": {
+              "type": "Always"
+            },
+            "affectedScope": {
+              "query": "Self",
+              "host": "Host"
+            },
+            "contributions": [
+              {
+                "type": "TriggeredEffect",
+                "contributionId": "657e3271-851f-4bc5-bffa-602f92c2de49:entry:contribution",
+                "triggeredEffect": {
+                  "id": "657e3271-851f-4bc5-bffa-602f92c2de49:entry:trigger",
+                  "trigger": {
+                    "type": "Passive",
+                    "eventKind": "CardPlaced",
+                    "subject": "Self",
+                    "listenScope": "Self",
+                    "controllerRole": "Subject",
+                    "priority": 0,
+                    "filters": []
+                  },
+                  "bodyPlanRef": "657e3271-851f-4bc5-bffa-602f92c2de49:entry:body",
+                  "preparationPlanRef": "657e3271-851f-4bc5-bffa-602f92c2de49:entry:prepare",
+                  "executionTiming": "Slow"
+                }
+              }
+            ]
+          }
+        ],
+        "plans": [
+          {
+            "planVersion": 1,
+            "planId": "657e3271-851f-4bc5-bffa-602f92c2de49:entry:body",
+            "steps": [
+              {
+                "elementId": "exclude-own-shop-kind",
+                "apply": {
+                  "package": "ShopService",
+                  "args": {
+                    "operation": "ExcludeShopKind",
+                    "target": "$card"
+                  }
+                }
+              },
+              {
+                "elementId": "erase-owned-family",
+                "apply": {
+                  "package": "RemoveCardFamily",
+                  "args": {
+                    "target": "$card",
+                    "includeOpponent": true
+                  }
+                }
+              }
+            ],
+            "annotations": {
+              "rawRulesText": "[保留] 入场：从己方套牌中选择一张非英雄牌，将双方套牌中该种类的所有普通版和升级版移除，并使该种类不再出现在己方后续刷新的商店中。",
+              "inputs": [
+                "card"
+              ]
+            }
+          },
+          {
+            "planVersion": 1,
+            "planId": "657e3271-851f-4bc5-bffa-602f92c2de49:entry:prepare",
+            "steps": [
+              {
+                "elementId": "select-card",
+                "select": {
+                  "saveAs": "card",
+                  "valueType": "Card",
+                  "scope": {
+                    "query": "OwnedZones",
+                    "zones": [
+                      "DrawPile",
+                      "DiscardPile",
+                      "Hand",
+                      "Battlefield"
+                    ],
+                    "filters": [
+                      {
+                        "field": "isHero",
+                        "op": "Equals",
+                        "value": false
+                      }
+                    ]
+                  },
+                  "policy": {
+                    "kind": "PlayerSelect",
+                    "min": 1,
+                    "max": 1,
+                    "canCancel": false
+                  }
+                }
+              }
+            ],
+            "annotations": {
+              "semanticRole": "ActivationPreparation",
+              "exports": [
+                "card"
+              ],
+              "rawRulesText": "[保留] 入场：从己方套牌中选择一张非英雄牌，将双方套牌中该种类的所有普通版和升级版移除，并使该种类不再出现在己方后续刷新的商店中。"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "FNG-EV-038",
+      "nameKey": "存在抹除 I",
+      "englishName": "Existence Erasure I",
+      "cardType": "Event",
+      "classId": "Neutral",
+      "rarity": "Common",
+      "collectable": false,
+      "upgradeOfUid": null,
+      "playtestReady": true,
+      "costResource": "Star",
+      "costAmount": 0,
+      "durability": 0,
+      "rulesText": "选择套牌中的一张非英雄牌，将其移除，同时使该种类在商店中的出现权重额外衰减3次。",
+      "arrows": [],
+      "tags": [],
+      "artPath": "",
+      "artworkKey": "",
+      "artDescription": "",
+      "artDescriptionNeedsPolish": true,
+      "artRequest": 1,
+      "uid": "68881020-17bf-4286-b3eb-3afe80faf51b",
+      "parentUid": null,
+      "collectionKind": "NonCollectible",
+      "execution": {
+        "runtimeSupport": "Planned",
+        "reviewedDesignHash": null,
+        "properties": {
+          "constructionTarget": null,
+          "upgradeToCardIds": [],
+          "continuousEffectRefs": [
+            "68881020-17bf-4286-b3eb-3afe80faf51b:event"
+          ],
+          "abilityRefs": [],
+          "eventUnique": false,
+          "runtimeSupportNote": "Awaiting generic mechanism integration and acceptance (2026-11-29)."
+        },
+        "keywordTags": [],
+        "arrowMode": "Permanent",
+        "abilities": [],
+        "continuousEffects": [
+          {
+            "id": "68881020-17bf-4286-b3eb-3afe80faf51b:event",
+            "lifetime": "WhileHostExists",
+            "activeCondition": {
+              "type": "Always"
+            },
+            "affectedScope": {
+              "query": "Self",
+              "host": "Host"
+            },
+            "contributions": [
+              {
+                "type": "TriggeredEffect",
+                "contributionId": "68881020-17bf-4286-b3eb-3afe80faf51b:event:contribution",
+                "triggeredEffect": {
+                  "id": "68881020-17bf-4286-b3eb-3afe80faf51b:event:trigger",
+                  "trigger": {
+                    "type": "Passive",
+                    "eventKind": "EventResolved",
+                    "subject": "Self",
+                    "listenScope": "Self",
+                    "priority": 0,
+                    "filters": []
+                  },
+                  "bodyPlanRef": "68881020-17bf-4286-b3eb-3afe80faf51b:event:body"
+                }
+              }
+            ]
+          }
+        ],
+        "plans": [
+          {
+            "planVersion": 1,
+            "planId": "68881020-17bf-4286-b3eb-3afe80faf51b:event:body",
+            "steps": [
+              {
+                "elementId": "select-card",
+                "select": {
+                  "saveAs": "card",
+                  "valueType": "Card",
+                  "scope": {
+                    "query": "OwnedZones",
+                    "zones": [
+                      "DrawPile",
+                      "DiscardPile",
+                      "Hand",
+                      "Battlefield"
+                    ],
+                    "filters": [
+                      {
+                        "field": "isHero",
+                        "op": "Equals",
+                        "value": false
+                      }
+                    ]
+                  },
+                  "policy": {
+                    "kind": "PlayerSelect",
+                    "min": 1,
+                    "max": 1,
+                    "canCancel": false
+                  }
+                }
+              },
+              {
+                "elementId": "adjust-shop-kind",
+                "apply": {
+                  "package": "ShopService",
+                  "args": {
+                    "operation": "AdjustAcquisitionWeight",
+                    "target": "$card",
+                    "amount": 3
+                  }
+                }
+              },
+              {
+                "elementId": "remove-selected-card",
+                "apply": {
+                  "package": "TransferCard",
+                  "args": {
+                    "card": "$card",
+                    "requiredSourceOwner": "SourceController",
+                    "destinationZone": "Void"
+                  }
+                }
+              }
+            ],
+            "annotations": {
+              "rawRulesText": "选择套牌中的一张非英雄牌，将其移除，同时使该种类在商店中的出现权重额外衰减3次。"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "FNG-EV-039",
+      "nameKey": "存在抹除 II",
+      "englishName": "Existence Erasure II",
+      "cardType": "Event",
+      "classId": "Neutral",
+      "rarity": "Rare",
+      "collectable": false,
+      "upgradeOfUid": null,
+      "playtestReady": true,
+      "costResource": "Star",
+      "costAmount": 0,
+      "durability": 0,
+      "rulesText": "选择套牌中的一张非英雄牌，将其移除，并使该种类不再出现在你后续刷新的商店中。",
+      "arrows": [],
+      "tags": [],
+      "artPath": "",
+      "artworkKey": "",
+      "artDescription": "",
+      "artDescriptionNeedsPolish": true,
+      "artRequest": 1,
+      "uid": "01b84584-821b-40e5-8eb2-bd317d420c11",
+      "parentUid": null,
+      "collectionKind": "NonCollectible",
+      "execution": {
+        "runtimeSupport": "Planned",
+        "reviewedDesignHash": null,
+        "properties": {
+          "constructionTarget": null,
+          "upgradeToCardIds": [],
+          "continuousEffectRefs": [
+            "01b84584-821b-40e5-8eb2-bd317d420c11:event"
+          ],
+          "abilityRefs": [],
+          "eventUnique": false,
+          "runtimeSupportNote": "Awaiting generic mechanism integration and acceptance (2026-11-29)."
+        },
+        "keywordTags": [],
+        "arrowMode": "Permanent",
+        "abilities": [],
+        "continuousEffects": [
+          {
+            "id": "01b84584-821b-40e5-8eb2-bd317d420c11:event",
+            "lifetime": "WhileHostExists",
+            "activeCondition": {
+              "type": "Always"
+            },
+            "affectedScope": {
+              "query": "Self",
+              "host": "Host"
+            },
+            "contributions": [
+              {
+                "type": "TriggeredEffect",
+                "contributionId": "01b84584-821b-40e5-8eb2-bd317d420c11:event:contribution",
+                "triggeredEffect": {
+                  "id": "01b84584-821b-40e5-8eb2-bd317d420c11:event:trigger",
+                  "trigger": {
+                    "type": "Passive",
+                    "eventKind": "EventResolved",
+                    "subject": "Self",
+                    "listenScope": "Self",
+                    "priority": 0,
+                    "filters": []
+                  },
+                  "bodyPlanRef": "01b84584-821b-40e5-8eb2-bd317d420c11:event:body"
+                }
+              }
+            ]
+          }
+        ],
+        "plans": [
+          {
+            "planVersion": 1,
+            "planId": "01b84584-821b-40e5-8eb2-bd317d420c11:event:body",
+            "steps": [
+              {
+                "elementId": "select-card",
+                "select": {
+                  "saveAs": "card",
+                  "valueType": "Card",
+                  "scope": {
+                    "query": "OwnedZones",
+                    "zones": [
+                      "DrawPile",
+                      "DiscardPile",
+                      "Hand",
+                      "Battlefield"
+                    ],
+                    "filters": [
+                      {
+                        "field": "isHero",
+                        "op": "Equals",
+                        "value": false
+                      }
+                    ]
+                  },
+                  "policy": {
+                    "kind": "PlayerSelect",
+                    "min": 1,
+                    "max": 1,
+                    "canCancel": false
+                  }
+                }
+              },
+              {
+                "elementId": "adjust-shop-kind",
+                "apply": {
+                  "package": "ShopService",
+                  "args": {
+                    "operation": "ExcludeShopKind",
+                    "target": "$card"
+                  }
+                }
+              },
+              {
+                "elementId": "remove-selected-card",
+                "apply": {
+                  "package": "TransferCard",
+                  "args": {
+                    "card": "$card",
+                    "requiredSourceOwner": "SourceController",
+                    "destinationZone": "Void"
+                  }
+                }
+              }
+            ],
+            "annotations": {
+              "rawRulesText": "选择套牌中的一张非英雄牌，将其移除，并使该种类不再出现在你后续刷新的商店中。"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "FNG-EV-040",
+      "nameKey": "无痕-存在抹除",
+      "englishName": "Traceless Existence Erasure",
+      "cardType": "Event",
+      "classId": "Neutral",
+      "rarity": "Legendary",
+      "collectable": false,
+      "upgradeOfUid": null,
+      "playtestReady": true,
+      "costResource": "Star",
+      "costAmount": 0,
+      "durability": 0,
+      "rulesText": "[唯一] 获得一张「世界线橡皮擦」。",
+      "arrows": [],
+      "tags": [],
+      "artPath": "",
+      "artworkKey": "",
+      "artDescription": "",
+      "artDescriptionNeedsPolish": true,
+      "artRequest": 1,
+      "uid": "e3136c1c-f8f7-4839-aff0-46bed6ff4a3b",
+      "parentUid": null,
+      "collectionKind": "NonCollectible",
+      "execution": {
+        "runtimeSupport": "Implemented",
+        "reviewedDesignHash": "3864a291f6bcf9327c7c2ec9da8beff6154de331a8a240711d11288e7a1432f7",
+        "properties": {
+          "constructionTarget": null,
+          "upgradeToCardIds": [],
+          "continuousEffectRefs": [
+            "e3136c1c-f8f7-4839-aff0-46bed6ff4a3b:event"
+          ],
+          "abilityRefs": [],
+          "eventUnique": true
+        },
+        "keywordTags": [],
+        "arrowMode": "Permanent",
+        "abilities": [],
+        "continuousEffects": [
+          {
+            "id": "e3136c1c-f8f7-4839-aff0-46bed6ff4a3b:event",
+            "lifetime": "WhileHostExists",
+            "activeCondition": {
+              "type": "Always"
+            },
+            "affectedScope": {
+              "query": "Self",
+              "host": "Host"
+            },
+            "contributions": [
+              {
+                "type": "TriggeredEffect",
+                "contributionId": "e3136c1c-f8f7-4839-aff0-46bed6ff4a3b:event:contribution",
+                "triggeredEffect": {
+                  "id": "e3136c1c-f8f7-4839-aff0-46bed6ff4a3b:event:trigger",
+                  "trigger": {
+                    "type": "Passive",
+                    "eventKind": "EventResolved",
+                    "subject": "Self",
+                    "listenScope": "Self",
+                    "priority": 0,
+                    "filters": []
+                  },
+                  "bodyPlanRef": "e3136c1c-f8f7-4839-aff0-46bed6ff4a3b:event:body"
+                }
+              }
+            ]
+          }
+        ],
+        "plans": [
+          {
+            "planVersion": 1,
+            "planId": "e3136c1c-f8f7-4839-aff0-46bed6ff4a3b:event:body",
+            "steps": [
+              {
+                "elementId": "obtain-worldline-eraser",
+                "apply": {
+                  "package": "CreateCard",
+                  "args": {
+                    "cardId": "70eb8fa0-6144-400c-b57e-7cbeb6849ea8",
+                    "destinationZone": "DiscardPile",
+                    "quantity": 1
+                  }
+                }
+              }
+            ],
+            "annotations": {
+              "rawRulesText": "[唯一] 获得一张「世界线橡皮擦」。"
+            }
+          }
+        ]
+      }
     }
   ],
   "artworkVariants": {
@@ -34015,18 +35486,6 @@
       {
         "id": "oracle-crystal-spirit-01",
         "src": "./assets/card-art/oracle-crystal-spirit/oracle-crystal-spirit-01.png"
-      }
-    ],
-    "FNG-UN-007": [
-      {
-        "id": "lost-hollow-null-01",
-        "src": "./assets/card-art/lost-hollow-null/lost-hollow-null-01.png"
-      }
-    ],
-    "FNG-UN-010": [
-      {
-        "id": "hollow-time-lord-01",
-        "src": "./assets/card-art/hollow-time-lord/hollow-time-lord-01.png"
       }
     ],
     "FNG-019": [
@@ -34189,8 +35648,8 @@
     ],
     "FNG-034": [
       {
-        "id": "know-it-all-tiffany-01",
-        "src": "./assets/card-art/know-it-all-tiffany/know-it-all-tiffany-01.png"
+        "id": "mini-satellite-01",
+        "src": "./assets/card-art/mini-satellite/mini-satellite-01.png"
       }
     ],
     "FNG-026": [
@@ -34865,8 +36324,8 @@
     ],
     "FNG-035": [
       {
-        "id": "mini-satellite-01",
-        "src": "./assets/card-art/mini-satellite/mini-satellite-01.png"
+        "id": "know-it-all-tiffany-01",
+        "src": "./assets/card-art/know-it-all-tiffany/know-it-all-tiffany-01.png"
       }
     ],
     "SC-021": [
@@ -35204,6 +36663,20 @@
         "id": "glorious-radiation-01",
         "src": "./assets/card-art/glorious-radiation/glorious-radiation-01.png"
       }
+    ],
+    "FNG-034-UP": [],
+    "FNG-035-UP": [],
+    "FNG-UN-008": [
+      {
+        "id": "lost-hollow-null-01",
+        "src": "./assets/card-art/lost-hollow-null/lost-hollow-null-01.png"
+      }
+    ],
+    "FNG-UN-011": [
+      {
+        "id": "hollow-time-lord-01",
+        "src": "./assets/card-art/hollow-time-lord/hollow-time-lord-01.png"
+      }
     ]
   },
   "selectedArtworkIds": {
@@ -35217,8 +36690,6 @@
     "FNG-015": "puru-beast-cub-01",
     "FNG-022": "orbital-crystal-spirit-02",
     "FNG-024": "oracle-crystal-spirit-01",
-    "FNG-UN-007": "lost-hollow-null-01",
-    "FNG-UN-010": "hollow-time-lord-01",
     "FNG-019": "cargo-puru-beast-01",
     "FNG-004": "rare-star-ore-01",
     "FNG-006": "regular-bullet-01",
@@ -35242,7 +36713,7 @@
     "FNG-029": "creation-grove-healer-01",
     "FNG-032": "orbital-bombardment-01",
     "FNG-033": "elite-pantherkin-warrior-01",
-    "FNG-034": "know-it-all-tiffany-01",
+    "FNG-034": "mini-satellite-01",
     "FNG-026": "gold-wrench-engineer-01",
     "FNG-027": "titan-x-003-all-rounder-01",
     "FNG-028": "titan-x-003-assault-type-01",
@@ -35338,7 +36809,7 @@
     "SA-020": "general-foxnick-01",
     "SC-020": "guardian-halo-01",
     "AI-020-02": "project-augustus-01",
-    "FNG-035": "mini-satellite-01",
+    "FNG-035": "know-it-all-tiffany-01",
     "SC-021": "ashley-the-empowerer-01",
     "FNG-UN-002": "mercy-of-the-void-god-01",
     "AI-021": "shield-of-the-imperium-01",
@@ -35390,7 +36861,9 @@
     "FNG-EV-033": "lucky-meteor-ii-01",
     "FNG-EV-034": "lucky-meteor-iii-01",
     "FNG-EV-035": "lucky-meteor-iv-01",
-    "FNG-EV-037": "glorious-radiation-01"
+    "FNG-EV-037": "glorious-radiation-01",
+    "FNG-UN-008": "lost-hollow-null-01",
+    "FNG-UN-011": "hollow-time-lord-01"
   },
   "customRaces": [
     "机械",

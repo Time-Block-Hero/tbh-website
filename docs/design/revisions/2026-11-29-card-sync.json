@@ -1,0 +1,794 @@
+{
+  "date": "2026-11-29",
+  "scope": "Only playtestReady cards from website-editor-166; unadmitted designs preserved",
+  "admittedCount": 151,
+  "pending": [
+    {
+      "uid": "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8",
+      "id": "FNG-EV-036",
+      "name": "黛紫色星云"
+    },
+    {
+      "uid": "f5a7b77c-f3b4-4bf5-8566-26687e299bac",
+      "id": "FNG-047",
+      "name": "光能贯穿炮"
+    },
+    {
+      "uid": "20376ef3-51b6-4318-8650-a06824f630ad",
+      "id": "FNG-047-UP",
+      "name": "光能贯穿炮"
+    },
+    {
+      "uid": "ffb8df23-e4bf-4f4a-b54f-b51049122859",
+      "id": "FNG-048",
+      "name": "泰坦Z-原型机"
+    },
+    {
+      "uid": "942f4f6e-3e62-40b0-bab0-fa28cf1a6cf7",
+      "id": "FNG-048-UP",
+      "name": "泰坦Z-原型机"
+    },
+    {
+      "uid": "70eb8fa0-6144-400c-b57e-7cbeb6849ea8",
+      "id": "FNG-UN-007",
+      "name": "世界线橡皮擦"
+    },
+    {
+      "uid": "657e3271-851f-4bc5-bffa-602f92c2de49",
+      "id": "FNG-UN-007-UP",
+      "name": "世界线橡皮擦"
+    },
+    {
+      "uid": "68881020-17bf-4286-b3eb-3afe80faf51b",
+      "id": "FNG-EV-038",
+      "name": "存在抹除 I"
+    },
+    {
+      "uid": "01b84584-821b-40e5-8eb2-bd317d420c11",
+      "id": "FNG-EV-039",
+      "name": "存在抹除 II"
+    }
+  ],
+  "changes": [
+    {
+      "uid": "788f870d-9238-41c3-9e98-b2d2fb05cab2",
+      "id": "FNG-004",
+      "name": "稀有星能石",
+      "fields": [
+        "rulesText",
+        "execution"
+      ]
+    },
+    {
+      "uid": "ff1bbeff-7e7b-4715-99ff-a9f8814359f1",
+      "id": "FNG-005",
+      "name": "宝藏星能石",
+      "fields": [
+        "rulesText",
+        "execution"
+      ]
+    },
+    {
+      "uid": "793190df-3f0c-47d3-ba3d-d918f11badd8",
+      "id": "FNG-005-UP",
+      "name": "宝藏星能石",
+      "fields": [
+        "rulesText",
+        "execution"
+      ]
+    },
+    {
+      "uid": "55107dce-7e80-46bf-89b9-a339eb051f7d",
+      "id": "FNG-006-UP",
+      "name": "普通的子弹",
+      "fields": [
+        "rulesText",
+        "execution"
+      ]
+    },
+    {
+      "uid": "785a20ae-1c6f-4876-8bf2-7df3d436645a",
+      "id": "FNG-007-UP",
+      "name": "胶囊防护罩",
+      "fields": [
+        "rulesText",
+        "execution"
+      ]
+    },
+    {
+      "uid": "dd21e939-7227-4e9e-87ef-e020d66c80ca",
+      "id": "FNG-008",
+      "name": "星际司令麦哲伦",
+      "fields": [
+        "tribes",
+        "execution"
+      ]
+    },
+    {
+      "uid": "dadb0449-68f4-49d4-8fa5-bfb29099e3e0",
+      "id": "FNG-015",
+      "name": "幼崽噗噜兽",
+      "fields": [
+        "movement",
+        "execution"
+      ]
+    },
+    {
+      "uid": "d0c3c198-03a0-4ed3-b76b-5c4e5b442219",
+      "id": "FNG-015-UP",
+      "name": "幼崽噗噜兽",
+      "fields": [
+        "movement",
+        "execution"
+      ]
+    },
+    {
+      "uid": "774620fa-d879-4c02-8c43-bde70f4c2bb3",
+      "id": "FNG-019",
+      "name": "货运噗噜兽",
+      "fields": [
+        "costAmount",
+        "execution"
+      ]
+    },
+    {
+      "uid": "0bd5e5be-fb41-48b4-80a0-f839e50afcad",
+      "id": "FNG-019-UP",
+      "name": "货运噗噜兽",
+      "fields": [
+        "costAmount",
+        "execution"
+      ]
+    },
+    {
+      "uid": "c96fb3f1-9d06-4bac-88f7-2bf4a66a2f65",
+      "id": "FNG-022",
+      "name": "轨道晶灵",
+      "fields": [
+        "costAmount",
+        "execution"
+      ]
+    },
+    {
+      "uid": "d0037578-8ab8-4a10-bbc8-4ecd27e6389d",
+      "id": "FNG-022-UP",
+      "name": "轨道晶灵",
+      "fields": [
+        "costAmount",
+        "attack",
+        "execution"
+      ]
+    },
+    {
+      "uid": "bf071411-bdf6-41bb-847f-0e836ffffa17",
+      "id": "FNG-023",
+      "name": "日炎枪手",
+      "fields": [
+        "costAmount",
+        "movement",
+        "execution"
+      ]
+    },
+    {
+      "uid": "49526b0a-3c1a-4506-88f2-e929808e79c6",
+      "id": "FNG-023-UP",
+      "name": "日炎枪手",
+      "fields": [
+        "costAmount",
+        "health",
+        "execution"
+      ]
+    },
+    {
+      "uid": "d05dacfa-1ef2-4aec-a94d-6dd8d6d27d4d",
+      "id": "FNG-024",
+      "name": "谕晶",
+      "fields": [
+        "arrows",
+        "execution"
+      ]
+    },
+    {
+      "uid": "eaa0b099-8c83-41bd-8f35-9e7d572bc9d8",
+      "id": "FNG-024-UP",
+      "name": "谕晶",
+      "fields": [
+        "arrows",
+        "execution"
+      ]
+    },
+    {
+      "uid": "df060f7e-59a2-4f3b-8a60-572fbed47dec",
+      "id": "FNG-025",
+      "name": "星航恶兆-巨鳐",
+      "fields": [
+        "rulesText",
+        "arrows",
+        "execution"
+      ]
+    },
+    {
+      "uid": "4b40f3a6-24d7-4386-93fa-10f488e9df8c",
+      "id": "FNG-025-UP",
+      "name": "星航恶兆-巨鳐",
+      "fields": [
+        "rulesText",
+        "arrows",
+        "execution"
+      ]
+    },
+    {
+      "uid": "fe9569d6-b84c-4fe5-bcd4-03054d21ded5",
+      "id": "FNG-026",
+      "name": "「金扳手」工程师",
+      "fields": [
+        "costAmount",
+        "execution"
+      ]
+    },
+    {
+      "uid": "225d6de7-b416-479c-9268-e36699168649",
+      "id": "FNG-026-UP",
+      "name": "「金扳手」工程师",
+      "fields": [
+        "costAmount",
+        "rulesText",
+        "execution"
+      ]
+    },
+    {
+      "uid": "1be158d1-50ba-4f53-a52f-08696554c091",
+      "id": "FNG-027",
+      "name": "泰坦X-003综合型",
+      "fields": [
+        "attack",
+        "health",
+        "execution"
+      ]
+    },
+    {
+      "uid": "a93abcee-b375-41c4-bf98-6332518d3796",
+      "id": "FNG-027-UP",
+      "name": "泰坦X-003综合型",
+      "fields": [
+        "attack",
+        "health",
+        "execution"
+      ]
+    },
+    {
+      "uid": "2946ca82-3e15-40d8-93f8-55acfad43645",
+      "id": "FNG-028",
+      "name": "泰坦X-003强袭型",
+      "fields": [
+        "attack",
+        "execution"
+      ]
+    },
+    {
+      "uid": "ae23ad98-6005-4ae1-9174-064ad8c0db46",
+      "id": "FNG-028-UP",
+      "name": "泰坦X-003强袭型",
+      "fields": [
+        "attack",
+        "execution"
+      ]
+    },
+    {
+      "uid": "9818f4db-8848-4fc7-8c6e-79fadd38751f",
+      "id": "FNG-031",
+      "name": "黑市护甲贩",
+      "fields": [
+        "attack",
+        "execution"
+      ]
+    },
+    {
+      "uid": "6b3fbb6a-30bf-4385-9462-2677f99d6b53",
+      "id": "FNG-033",
+      "name": "精英豹人战士",
+      "fields": [
+        "attack",
+        "movement",
+        "execution"
+      ]
+    },
+    {
+      "uid": "f360b05a-5be4-4586-8004-34793dc51b67",
+      "id": "FNG-033-UP",
+      "name": "精英豹人战士",
+      "fields": [
+        "movement",
+        "execution"
+      ]
+    },
+    {
+      "uid": "fec9be8d-5655-413d-aaf2-e1a3027034c7",
+      "id": "FNG-035",
+      "name": "「百事通」蒂芙尼",
+      "fields": [
+        "id"
+      ]
+    },
+    {
+      "uid": "b822de11-e01a-42ff-8dc0-03744202c05b",
+      "id": "FNG-035-UP",
+      "name": "「百事通」蒂芙尼",
+      "fields": [
+        "id"
+      ]
+    },
+    {
+      "uid": "080140fa-2ebe-45ad-b64f-05f10904ac64",
+      "id": "FNG-034",
+      "name": "迷你卫星",
+      "fields": [
+        "id"
+      ]
+    },
+    {
+      "uid": "d61bdf24-ee18-455a-8b75-f06f737e0d63",
+      "id": "FNG-034-UP",
+      "name": "迷你卫星",
+      "fields": [
+        "id"
+      ]
+    },
+    {
+      "uid": "9e4b95f3-d09c-4577-a05d-b8e5612d2d5e",
+      "id": "FNG-036",
+      "name": "领域防护罩",
+      "fields": [
+        "rulesText",
+        "execution"
+      ]
+    },
+    {
+      "uid": "a292ef5b-2dad-4c95-af9a-7819a31491e9",
+      "id": "FNG-036-UP",
+      "name": "领域防护罩",
+      "fields": [
+        "rulesText",
+        "execution"
+      ]
+    },
+    {
+      "uid": "455cde9d-fbe7-4a12-94a9-df76ed1b2aca",
+      "id": "FNG-037",
+      "name": "护甲军需官",
+      "fields": [
+        "attack",
+        "execution"
+      ]
+    },
+    {
+      "uid": "3c93df63-a19c-4e99-9794-8a01f62bba32",
+      "id": "FNG-037-UP",
+      "name": "护甲军需官",
+      "fields": [
+        "attack",
+        "execution"
+      ]
+    },
+    {
+      "uid": "a212685b-0c59-46bb-85bb-bf7e43d2b3c2",
+      "id": "FNG-041",
+      "name": "家园卫士",
+      "fields": [
+        "attack",
+        "health",
+        "execution"
+      ]
+    },
+    {
+      "uid": "b02f29d1-05c3-4102-a7a7-db83fdd21b8a",
+      "id": "FNG-041-UP",
+      "name": "家园卫士",
+      "fields": [
+        "health",
+        "execution"
+      ]
+    },
+    {
+      "uid": "a886c5bc-e4f2-4f37-9f8e-6ab7d3163d36",
+      "id": "FNG-EV-009",
+      "name": "强身健体 I",
+      "fields": [
+        "rulesText",
+        "execution"
+      ]
+    },
+    {
+      "uid": "2dc5bf17-996e-4b08-b2ce-ee1b293f4f62",
+      "id": "FNG-EV-019",
+      "name": "零售商之夜",
+      "fields": [
+        "rulesText",
+        "execution"
+      ]
+    },
+    {
+      "uid": "d51e55e0-9165-4007-b4ff-ba0f2ef9c219",
+      "id": "FNG-EV-020",
+      "name": "奢侈品之夜",
+      "fields": [
+        "rulesText",
+        "execution"
+      ]
+    },
+    {
+      "uid": "73a6604d-68d6-4e08-b0a1-4357cf8e3e02",
+      "id": "FNG-EV-032",
+      "name": "幸运陨石 I",
+      "fields": [
+        "rulesText",
+        "execution"
+      ]
+    },
+    {
+      "uid": "dc1d8667-a035-4699-ab8e-a019d9fd8d79",
+      "id": "FNG-EV-033",
+      "name": "幸运陨石 II",
+      "fields": [
+        "rulesText",
+        "execution"
+      ]
+    },
+    {
+      "uid": "3ab4140d-6887-459b-8d54-18ea2e45b9e9",
+      "id": "FNG-EV-034",
+      "name": "幸运陨石 III",
+      "fields": [
+        "rulesText",
+        "execution"
+      ]
+    },
+    {
+      "uid": "a8ee2808-a01b-4e0c-9b93-cd9f7c27ee59",
+      "id": "FNG-EV-035",
+      "name": "幸运陨石 IV",
+      "fields": [
+        "rulesText",
+        "execution"
+      ]
+    },
+    {
+      "uid": "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8",
+      "id": "FNG-EV-036",
+      "name": "黛紫色星云",
+      "fields": [
+        "englishName",
+        "playtestReady",
+        "execution"
+      ]
+    },
+    {
+      "uid": "5f1f657c-8ccf-4296-bfbf-7be64aa4c2be",
+      "id": "FNG-046",
+      "name": "强力穿甲弹",
+      "fields": [
+        "id",
+        "nameKey",
+        "englishName",
+        "cardType",
+        "classId",
+        "rarity",
+        "collectable",
+        "upgradeOfUid",
+        "playtestReady",
+        "costResource",
+        "costAmount",
+        "durability",
+        "rulesText",
+        "arrows",
+        "tags",
+        "artPath",
+        "artworkKey",
+        "artDescription",
+        "artDescriptionNeedsPolish",
+        "artRequest",
+        "uid",
+        "parentUid",
+        "collectionKind",
+        "execution"
+      ]
+    },
+    {
+      "uid": "cfc5ed14-7af3-43f6-b5f2-c9fa71782e8d",
+      "id": "FNG-046-UP",
+      "name": "强力穿甲弹",
+      "fields": [
+        "id",
+        "nameKey",
+        "englishName",
+        "cardType",
+        "classId",
+        "rarity",
+        "collectable",
+        "upgradeOfUid",
+        "playtestReady",
+        "costResource",
+        "costAmount",
+        "durability",
+        "rulesText",
+        "arrows",
+        "tags",
+        "artworkKey",
+        "artDescription",
+        "artDescriptionNeedsPolish",
+        "artRequest",
+        "uid",
+        "parentUid",
+        "collectionKind",
+        "execution"
+      ]
+    },
+    {
+      "uid": "f5a7b77c-f3b4-4bf5-8566-26687e299bac",
+      "id": "FNG-047",
+      "name": "光能贯穿炮",
+      "fields": [
+        "id",
+        "nameKey",
+        "englishName",
+        "cardType",
+        "classId",
+        "rarity",
+        "collectable",
+        "upgradeOfUid",
+        "playtestReady",
+        "costResource",
+        "costAmount",
+        "durability",
+        "rulesText",
+        "arrows",
+        "tags",
+        "artPath",
+        "artworkKey",
+        "artDescription",
+        "artDescriptionNeedsPolish",
+        "artRequest",
+        "uid",
+        "parentUid",
+        "collectionKind",
+        "execution"
+      ]
+    },
+    {
+      "uid": "20376ef3-51b6-4318-8650-a06824f630ad",
+      "id": "FNG-047-UP",
+      "name": "光能贯穿炮",
+      "fields": [
+        "id",
+        "nameKey",
+        "englishName",
+        "cardType",
+        "classId",
+        "rarity",
+        "collectable",
+        "upgradeOfUid",
+        "playtestReady",
+        "costResource",
+        "costAmount",
+        "durability",
+        "rulesText",
+        "arrows",
+        "tags",
+        "artworkKey",
+        "artDescription",
+        "artDescriptionNeedsPolish",
+        "artRequest",
+        "uid",
+        "parentUid",
+        "collectionKind",
+        "execution"
+      ]
+    },
+    {
+      "uid": "ffb8df23-e4bf-4f4a-b54f-b51049122859",
+      "id": "FNG-048",
+      "name": "泰坦Z-原型机",
+      "fields": [
+        "id",
+        "nameKey",
+        "englishName",
+        "cardType",
+        "classId",
+        "rarity",
+        "collectable",
+        "upgradeOfUid",
+        "playtestReady",
+        "costResource",
+        "costAmount",
+        "attack",
+        "health",
+        "movement",
+        "durability",
+        "rulesText",
+        "arrows",
+        "tribes",
+        "tags",
+        "artPath",
+        "artworkKey",
+        "artDescription",
+        "artDescriptionNeedsPolish",
+        "artRequest",
+        "uid",
+        "parentUid",
+        "collectionKind",
+        "execution"
+      ]
+    },
+    {
+      "uid": "942f4f6e-3e62-40b0-bab0-fa28cf1a6cf7",
+      "id": "FNG-048-UP",
+      "name": "泰坦Z-原型机",
+      "fields": [
+        "id",
+        "nameKey",
+        "englishName",
+        "cardType",
+        "classId",
+        "rarity",
+        "collectable",
+        "upgradeOfUid",
+        "playtestReady",
+        "costResource",
+        "costAmount",
+        "attack",
+        "health",
+        "movement",
+        "durability",
+        "rulesText",
+        "arrows",
+        "tribes",
+        "tags",
+        "artworkKey",
+        "artDescription",
+        "artDescriptionNeedsPolish",
+        "artRequest",
+        "uid",
+        "parentUid",
+        "collectionKind",
+        "execution"
+      ]
+    },
+    {
+      "uid": "70eb8fa0-6144-400c-b57e-7cbeb6849ea8",
+      "id": "FNG-UN-007",
+      "name": "世界线橡皮擦",
+      "fields": [
+        "id",
+        "nameKey",
+        "englishName",
+        "cardType",
+        "classId",
+        "rarity",
+        "collectable",
+        "upgradeOfUid",
+        "playtestReady",
+        "costResource",
+        "costAmount",
+        "durability",
+        "rulesText",
+        "arrows",
+        "tags",
+        "artPath",
+        "artworkKey",
+        "artDescription",
+        "artDescriptionNeedsPolish",
+        "artRequest",
+        "uid",
+        "parentUid",
+        "collectionKind",
+        "execution"
+      ]
+    },
+    {
+      "uid": "68881020-17bf-4286-b3eb-3afe80faf51b",
+      "id": "FNG-EV-038",
+      "name": "存在抹除 I",
+      "fields": [
+        "id",
+        "nameKey",
+        "englishName",
+        "cardType",
+        "classId",
+        "rarity",
+        "collectable",
+        "upgradeOfUid",
+        "playtestReady",
+        "costResource",
+        "costAmount",
+        "durability",
+        "rulesText",
+        "arrows",
+        "tags",
+        "artPath",
+        "artworkKey",
+        "artDescription",
+        "artDescriptionNeedsPolish",
+        "artRequest",
+        "uid",
+        "parentUid",
+        "collectionKind",
+        "execution"
+      ]
+    },
+    {
+      "uid": "01b84584-821b-40e5-8eb2-bd317d420c11",
+      "id": "FNG-EV-039",
+      "name": "存在抹除 II",
+      "fields": [
+        "id",
+        "nameKey",
+        "englishName",
+        "cardType",
+        "classId",
+        "rarity",
+        "collectable",
+        "upgradeOfUid",
+        "playtestReady",
+        "costResource",
+        "costAmount",
+        "durability",
+        "rulesText",
+        "arrows",
+        "tags",
+        "artPath",
+        "artworkKey",
+        "artDescription",
+        "artDescriptionNeedsPolish",
+        "artRequest",
+        "uid",
+        "parentUid",
+        "collectionKind",
+        "execution"
+      ]
+    },
+    {
+      "uid": "e3136c1c-f8f7-4839-aff0-46bed6ff4a3b",
+      "id": "FNG-EV-040",
+      "name": "无痕-存在抹除",
+      "fields": [
+        "id",
+        "nameKey",
+        "englishName",
+        "cardType",
+        "classId",
+        "rarity",
+        "collectable",
+        "upgradeOfUid",
+        "playtestReady",
+        "costResource",
+        "costAmount",
+        "durability",
+        "rulesText",
+        "arrows",
+        "tags",
+        "artPath",
+        "artworkKey",
+        "artDescription",
+        "artDescriptionNeedsPolish",
+        "artRequest",
+        "uid",
+        "parentUid",
+        "collectionKind",
+        "execution"
+      ]
+    }
+  ],
+  "confirmedFollowups": [
+    "金扳手升级版临时+2",
+    "麦哲伦升级版军队",
+    "矿石扫描正文生成时选择最多三个当前空格",
+    "世界线橡皮擦新增升级版，仅新增保留",
+    "抹除效果不清理既有商店商品，禁售只影响后续刷新"
+  ],
+  "unadmittedDisplayIdMigration": {
+    "FNG-UN-007": "FNG-UN-008",
+    "FNG-UN-008": "FNG-UN-009",
+    "FNG-UN-009": "FNG-UN-010",
+    "FNG-UN-010": "FNG-UN-011"
+  }
+}

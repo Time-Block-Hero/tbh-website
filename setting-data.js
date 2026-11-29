@@ -1189,7 +1189,7 @@ window.__SETTING_DATA__ = {
       "identityNameIncludes": "蒂芙尼",
       "sources": [
         {
-          "cardId": "FNG-034",
+          "cardId": "FNG-035",
           "artworkKey": "know-it-all-tiffany",
           "name": "「百事通」蒂芙尼",
           "englishName": "Know-It-All Tiffany",
