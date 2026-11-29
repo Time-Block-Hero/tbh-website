@@ -32476,6 +32476,325 @@
         "targetVisibleHeightInTiles": 1.036842,
         "method": "first-idle body; one shared scale for all nine frames"
       }
+    },
+    {
+      "uid": "ffb8df23-e4bf-4f4a-b54f-b51049122859",
+      "status": "generated",
+      "atlasSrc": "./assets/chibi-review/ffb8df23-e4bf-4f4a-b54f-b51049122859/atlas.png",
+      "atlasSha256": "f0e2945b0ca4718bbf052728c26275de7d3caa815659d2071f1345e9b895f10b",
+      "frameCount": 9,
+      "layout": {
+        "schemaVersion": 1,
+        "sourceWidth": 1254,
+        "sourceHeight": 1254,
+        "columns": 3,
+        "rows": 3,
+        "nominalCellWidth": 418.0,
+        "nominalCellHeight": 418.0,
+        "frames": [
+          {
+            "rect": {
+              "x": 0,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5370813,
+              "y": 0.0789474
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5406699,
+              "y": 0.0789474
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5358852,
+              "y": 0.0789474
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4952153,
+              "y": 0.0909091
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5011962,
+              "y": 0.0909091
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5334928,
+              "y": 0.0885167
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4976077,
+              "y": 0.1076555
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.40311,
+              "y": 0.1076555
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4533493,
+              "y": 0.1028708
+            }
+          }
+        ],
+        "clips": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 3,
+            "loop": true
+          },
+          "move": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 6,
+            "loop": true
+          },
+          "hit": {
+            "frames": [
+              6
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "attack": {
+            "frames": [
+              7
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "effect": {
+            "frames": [
+              8
+            ],
+            "fps": 6,
+            "loop": false
+          }
+        }
+      },
+      "analysis": {
+        "xCuts": [
+          0,
+          418,
+          836,
+          1254
+        ],
+        "rowXCuts": [
+          [
+            0,
+            418,
+            836,
+            1254
+          ],
+          [
+            0,
+            418,
+            836,
+            1254
+          ],
+          [
+            0,
+            418,
+            836,
+            1254
+          ]
+        ],
+        "yCutsTopOrigin": [
+          0,
+          418,
+          836,
+          1254
+        ],
+        "columnYCutsTopOrigin": null,
+        "partitionStrategy": "row-first",
+        "warnings": [],
+        "outerEdgeContacts": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "frameMetrics": [
+          {
+            "index": 0,
+            "opaqueBoundsTopOrigin": [
+              46,
+              22,
+              374,
+              385
+            ],
+            "visibleWidthInTiles": 0.863,
+            "visibleHeightInTiles": 0.955
+          },
+          {
+            "index": 1,
+            "opaqueBoundsTopOrigin": [
+              39,
+              37,
+              369,
+              385
+            ],
+            "visibleWidthInTiles": 0.868,
+            "visibleHeightInTiles": 0.916
+          },
+          {
+            "index": 2,
+            "opaqueBoundsTopOrigin": [
+              44,
+              24,
+              367,
+              385
+            ],
+            "visibleWidthInTiles": 0.85,
+            "visibleHeightInTiles": 0.95
+          },
+          {
+            "index": 3,
+            "opaqueBoundsTopOrigin": [
+              33,
+              22,
+              378,
+              380
+            ],
+            "visibleWidthInTiles": 0.908,
+            "visibleHeightInTiles": 0.942
+          },
+          {
+            "index": 4,
+            "opaqueBoundsTopOrigin": [
+              63,
+              21,
+              357,
+              380
+            ],
+            "visibleWidthInTiles": 0.774,
+            "visibleHeightInTiles": 0.945
+          },
+          {
+            "index": 5,
+            "opaqueBoundsTopOrigin": [
+              46,
+              17,
+              366,
+              381
+            ],
+            "visibleWidthInTiles": 0.842,
+            "visibleHeightInTiles": 0.958
+          },
+          {
+            "index": 6,
+            "opaqueBoundsTopOrigin": [
+              52,
+              32,
+              356,
+              373
+            ],
+            "visibleWidthInTiles": 0.8,
+            "visibleHeightInTiles": 0.897
+          },
+          {
+            "index": 7,
+            "opaqueBoundsTopOrigin": [
+              23,
+              31,
+              403,
+              373
+            ],
+            "visibleWidthInTiles": 1.0,
+            "visibleHeightInTiles": 0.9
+          },
+          {
+            "index": 8,
+            "opaqueBoundsTopOrigin": [
+              33,
+              24,
+              402,
+              375
+            ],
+            "visibleWidthInTiles": 0.971,
+            "visibleHeightInTiles": 0.924
+          }
+        ],
+        "pivotMethod": "opaque bottom contact; inspect/override pivots for airborne poses"
+      },
+      "qaNotes": [],
+      "provenance": {
+        "sourceCardId": "FNG-048",
+        "sourceArtId": "titan-z-prototype-01",
+        "styleReferenceSha256": "2e75c2188a734691bd43a27a776baad9b0ba8bdac93bbb335c6ca90ed3d1660e",
+        "note": "本轮授权新制；agent已检查九帧身份、动作、透明间隔及边缘，用户美术验收待进行。"
+      }
     }
   ]
 }

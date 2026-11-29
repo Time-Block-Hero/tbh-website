@@ -2,53 +2,6 @@
   "date": "2026-11-29",
   "scope": "Only playtestReady cards from website-editor-166; unadmitted designs preserved",
   "admittedCount": 151,
-  "pending": [
-    {
-      "uid": "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8",
-      "id": "FNG-EV-036",
-      "name": "黛紫色星云"
-    },
-    {
-      "uid": "f5a7b77c-f3b4-4bf5-8566-26687e299bac",
-      "id": "FNG-047",
-      "name": "光能贯穿炮"
-    },
-    {
-      "uid": "20376ef3-51b6-4318-8650-a06824f630ad",
-      "id": "FNG-047-UP",
-      "name": "光能贯穿炮"
-    },
-    {
-      "uid": "ffb8df23-e4bf-4f4a-b54f-b51049122859",
-      "id": "FNG-048",
-      "name": "泰坦Z-原型机"
-    },
-    {
-      "uid": "942f4f6e-3e62-40b0-bab0-fa28cf1a6cf7",
-      "id": "FNG-048-UP",
-      "name": "泰坦Z-原型机"
-    },
-    {
-      "uid": "70eb8fa0-6144-400c-b57e-7cbeb6849ea8",
-      "id": "FNG-UN-007",
-      "name": "世界线橡皮擦"
-    },
-    {
-      "uid": "657e3271-851f-4bc5-bffa-602f92c2de49",
-      "id": "FNG-UN-007-UP",
-      "name": "世界线橡皮擦"
-    },
-    {
-      "uid": "68881020-17bf-4286-b3eb-3afe80faf51b",
-      "id": "FNG-EV-038",
-      "name": "存在抹除 I"
-    },
-    {
-      "uid": "01b84584-821b-40e5-8eb2-bd317d420c11",
-      "id": "FNG-EV-039",
-      "name": "存在抹除 II"
-    }
-  ],
   "changes": [
     {
       "uid": "788f870d-9238-41c3-9e98-b2d2fb05cab2",
@@ -790,5 +743,64 @@
     "FNG-UN-008": "FNG-UN-009",
     "FNG-UN-009": "FNG-UN-010",
     "FNG-UN-010": "FNG-UN-011"
-  }
+  },
+  "mechanismsImplemented": [
+    {
+      "uid": "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8",
+      "id": "FNG-EV-036",
+      "name": "黛紫色星云"
+    },
+    {
+      "uid": "f5a7b77c-f3b4-4bf5-8566-26687e299bac",
+      "id": "FNG-047",
+      "name": "光能贯穿炮"
+    },
+    {
+      "uid": "20376ef3-51b6-4318-8650-a06824f630ad",
+      "id": "FNG-047-UP",
+      "name": "光能贯穿炮"
+    },
+    {
+      "uid": "ffb8df23-e4bf-4f4a-b54f-b51049122859",
+      "id": "FNG-048",
+      "name": "泰坦Z-原型机"
+    },
+    {
+      "uid": "942f4f6e-3e62-40b0-bab0-fa28cf1a6cf7",
+      "id": "FNG-048-UP",
+      "name": "泰坦Z-原型机"
+    },
+    {
+      "uid": "70eb8fa0-6144-400c-b57e-7cbeb6849ea8",
+      "id": "FNG-UN-007",
+      "name": "世界线橡皮擦"
+    },
+    {
+      "uid": "657e3271-851f-4bc5-bffa-602f92c2de49",
+      "id": "FNG-UN-007-UP",
+      "name": "世界线橡皮擦"
+    },
+    {
+      "uid": "68881020-17bf-4286-b3eb-3afe80faf51b",
+      "id": "FNG-EV-038",
+      "name": "存在抹除 I"
+    },
+    {
+      "uid": "01b84584-821b-40e5-8eb2-bd317d420c11",
+      "id": "FNG-EV-039",
+      "name": "存在抹除 II"
+    }
+  ],
+  "pending": [],
+  "additionalConfirmedChanges": [
+    {
+      "uid": "df060f7e-59a2-4f3b-8a60-572fbed47dec",
+      "attack": 3
+    },
+    {
+      "uid": "4b40f3a6-24d7-4386-93fa-10f488e9df8c",
+      "attack": 6,
+      "movementDamage": 2
+    }
+  ]
 }

@@ -1,0 +1,18 @@
+# 鎏金科幻文明版画
+
+Built-in image generation. Input is previous original candidate, used only as edit target for composition and medium.
+
+Reference: /Users/jesusmicah/Documents/Time_Block_Hero/.worktrees/overhaul-website-167/assets/card-art/worldline-eraser-exploration/02-gilded-worlds-print.png
+
+Revise the supplied art into a sophisticated science-fantasy illustration for Time Block Hero. Keep the instantly recognizable worn ivory-and-coral rectangular RUBBER ERASER hovering prominently in the center, its worn corner, swirling slices of different worlds, and the beautiful paper-white void where existence is erased. Keep the artistic rendering language and dramatic compositional hierarchy. The eraser itself must stay a humble physical rubber eraser, NOT converted into a mechanical laser device. Change ALL the worlds and landscapes into the game's science-fiction environments. Completely remove medieval castles, fantasy palaces, gothic towers, ornamental ancient arches, crystal kingdoms, terrestrial forests, whales and oceans. Do not simply apply neon to the old buildings.
+
+Build six visibly distinct curved cross-sections of space civilizations and extraterrestrial surfaces spiraling behind the eraser:
+(1) Astra Imperium: deep crimson and charcoal-black heavy industrial urban engineering, a massive futuristic shipyard with rectilinear armored buildings, gantry scaffolds and a distant incomplete heavy Titan chassis as architecture-scale silhouette. It must look engineered, not a gothic castle.
+(2) Machine Heaven: white and pale-blue modular precision structures, an orbital server-city with floating concentric platform rings and luminous data interfaces; elegant clean geometric industrial forms.
+(3) Solar Church: white-gold coronal energy collectors and the curving rim of a Dyson ring against an orange-red sun, visibly engineered solar collection towers and heat radiators, no medieval religious building.
+(4) Skyborne Alliance: a deep-forest-green and dark-blood-red industrial punk repair dock with patched hull plates and improvised modular repair equipment, mechanically distinct from the clean white-blue structures.
+(5) An asteroid mining belt: an airless rough mineral asteroid surface cut by an open mining camp, low-gravity dust, distant small rocky bodies; no invented named planet, no alien creature.
+(6) A quiet lunar valley and sparse observation station, pale cratered extraterrestrial terrain under a black star field.
+These are visual environment interpretations from existing faction material directions and documented habitats; no invented historical symbols, flags, emblems or readable signs. World slices are richly rendered landscape cross-sections with separate skies and ground planes, NOT holographic screens. Where the eraser touches, entire built structures and star fields abruptly cease into pristine creamy absence; subtle crumbs, no laser beam, no explosions. Retain ordinary eraser versus incomprehensibly grand cosmic consequence. Keep the eraser plus key worlds in upper 65% for a top-square crop. Original rich imaginative art, no people, no character silhouettes, no creatures, no UI, no card frame, no border, no labels, letters, watermark or logo. Portrait 5:8 full-bleed artwork.
+STYLE PRIORITY: Preserve finely engraved woodcut hatching, boldly cut flat shapes, tactile colored paper and irregular metallic gold-leaf accents of the reference. Keep peacock teal, ink blue, terracotta, cream and gold; add local faction colors sparingly. A confident science-fantasy print, not generic glossy sci-fi concept art. Lower portrait has elegant sweeping dark engraved curves and gold-leaf dust. Clear negative space around the eraser.
+

@@ -6717,7 +6717,7 @@
         "collectable": true,
         "costResource": "Star",
         "costAmount": 10,
-        "attack": 2,
+        "attack": 3,
         "health": 5,
         "movement": 1,
         "durability": 0,
@@ -6739,7 +6739,7 @@
         "collectionKind": "Collectible",
         "execution": {
           "runtimeSupport": "Implemented",
-          "reviewedDesignHash": "7f9aa624617aa58c5876e28b4c758c32e8463485551a3378e10ae4126f2c06f1",
+          "reviewedDesignHash": "7d7d48e25d5298ebc788f606ff50ab83a8e5b0b8ec4104f21b2f9208531dec07",
           "properties": {
             "constructionTarget": null,
             "runtimeSupportNote": null,
@@ -6885,11 +6885,11 @@
         "collectable": false,
         "costResource": "Star",
         "costAmount": 10,
-        "attack": 4,
+        "attack": 6,
         "health": 10,
         "movement": 2,
         "durability": 0,
-        "rulesText": "[传送移动]该单位以瞬移代替普通路线移动，消耗1行动点，移动至任意敌方单位相邻的合法格子。该单位每次完成移动后，对其3x3范围内的所有敌方目标造成1点伤害。",
+        "rulesText": "[传送移动]该单位以瞬移代替普通路线移动，消耗1行动点，移动至任意敌方单位相邻的合法格子。该单位每次完成移动后，对其3x3范围内的所有敌方目标造成2点伤害。",
         "arrows": [
           "SW"
         ],
@@ -6906,7 +6906,7 @@
         "collectionKind": "NonCollectible",
         "execution": {
           "runtimeSupport": "Implemented",
-          "reviewedDesignHash": "2197fe3ebdae5fc3f72ad4d031899e7220e7b8aef35a368e9a8ae708a7cb0026",
+          "reviewedDesignHash": "7577671719005005df0f9cd64aee00718ce648dc99b8ccb34fbe2815ec767bbd",
           "properties": {
             "constructionTarget": null,
             "runtimeSupportNote": null,
@@ -7018,7 +7018,7 @@
                         "call": {
                           "name": "EffectValue",
                           "args": [
-                            1
+                            2
                           ],
                           "metadata": {
                             "kind": "Damage"
@@ -7031,7 +7031,7 @@
                 }
               ],
               "annotations": {
-                "rawRulesText": "[传送移动]该单位以瞬移代替普通路线移动，消耗1行动点，移动至任意敌方单位相邻的合法格子。该单位每次完成移动后，对其3x3范围内的所有敌方目标造成1点伤害。",
+                "rawRulesText": "[传送移动]该单位以瞬移代替普通路线移动，消耗1行动点，移动至任意敌方单位相邻的合法格子。该单位每次完成移动后，对其3x3范围内的所有敌方目标造成2点伤害。",
                 "sourceClauseIds": [
                   "clause-01"
                 ]
@@ -13997,7 +13997,7 @@
         "tags": [],
         "artPath": "",
         "artworkKey": "subspace-gate",
-        "artDescription": "Legendary artwork. A stable vertical space fissure opens inside an industrial ship compartment. A circular segmented mechanical containment frame fixes the thin cyan-white opening; the ordinary deck continues on both sides while beyond the seam a distant starfield bends into depth. Iconic moment of controlled impossible passage, strong asymmetrical low angle, a small unmarked technician silhouette for scale; no magic runes or medieval portal. Standalone Time-Block Hero card illustration, portrait 5:8 composition. Keep the principal subject and decisive action in the upper square crop with generous edge clearance; lower extension carries environmental depth. Premium industrial sci-fi ANIME illustration: authored contour lines, expressive anime faces where applicable, clear cel-shaped shadow and highlight groups, painterly atmosphere, matte ceramic/composite/metal and functional technology. Not photography, PBR, glossy 3D, generic fantasy or chibi. Artwork only: no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost or stat icons.",
+        "artDescription": "Use case: stylized-concept. Asset: a finished premium LEGENDARY sci-fi spell card illustration for \"Subspace Gate\", portrait exactly 5:8, 1000x1600 if supported. Art only, no card frame.\nPrimary concept: an actual traversable doorway connects two utterly different distant places. Artistic surrealist oil painting, visibly authored brushwork and delicate impasto, subtle canvas grain, masterful geometric composition and restrained chiaroscuro. NOT generic sci-fi anime, not photorealistic, not a 3D render.\nScene: a vast silent, pale ochre orbital platform with long clean architectonic shadows lies beneath a plum-black star sky. In the upper half stands a monumental narrow rectangular doorway in a razor-thin champagne-metal slab, slightly oblique to the camera. The doorway is OPEN and filled with a luminous faraway turquoise world: a calm ocean under a peach dawn, a small crescent in its sky, and simple distant futuristic spires. A single continuous stone walkway crosses the threshold: its near stretch belongs to the dark platform, its far stretch visibly continues through the doorway into the ocean-world architecture. The contrasting destination is visible only inside the door; outside remains dry dark space. The threshold casts warm reflected daylight onto the nearby platform. Folded architectural planes subtly make the two vanishing points impossible but the physical passage unmistakable. No destruction.\nComposition: decisive asymmetric monument and both sides of the threshold fully readable within the upper square crop; doorway around 36% of frame width, 44% of frame height, its top at 12%, all important structure above 62%. The lower third is broad quiet shadow and lead-in walkway. Awe through negative space, monumental stillness and deliberate color, not more detail. Warm ivory and burnt sienna outside against jade, coral and distant gold inside. Spectacular museum-quality imaginative painting with sophisticated painterly edges.\nConstraints: no people, faces, animals, vehicles, text, typography, logos, watermarks, symbols, runes, UI, card frame, decorative border. No circular ring, blue neon halo, crack/rift, black hole, explosion, debris, generic industrial hangar. This is an uncanny OPEN DOOR INTO ANOTHER PLACE, not a picture hanging on a wall. No references to existing characters or invented faction lore.",
         "artDescriptionNeedsPolish": false,
         "artRequest": 0,
         "uid": "1d356afd-21ee-4bec-9d40-fe289ee89af2",
@@ -18002,16 +18002,16 @@
         "arrows": [],
         "tags": [],
         "artPath": "",
-        "artworkKey": "",
-        "artDescription": "",
-        "artDescriptionNeedsPolish": true,
-        "artRequest": 1,
+        "artworkKey": "violet-nebula",
+        "artDescription": "Use case stylized-concept. Standalone vertical 5:8 Time-Block Hero card art for Epic event 'Violet Nebula'. Reference solely industrial SCI-FI ANIME rendering language, not characters/composition. A vast midnight violet nebula hangs over a tiny orbital trading outpost; its three sweeping gas folds converge like majestic curtains framing a sharply silhouetted convoy of modular freight capsules emerging from hyperspace. Dramatic ultra-wide environmental scale translated to a portrait, outpost anchored low right, nebula and converging cargo lanes dominant in upper square crop, no central reactor or human portrait. A crescent of hard magenta backlight silhouettes angular freight structures, cool lavender cloud masses and pale silver rim edges, a small warm amber docking beacon creates a restrained complementary contrast. Convey rare goods being drawn from the cosmos into a market, not literal playing cards in space. Crisp contour edges on hardware, designed cel value groups on vast nebular folds, painterly atmosphere. Bold simple silhouette relationships, no photographic galaxies, generic glossy3D or fantasy runes. Artwork only, no text watermark logos UI frame or decorative border.",
+        "artDescriptionNeedsPolish": false,
+        "artRequest": 0,
         "uid": "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8",
         "parentUid": null,
         "collectionKind": "NonCollectible",
         "execution": {
-          "runtimeSupport": "Planned",
-          "reviewedDesignHash": null,
+          "runtimeSupport": "Implemented",
+          "reviewedDesignHash": "a8efacdc942dc3514479666ca41ac41107c8b01d28481b0fb511774d2f50d309",
           "properties": {
             "constructionTarget": null,
             "upgradeToCardIds": [],
@@ -18020,7 +18020,7 @@
             ],
             "abilityRefs": [],
             "eventUnique": false,
-            "runtimeSupportNote": "Awaiting generic mechanism integration and acceptance (2026-11-29)."
+            "runtimeSupportNote": null
           },
           "keywordTags": [],
           "arrowMode": "Permanent",
@@ -33850,10 +33850,10 @@
         ],
         "tags": [],
         "artPath": "",
-        "artworkKey": "",
-        "artDescription": "",
-        "artDescriptionNeedsPolish": true,
-        "artRequest": 1,
+        "artworkKey": "heavy-armor-piercing-round",
+        "artDescription": "Generate a standalone portrait 5:8 card illustration for Time-Block Hero, 'Heavy Armor-Piercing Round', a rare 4-cost science-fiction spell. Use attached reference ONLY for industrial sci-fi ANIME rendering, not its characters or composition. One decisive extreme close-up: a long tungsten penetrator tears diagonally through two thick overlapping ceramic armor plates on an anonymous combat machine, exposing the black honeycomb beneath. The armor is visibly peeling outward before the projectile reaches the interior. Strong asymmetrical diagonal from lower left to upper right; tiny angular copper-orange sparks and chalk-white chips lead the eye, one frozen impact moment, black negative space behind. Upper square crop contains penetrator tip, breached armor and the whole readable action; lower extension contains diminishing fragments. Crisp authored contour lines, deliberate cel-shaped shadows, restrained painterly atmosphere, matte engineered materials, gunmetal/off-white with copper accent. Dramatic illustrated impact, not a still life of a bullet, not a blue glowing machine room. No humans necessary. No words, labels, logos, watermark, card borders, UI or symbols.",
+        "artDescriptionNeedsPolish": false,
+        "artRequest": 0,
         "uid": "5f1f657c-8ccf-4296-bfbf-7be64aa4c2be",
         "parentUid": null,
         "collectionKind": "Collectible",
@@ -34195,19 +34195,19 @@
         ],
         "tags": [],
         "artPath": "",
-        "artworkKey": "",
-        "artDescription": "",
-        "artDescriptionNeedsPolish": true,
-        "artRequest": 1,
+        "artworkKey": "photon-piercing-cannon",
+        "artDescription": "Standalone portrait 5:8 game card artwork 'Photon Piercing Cannon', an Epic expensive seven-cost SCI-FI ANIME spell. Attached reference is only for hybrid cel/painterly industrial anime style, never copy its people. Dramatic deep perspective along the barrel of a vast photon siege cannon on a carrier deck in space. The near muzzle and angular gun carriage dominate lower-left foreground; a sharply defined golden-white lance punches through three distant anonymous armored drone silhouettes along ONE receding line, their armor peeling into luminous segmented shock rings. Extreme foreshortening, asymmetrical diagonal depth, tiny targets give scale. Upper square crop clearly includes the epic beam path, multiple pierced targets and leading gun silhouette; lower extension holds the deck recoil mechanism. Almost black violet void, ivory ceramic gun plates, strong gold beam and restrained red-hot armor fragments. Authored ink contours, clean cel shadow masses, painterly cosmic haze, not photography or glossy 3D. Communicate immense firepower, a single unmistakable action, avoid clutter and generic blue reactor rooms. No text logos watermark UI frames decorative borders or icons.",
+        "artDescriptionNeedsPolish": false,
+        "artRequest": 0,
         "uid": "f5a7b77c-f3b4-4bf5-8566-26687e299bac",
         "parentUid": null,
         "collectionKind": "Collectible",
         "execution": {
-          "runtimeSupport": "Planned",
-          "reviewedDesignHash": null,
+          "runtimeSupport": "Implemented",
+          "reviewedDesignHash": "e0fc5d70f25ac88e66372c2166c52b00d7404539430f7ea464171348fd7522f0",
           "properties": {
             "constructionTarget": null,
-            "runtimeSupportNote": "Awaiting generic mechanism integration and acceptance (2026-11-29).",
+            "runtimeSupportNote": null,
             "upgradeToCardId": null,
             "upgradeToCardIds": [],
             "placeCost": null,
@@ -34445,11 +34445,11 @@
         "parentUid": null,
         "collectionKind": "NonCollectible",
         "execution": {
-          "runtimeSupport": "Planned",
-          "reviewedDesignHash": null,
+          "runtimeSupport": "Implemented",
+          "reviewedDesignHash": "100ad81fc845da23ee8b5f3f31ac8909ebdc02937bd865d3fbb88a710ee6749c",
           "properties": {
             "constructionTarget": null,
-            "runtimeSupportNote": "Awaiting generic mechanism integration and acceptance (2026-11-29).",
+            "runtimeSupportNote": null,
             "upgradeToCardId": null,
             "upgradeToCardIds": [],
             "placeCost": null,
@@ -34684,22 +34684,22 @@
         ],
         "tags": [],
         "artPath": "",
-        "artworkKey": "",
-        "artDescription": "",
-        "artDescriptionNeedsPolish": true,
-        "artRequest": 1,
+        "artworkKey": "titan-z-prototype",
+        "artDescription": "Standalone portrait 5:8 Time-Block Hero LEGENDARY high-cost minion card artwork 'Titan Z Prototype'. Use attached image only as premium industrial SCI-FI ANIME rendering reference. Design an unmistakable experimental bipedal machine, NOT a generic armoured soldier: broad ivory ceramic floating shoulder slabs, black exposed lattice spine, very compact faceless angular head with a thin horizontal amber sensor, powerful long reverse-jointed legs, a split asymmetrical chest plating around a black diamond-shaped energy sink. One enormous forearm is actively forming new solid ivory armor from gold energy ribbons, each formerly temporary energy fragment becoming a permanent interlocking mechanical plate. It stands in a shattered orbital test yard with snapped gantries and tiny unmarked maintenance drones far below, no human story invented. Extreme low camera near its leading heel, three-quarter view looking upward, foreshortened forming forearm thrust across frame, head/chest/formation gesture clearly inside the upper square crop; portrait lower extension gives legs and scale. Legendary charged stillness, powerful silhouette, high contrast ivory and obsidian with disciplined gold, burgundy storm haze and rimlit dust. Crisp illustrative contours, bold cel shadow groupings, painterly atmosphere, matte engineered materials. Not glossy 3D or photo, no blue reactor chamber. Artwork only, no letters numbers symbols logos watermark border or UI.",
+        "artDescriptionNeedsPolish": false,
+        "artRequest": 0,
         "uid": "ffb8df23-e4bf-4f4a-b54f-b51049122859",
         "parentUid": null,
         "collectionKind": "Collectible",
         "execution": {
-          "runtimeSupport": "Planned",
-          "reviewedDesignHash": null,
+          "runtimeSupport": "Implemented",
+          "reviewedDesignHash": "7f1b001d4f7c4e8ff872c0f8182f381dac891fba1bf3a049942262963ff98cc6",
           "properties": {
             "constructionTarget": null,
             "upgradeToCardIds": [],
             "continuousEffectRefs": [],
             "abilityRefs": [],
-            "runtimeSupportNote": "Awaiting generic mechanism integration and acceptance (2026-11-29).",
+            "runtimeSupportNote": null,
             "positiveGainsPermanent": true,
             "positiveGainMultiplier": 1
           },
@@ -34740,14 +34740,14 @@
         "parentUid": null,
         "collectionKind": "NonCollectible",
         "execution": {
-          "runtimeSupport": "Planned",
-          "reviewedDesignHash": null,
+          "runtimeSupport": "Implemented",
+          "reviewedDesignHash": "6959c97ab55b9fef39a10e20194c3b995427fb7a6283f3e77f30ae5f4a50ae6a",
           "properties": {
             "constructionTarget": null,
             "upgradeToCardIds": [],
             "continuousEffectRefs": [],
             "abilityRefs": [],
-            "runtimeSupportNote": "Awaiting generic mechanism integration and acceptance (2026-11-29).",
+            "runtimeSupportNote": null,
             "positiveGainsPermanent": true,
             "positiveGainMultiplier": 2
           },
@@ -34777,19 +34777,19 @@
         ],
         "tags": [],
         "artPath": "",
-        "artworkKey": "",
-        "artDescription": "",
-        "artDescriptionNeedsPolish": true,
-        "artRequest": 1,
+        "artworkKey": "worldline-eraser",
+        "artDescription": "# 鎏金科幻文明版画\n\nBuilt-in image generation. Input is previous original candidate, used only as edit target for composition and medium.\n\nReference: /Users/jesusmicah/Documents/Time_Block_Hero/.worktrees/overhaul-website-167/assets/card-art/worldline-eraser-exploration/02-gilded-worlds-print.png\n\nRevise the supplied art into a sophisticated science-fantasy illustration for Time Block Hero. Keep the instantly recognizable worn ivory-and-coral rectangular RUBBER ERASER hovering prominently in the center, its worn corner, swirling slices of different worlds, and the beautiful paper-white void where existence is erased. Keep the artistic rendering language and dramatic compositional hierarchy. The eraser itself must stay a humble physical rubber eraser, NOT converted into a mechanical laser device. Change ALL the worlds and landscapes into the game's science-fiction environments. Completely remove medieval castles, fantasy palaces, gothic towers, ornamental ancient arches, crystal kingdoms, terrestrial forests, whales and oceans. Do not simply apply neon to the old buildings.\n\nBuild six visibly distinct curved cross-sections of space civilizations and extraterrestrial surfaces spiraling behind the eraser:\n(1) Astra Imperium: deep crimson and charcoal-black heavy industrial urban engineering, a massive futuristic shipyard with rectilinear armored buildings, gantry scaffolds and a distant incomplete heavy Titan chassis as architecture-scale silhouette. It must look engineered, not a gothic castle.\n(2) Machine Heaven: white and pale-blue modular precision structures, an orbital server-city with floating concentric platform rings and luminous data interfaces; elegant clean geometric industrial forms.\n(3) Solar Church: white-gold coronal energy collectors and the curving rim of a Dyson ring against an orange-red sun, visibly engineered solar collection towers and heat radiators, no medieval religious building.\n(4) Skyborne Alliance: a deep-forest-green and dark-blood-red industrial punk repair dock with patched hull plates and improvised modular repair equipment, mechanically distinct from the clean white-blue structures.\n(5) An asteroid mining belt: an airless rough mineral asteroid surface cut by an open mining camp, low-gravity dust, distant small rocky bodies; no invented named planet, no alien creature.\n(6) A quiet lunar valley and sparse observation station, pale cratered extraterrestrial terrain under a black star field.\nThese are visual environment interpretations from existing faction material directions and documented habitats; no invented historical symbols, flags, emblems or readable signs. World slices are richly rendered landscape cross-sections with separate skies and ground planes, NOT holographic screens. Where the eraser touches, entire built structures and star fields abruptly cease into pristine creamy absence; subtle crumbs, no laser beam, no explosions. Retain ordinary eraser versus incomprehensibly grand cosmic consequence. Keep the eraser plus key worlds in upper 65% for a top-square crop. Original rich imaginative art, no people, no character silhouettes, no creatures, no UI, no card frame, no border, no labels, letters, watermark or logo. Portrait 5:8 full-bleed artwork.\nSTYLE PRIORITY: Preserve finely engraved woodcut hatching, boldly cut flat shapes, tactile colored paper and irregular metallic gold-leaf accents of the reference. Keep peacock teal, ink blue, terracotta, cream and gold; add local faction colors sparingly. A confident science-fantasy print, not generic glossy sci-fi concept art. Lower portrait has elegant sweeping dark engraved curves and gold-leaf dust. Clear negative space around the eraser.",
+        "artDescriptionNeedsPolish": false,
+        "artRequest": 0,
         "uid": "70eb8fa0-6144-400c-b57e-7cbeb6849ea8",
         "parentUid": null,
         "collectionKind": "NonCollectible",
         "execution": {
-          "runtimeSupport": "Planned",
-          "reviewedDesignHash": null,
+          "runtimeSupport": "Implemented",
+          "reviewedDesignHash": "ef78bea2780e163af74d03a872fc3986d040d79f9573bcb122d796a897188ac4",
           "properties": {
             "constructionTarget": null,
-            "runtimeSupportNote": "Awaiting generic mechanism integration and acceptance (2026-11-29).",
+            "runtimeSupportNote": null,
             "upgradeToCardId": null,
             "upgradeToCardIds": [],
             "placeCost": null,
@@ -34944,11 +34944,11 @@
         "parentUid": null,
         "collectionKind": "NonCollectible",
         "execution": {
-          "runtimeSupport": "Planned",
-          "reviewedDesignHash": null,
+          "runtimeSupport": "Implemented",
+          "reviewedDesignHash": "2b8adcc3f3acca2664b1c323ecffc5cc2ee045a9ce6239b33907e2e1139f6cbe",
           "properties": {
             "constructionTarget": null,
-            "runtimeSupportNote": "Awaiting generic mechanism integration and acceptance (2026-11-29).",
+            "runtimeSupportNote": null,
             "upgradeToCardId": null,
             "upgradeToCardIds": [],
             "placeCost": null,
@@ -35095,16 +35095,16 @@
         "arrows": [],
         "tags": [],
         "artPath": "",
-        "artworkKey": "",
-        "artDescription": "",
-        "artDescriptionNeedsPolish": true,
-        "artRequest": 1,
+        "artworkKey": "existence-erasure-i",
+        "artDescription": "Standalone portrait 5:8 Time-Block Hero COMMON event card illustration 'Existence Erasure I'. Use attached image only as industrial sci-fi ANIME visual style reference. One clean poetic idea in a quiet cargo depot: a single palm-sized matte ceramic cargo capsule on a maintenance rail is halfway dissolving into sharp pale cutout fragments under the thin rectangular scanning plane of a small robotic erasure head. Focus tightly on the capsule's disappearing silhouette, clear negative space where its other half was, an empty rail continuing behind it; modest industrial props only. High three-quarter close view, capsule and erasure action in upper square crop, a strong side-light makes the gap legible. Desaturated warm sandstone depot, charcoal machinery, fine pale turquoise scanning line; controlled cel shadows and expressive ink contours, no photograph or glossy3D. Dramatic through omission and geometry rather than huge explosions. No readable words, numbers, symbols, logos, watermark, border or UI.",
+        "artDescriptionNeedsPolish": false,
+        "artRequest": 0,
         "uid": "68881020-17bf-4286-b3eb-3afe80faf51b",
         "parentUid": null,
         "collectionKind": "NonCollectible",
         "execution": {
-          "runtimeSupport": "Planned",
-          "reviewedDesignHash": null,
+          "runtimeSupport": "Implemented",
+          "reviewedDesignHash": "5ecb384c85b673ef32bb482b73fcbfe99850f6daadb61bdbfe76716b70225ad6",
           "properties": {
             "constructionTarget": null,
             "upgradeToCardIds": [],
@@ -35113,7 +35113,7 @@
             ],
             "abilityRefs": [],
             "eventUnique": false,
-            "runtimeSupportNote": "Awaiting generic mechanism integration and acceptance (2026-11-29)."
+            "runtimeSupportNote": null
           },
           "keywordTags": [],
           "arrowMode": "Permanent",
@@ -35230,16 +35230,16 @@
         "arrows": [],
         "tags": [],
         "artPath": "",
-        "artworkKey": "",
-        "artDescription": "",
-        "artDescriptionNeedsPolish": true,
-        "artRequest": 1,
+        "artworkKey": "existence-erasure-ii",
+        "artDescription": "Standalone portrait 5:8 Time-Block Hero RARE event card illustration 'Existence Erasure II'. Reference only industrial SCI-FI ANIME rendering. At a futuristic orbital freight exchange, a single cargo container disappears from its suspended rack while its glowing transportation path is physically severed at a mechanical routing hub. A red-orange path ends abruptly in empty air; intact parallel rails continue into dim background, emphasizing that this one route will never be served again. View from inside the empty rectangular loading berth looking out across stacked industrial racks; enormous foreground brackets frame absence organically, NOT a drawn decorative border. The vanishing container edge and disconnected supply conduit are clear within upper square crop. Confident asymmetry, hard white rim light against dusty teal shadow, restrained burnt-orange accents, authored cel blocks, drawn mechanical detail and painterly haze. Not a common computer monitor, no holographic written interface, no explosions. No words, logos, watermarks, card frames or UI.",
+        "artDescriptionNeedsPolish": false,
+        "artRequest": 0,
         "uid": "01b84584-821b-40e5-8eb2-bd317d420c11",
         "parentUid": null,
         "collectionKind": "NonCollectible",
         "execution": {
-          "runtimeSupport": "Planned",
-          "reviewedDesignHash": null,
+          "runtimeSupport": "Implemented",
+          "reviewedDesignHash": "9d97cea4496e95da74641a3457f89274823bd7ede117a9672c0b9396373e793b",
           "properties": {
             "constructionTarget": null,
             "upgradeToCardIds": [],
@@ -35248,7 +35248,7 @@
             ],
             "abilityRefs": [],
             "eventUnique": false,
-            "runtimeSupportNote": "Awaiting generic mechanism integration and acceptance (2026-11-29)."
+            "runtimeSupportNote": null
           },
           "keywordTags": [],
           "arrowMode": "Permanent",
@@ -35364,10 +35364,10 @@
         "arrows": [],
         "tags": [],
         "artPath": "",
-        "artworkKey": "",
-        "artDescription": "",
-        "artDescriptionNeedsPolish": true,
-        "artRequest": 1,
+        "artworkKey": "traceless-existence-erasure",
+        "artDescription": "Built-in image_gen; input reference is 04-gilded-scifi-civilizations.png for eraser identity and medium only.\nRead card: 无痕-存在抹除 / [唯一] 获得一张「世界线橡皮擦」。\n\nCreate one new original science-fantasy legendary event card illustration, portrait 5:8 full bleed. Title for concept only, DO NOT WRITE ANY LETTERING: Traceless Existence Erasure. Its card effect is uniquely obtaining the Worldline Eraser. The supplied image is REFERENCE ONLY for the identity of the worn plain rubber eraser and the engraved gold-leaf printmaking medium. DO NOT reproduce its composition, its six world slices, city collage, or vortex.\n\nA radically different composition: a high overhead cosmic view of an immense interstellar navigation network, not a literal screen or UI map. Physical star systems, extremely tiny orbital rings, dots of ships and slender luminous voyage trajectories occupy a vast midnight-teal and indigo star field seen from above. Several gold-leaf trajectories, each a long elegantly engraved slightly curved line, approach from far-apart corners. They are simultaneously CUT OFF by an enormous asymmetrical clean ivory expanse of ABSENCE crossing the composition like a broad erased swath. Where the routes once continued, there are no fading lights, no debris battle, no explosion: star fields and route marks stop absolutely into clean paper. A few incompletely erased tiny orbital structures at the crisp boundary communicate the unimaginable scale. Restrained fragments of science-fiction infrastructure remain ONLY at the margins: mechanical orbital rings, a coral-red cargo ship silhouette, small solar panels and an airless moon. No medieval architecture, no landscape collage.\n\nAt the center of this clean emptiness, slightly above geometric center, the sole tangible object is a worn rectangular ivory rubber eraser with a muted dark coral-red end, exactly the same simple recognizable object identity as reference, no sleeve, no text. It has condensed out of the vanished network; a few tiny graphite-black dust specks and soft rubber crumbs near its worn tip suggest the last erased traces. The eraser is seen in clear three-quarter view despite the overhead navigation space. Make its size approximately one third of image width, visually strong but substantially smaller than the sweeping void to imply legendary scope. An elegant thin gold rim light, not a forcefield, separates it from the pale ground. The central void is the primary dramatic gesture; erased existence rather than destructive firepower.\n\nMedium: beautiful highly authored science-fantasy decorative printmaking, fine woodcut hatching, flat geometric shapes with tactile handmade-paper grain and selectively luminous irregular gold leaf. Deep peacock teal, ink midnight blue, warm ivory, gold and restrained terracotta-red. Retain printmaking aesthetics from the reference; no glossy 3D rendering, no anime, no techno-rifle, no trident mechanical device. Sophisticated asymmetric composition with disciplined negative space, a small number of long strong flight routes, extraordinary scale. Keep eraser and major interrupted routes within the upper 65% for top-square cropping; lower part extends the grand erased swath and distant interrupted navigation lines. No frame, border, card UI, graphic legend, words, letters, numbers, logos, labels or watermark; no humanoid characters, no faces. This is art of an impossible cosmic event, not a technical diagram.",
+        "artDescriptionNeedsPolish": false,
+        "artRequest": 0,
         "uid": "e3136c1c-f8f7-4839-aff0-46bed6ff4a3b",
         "parentUid": null,
         "collectionKind": "NonCollectible",
@@ -36499,6 +36499,18 @@
         {
           "id": "subspace-gate-01",
           "src": "./assets/card-art/subspace-gate/subspace-gate-01.png"
+        },
+        {
+          "id": "subspace-gate-02",
+          "src": "./assets/card-art/subspace-gate/subspace-gate-02.png"
+        },
+        {
+          "id": "subspace-gate-03",
+          "src": "./assets/card-art/subspace-gate/subspace-gate-03.png"
+        },
+        {
+          "id": "subspace-gate-04",
+          "src": "./assets/card-art/subspace-gate/subspace-gate-04.png"
         }
       ],
       "FNG-EV-007": [
@@ -36700,6 +36712,58 @@
           "id": "hollow-time-lord-01",
           "src": "./assets/card-art/hollow-time-lord/hollow-time-lord-01.png"
         }
+      ],
+      "FNG-046": [
+        {
+          "id": "heavy-armor-piercing-round-01",
+          "src": "./assets/card-art/heavy-armor-piercing-round/heavy-armor-piercing-round-01.png"
+        }
+      ],
+      "FNG-047": [
+        {
+          "id": "photon-piercing-cannon-01",
+          "src": "./assets/card-art/photon-piercing-cannon/photon-piercing-cannon-01.png"
+        }
+      ],
+      "FNG-048": [
+        {
+          "id": "titan-z-prototype-01",
+          "src": "./assets/card-art/titan-z-prototype/titan-z-prototype-01.png"
+        }
+      ],
+      "FNG-EV-036": [
+        {
+          "id": "violet-nebula-01",
+          "src": "./assets/card-art/violet-nebula/violet-nebula-01.png"
+        }
+      ],
+      "FNG-EV-038": [
+        {
+          "id": "existence-erasure-i-01",
+          "src": "./assets/card-art/existence-erasure-i/existence-erasure-i-01.png"
+        }
+      ],
+      "FNG-EV-039": [
+        {
+          "id": "existence-erasure-ii-01",
+          "src": "./assets/card-art/existence-erasure-ii/existence-erasure-ii-01.png"
+        }
+      ],
+      "FNG-UN-007": [
+        {
+          "id": "worldline-eraser-01",
+          "src": "./assets/card-art/worldline-eraser/worldline-eraser-01.png"
+        },
+        {
+          "id": "worldline-eraser-02",
+          "src": "./assets/card-art/worldline-eraser/worldline-eraser-02.png"
+        }
+      ],
+      "FNG-EV-040": [
+        {
+          "id": "traceless-existence-erasure-01",
+          "src": "./assets/card-art/traceless-existence-erasure/traceless-existence-erasure-01.png"
+        }
       ]
     },
     "selectedArtworkIds": {
@@ -36853,7 +36917,7 @@
       "FNG-UN-005": "armor-shard-01",
       "FNG-EV-005": "black-friday-i-01",
       "FNG-EV-006": "black-friday-ii-01",
-      "FNG-UN-006": "subspace-gate-01",
+      "FNG-UN-006": "subspace-gate-03",
       "FNG-EV-007": "black-friday-iii-01",
       "FNG-EV-008": "breakthrough-01",
       "FNG-EV-009": "conditioning-i-01",
@@ -36886,7 +36950,15 @@
       "FNG-EV-035": "lucky-meteor-iv-01",
       "FNG-EV-037": "glorious-radiation-01",
       "FNG-UN-008": "lost-hollow-null-01",
-      "FNG-UN-011": "hollow-time-lord-01"
+      "FNG-UN-011": "hollow-time-lord-01",
+      "FNG-046": "heavy-armor-piercing-round-01",
+      "FNG-047": "photon-piercing-cannon-01",
+      "FNG-048": "titan-z-prototype-01",
+      "FNG-EV-036": "violet-nebula-01",
+      "FNG-EV-038": "existence-erasure-i-01",
+      "FNG-EV-039": "existence-erasure-ii-01",
+      "FNG-UN-007": "worldline-eraser-01",
+      "FNG-EV-040": "traceless-existence-erasure-01"
     },
     "customRaces": [
       "机械",
@@ -36926,7 +36998,7 @@
   "source": {
     "repository": "https://github.com/Time-Block-Hero/tbh-website",
     "commit": null,
-    "cardsSha256": "18c2b5a182c4a1945194def8db337d31837f0992a3b80df42e4a370a42f4f9d9",
+    "cardsSha256": "60ecf08dab8e0eb034ed725d3cae226cb263f20b79ef869215af86cbc7578df9",
     "identityBridgeSha256": "c71406e41afc37f10d7dc0f02af716f7393680b5a2f8f62f59ad71e5286c4bb7",
     "sourceRevisionPath": "data/card-design-source-revision.json",
     "sourceRevisionId": "issue167-20261129-playtest151",
@@ -37003,8 +37075,8 @@
     {
       "uid": "01b84584-821b-40e5-8eb2-bd317d420c11",
       "execution": {
-        "runtimeSupport": "Planned",
-        "reviewedDesignHash": null,
+        "runtimeSupport": "Implemented",
+        "reviewedDesignHash": "9d97cea4496e95da74641a3457f89274823bd7ede117a9672c0b9396373e793b",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -37013,7 +37085,7 @@
           ],
           "abilityRefs": [],
           "eventUnique": false,
-          "runtimeSupportNote": "Awaiting generic mechanism integration and acceptance (2026-11-29)."
+          "runtimeSupportNote": null
         },
         "keywordTags": [],
         "arrowMode": "Permanent",
@@ -37111,7 +37183,7 @@
           }
         ]
       },
-      "executionSha256": "1bebcca37329c192016d63043c59e1da7f14a3c0db6de12b3e409ba948526549",
+      "executionSha256": "f15bbb8fb2ec59cb5cb450b0df2e35807262c1ac2a041b4c25178a5476a5628f",
       "displayId": "FNG-EV-039",
       "name": "存在抹除 II",
       "nameEn": "Existence Erasure II",
@@ -37133,8 +37205,13 @@
       "tags": [],
       "rulesText": "选择套牌中的一张非英雄牌，将其移除，并使该种类不再出现在你后续刷新的商店中。",
       "artwork": {
-        "key": null,
-        "selected": []
+        "key": "existence-erasure-ii",
+        "selected": [
+          {
+            "variantId": "existence-erasure-ii-01",
+            "sourcePath": "./assets/card-art/existence-erasure-ii/existence-erasure-ii-01.png"
+          }
+        ]
       }
     },
     {
@@ -42094,8 +42171,8 @@
         "key": "subspace-gate",
         "selected": [
           {
-            "variantId": "subspace-gate-01",
-            "sourcePath": "./assets/card-art/subspace-gate/subspace-gate-01.png"
+            "variantId": "subspace-gate-03",
+            "sourcePath": "./assets/card-art/subspace-gate/subspace-gate-03.png"
           }
         ]
       }
@@ -42103,11 +42180,11 @@
     {
       "uid": "20376ef3-51b6-4318-8650-a06824f630ad",
       "execution": {
-        "runtimeSupport": "Planned",
-        "reviewedDesignHash": null,
+        "runtimeSupport": "Implemented",
+        "reviewedDesignHash": "100ad81fc845da23ee8b5f3f31ac8909ebdc02937bd865d3fbb88a710ee6749c",
         "properties": {
           "constructionTarget": null,
-          "runtimeSupportNote": "Awaiting generic mechanism integration and acceptance (2026-11-29).",
+          "runtimeSupportNote": null,
           "upgradeToCardId": null,
           "upgradeToCardIds": [],
           "placeCost": null,
@@ -42318,7 +42395,7 @@
           }
         ]
       },
-      "executionSha256": "e1e50a4591f270c27752be0608fb96f402d510305bd84effd1bd9a89e54c64e7",
+      "executionSha256": "b57070870b384bfc72641664f962ee38fbb767fa7d8c63fc16f998141059abea",
       "displayId": "FNG-047-UP",
       "name": "光能贯穿炮",
       "nameEn": "Photon Piercing Cannon Upgraded",
@@ -42343,7 +42420,12 @@
       "rulesText": "入场：选择一个方向，以该方向上所有随从为目标，减少其3点护甲，然后对其造成4点伤害。",
       "artwork": {
         "key": null,
-        "selected": []
+        "selected": [
+          {
+            "variantId": "photon-piercing-cannon-01",
+            "sourcePath": "./assets/card-art/photon-piercing-cannon/photon-piercing-cannon-01.png"
+          }
+        ]
       }
     },
     {
@@ -48161,7 +48243,7 @@
       "uid": "4b40f3a6-24d7-4386-93fa-10f488e9df8c",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "2197fe3ebdae5fc3f72ad4d031899e7220e7b8aef35a368e9a8ae708a7cb0026",
+        "reviewedDesignHash": "7577671719005005df0f9cd64aee00718ce648dc99b8ccb34fbe2815ec767bbd",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -48273,7 +48355,7 @@
                       "call": {
                         "name": "EffectValue",
                         "args": [
-                          1
+                          2
                         ],
                         "metadata": {
                           "kind": "Damage"
@@ -48286,7 +48368,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "[传送移动]该单位以瞬移代替普通路线移动，消耗1行动点，移动至任意敌方单位相邻的合法格子。该单位每次完成移动后，对其3x3范围内的所有敌方目标造成1点伤害。",
+              "rawRulesText": "[传送移动]该单位以瞬移代替普通路线移动，消耗1行动点，移动至任意敌方单位相邻的合法格子。该单位每次完成移动后，对其3x3范围内的所有敌方目标造成2点伤害。",
               "sourceClauseIds": [
                 "clause-01"
               ]
@@ -48294,7 +48376,7 @@
           }
         ]
       },
-      "executionSha256": "7f7402b60116cca754d6b6bd914d98a6be7f715089ee309aa75b69be1c120e89",
+      "executionSha256": "b95cbfa5115fc3587df56f7e9c32e11ca6e2475e10f6f14ff2a101773c3279bb",
       "displayId": "FNG-025-UP",
       "name": "星航恶兆-巨鳐",
       "nameEn": "Starfaring Omen - Great Ray Upgraded",
@@ -48308,7 +48390,7 @@
       "costResource": "Star",
       "costAmount": 10,
       "durability": 0,
-      "attack": 4,
+      "attack": 6,
       "health": 10,
       "movement": 2,
       "arrows": [
@@ -48318,7 +48400,7 @@
         "星云体"
       ],
       "tags": [],
-      "rulesText": "[传送移动]该单位以瞬移代替普通路线移动，消耗1行动点，移动至任意敌方单位相邻的合法格子。该单位每次完成移动后，对其3x3范围内的所有敌方目标造成1点伤害。",
+      "rulesText": "[传送移动]该单位以瞬移代替普通路线移动，消耗1行动点，移动至任意敌方单位相邻的合法格子。该单位每次完成移动后，对其3x3范围内的所有敌方目标造成2点伤害。",
       "artwork": {
         "key": "starfaring-omen-great-ray-upgraded",
         "selected": [
@@ -49221,8 +49303,8 @@
         "key": null,
         "selected": [
           {
-            "variantId": "subspace-gate-01",
-            "sourcePath": "./assets/card-art/subspace-gate/subspace-gate-01.png"
+            "variantId": "subspace-gate-03",
+            "sourcePath": "./assets/card-art/subspace-gate/subspace-gate-03.png"
           }
         ]
       }
@@ -50234,8 +50316,13 @@
       "tags": [],
       "rulesText": "入场：选择一个方向，以该方向上第一个随从为目标，减少其2点护甲，然后对其造成2点伤害。",
       "artwork": {
-        "key": null,
-        "selected": []
+        "key": "heavy-armor-piercing-round",
+        "selected": [
+          {
+            "variantId": "heavy-armor-piercing-round-01",
+            "sourcePath": "./assets/card-art/heavy-armor-piercing-round/heavy-armor-piercing-round-01.png"
+          }
+        ]
       }
     },
     {
@@ -51381,11 +51468,11 @@
     {
       "uid": "657e3271-851f-4bc5-bffa-602f92c2de49",
       "execution": {
-        "runtimeSupport": "Planned",
-        "reviewedDesignHash": null,
+        "runtimeSupport": "Implemented",
+        "reviewedDesignHash": "2b8adcc3f3acca2664b1c323ecffc5cc2ee045a9ce6239b33907e2e1139f6cbe",
         "properties": {
           "constructionTarget": null,
-          "runtimeSupportNote": "Awaiting generic mechanism integration and acceptance (2026-11-29).",
+          "runtimeSupportNote": null,
           "upgradeToCardId": null,
           "upgradeToCardIds": [],
           "placeCost": null,
@@ -51514,7 +51601,7 @@
           }
         ]
       },
-      "executionSha256": "991685abbb42957b2b02b90cd9a6438e7a5f5bc449ad8810a3588da7509e2b28",
+      "executionSha256": "4d0da94a9d89a39625655b7cf993d79c4d41c4f48260996308fc5a177c6aff0d",
       "displayId": "FNG-UN-007-UP",
       "name": "世界线橡皮擦",
       "nameEn": "Worldline Eraser Upgraded",
@@ -51539,7 +51626,12 @@
       "rulesText": "[保留] 入场：从己方套牌中选择一张非英雄牌，将双方套牌中该种类的所有普通版和升级版移除，并使该种类不再出现在己方后续刷新的商店中。",
       "artwork": {
         "key": null,
-        "selected": []
+        "selected": [
+          {
+            "variantId": "worldline-eraser-01",
+            "sourcePath": "./assets/card-art/worldline-eraser/worldline-eraser-01.png"
+          }
+        ]
       }
     },
     {
@@ -51674,8 +51766,8 @@
     {
       "uid": "68881020-17bf-4286-b3eb-3afe80faf51b",
       "execution": {
-        "runtimeSupport": "Planned",
-        "reviewedDesignHash": null,
+        "runtimeSupport": "Implemented",
+        "reviewedDesignHash": "5ecb384c85b673ef32bb482b73fcbfe99850f6daadb61bdbfe76716b70225ad6",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -51684,7 +51776,7 @@
           ],
           "abilityRefs": [],
           "eventUnique": false,
-          "runtimeSupportNote": "Awaiting generic mechanism integration and acceptance (2026-11-29)."
+          "runtimeSupportNote": null
         },
         "keywordTags": [],
         "arrowMode": "Permanent",
@@ -51783,7 +51875,7 @@
           }
         ]
       },
-      "executionSha256": "5851739ac1e5eed4d0299eaf2d2f6504f116f339617c7414f0b88e1dfb487fdb",
+      "executionSha256": "c43ff591fd4813983fbe33ff7d6187b17ef62957d115f61dcdb163fedf653228",
       "displayId": "FNG-EV-038",
       "name": "存在抹除 I",
       "nameEn": "Existence Erasure I",
@@ -51805,8 +51897,13 @@
       "tags": [],
       "rulesText": "选择套牌中的一张非英雄牌，将其移除，同时使该种类在商店中的出现权重额外衰减3次。",
       "artwork": {
-        "key": null,
-        "selected": []
+        "key": "existence-erasure-i",
+        "selected": [
+          {
+            "variantId": "existence-erasure-i-01",
+            "sourcePath": "./assets/card-art/existence-erasure-i/existence-erasure-i-01.png"
+          }
+        ]
       }
     },
     {
@@ -52640,11 +52737,11 @@
     {
       "uid": "70eb8fa0-6144-400c-b57e-7cbeb6849ea8",
       "execution": {
-        "runtimeSupport": "Planned",
-        "reviewedDesignHash": null,
+        "runtimeSupport": "Implemented",
+        "reviewedDesignHash": "ef78bea2780e163af74d03a872fc3986d040d79f9573bcb122d796a897188ac4",
         "properties": {
           "constructionTarget": null,
-          "runtimeSupportNote": "Awaiting generic mechanism integration and acceptance (2026-11-29).",
+          "runtimeSupportNote": null,
           "upgradeToCardId": null,
           "upgradeToCardIds": [],
           "placeCost": null,
@@ -52771,7 +52868,7 @@
           }
         ]
       },
-      "executionSha256": "ae4e1c712d3f628f56a5db870a6af32f46243863e0d658628b938f5ea902d15c",
+      "executionSha256": "b8c044d7eb3371f3ad975b02b94036e7a8d45681d3fbb11a9e1ab506e262c5cc",
       "displayId": "FNG-UN-007",
       "name": "世界线橡皮擦",
       "nameEn": "Worldline Eraser",
@@ -52795,8 +52892,13 @@
       "tags": [],
       "rulesText": "入场：从己方套牌中选择一张非英雄牌，将双方套牌中该种类的所有普通版和升级版移除，并使该种类不再出现在己方后续刷新的商店中。",
       "artwork": {
-        "key": null,
-        "selected": []
+        "key": "worldline-eraser",
+        "selected": [
+          {
+            "variantId": "worldline-eraser-01",
+            "sourcePath": "./assets/card-art/worldline-eraser/worldline-eraser-01.png"
+          }
+        ]
       }
     },
     {
@@ -56000,14 +56102,14 @@
     {
       "uid": "942f4f6e-3e62-40b0-bab0-fa28cf1a6cf7",
       "execution": {
-        "runtimeSupport": "Planned",
-        "reviewedDesignHash": null,
+        "runtimeSupport": "Implemented",
+        "reviewedDesignHash": "6959c97ab55b9fef39a10e20194c3b995427fb7a6283f3e77f30ae5f4a50ae6a",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
           "continuousEffectRefs": [],
           "abilityRefs": [],
-          "runtimeSupportNote": "Awaiting generic mechanism integration and acceptance (2026-11-29).",
+          "runtimeSupportNote": null,
           "positiveGainsPermanent": true,
           "positiveGainMultiplier": 2
         },
@@ -56017,7 +56119,7 @@
         "continuousEffects": [],
         "plans": []
       },
-      "executionSha256": "cf51b9bd006df50d7be667bc5efecdc875247ac6f8cc2550cf3d011ae3f68d37",
+      "executionSha256": "b9dc3ffabc77eac78deb29e615f1b64ba72b11aefe6968ebec6cf94ab285f1cb",
       "displayId": "FNG-048-UP",
       "name": "泰坦Z-原型机",
       "nameEn": "Titan Z Prototype Upgraded",
@@ -56042,7 +56144,12 @@
       "rulesText": "该随从获得的非永久加成变为永久加成。该随从获得的所有加成数值翻倍。",
       "artwork": {
         "key": null,
-        "selected": []
+        "selected": [
+          {
+            "variantId": "titan-z-prototype-01",
+            "sourcePath": "./assets/card-art/titan-z-prototype/titan-z-prototype-01.png"
+          }
+        ]
       }
     },
     {
@@ -64911,7 +65018,12 @@
       "rulesText": "合成此卡时：将其永久变形为光能贯穿炮的普通版。",
       "artwork": {
         "key": null,
-        "selected": []
+        "selected": [
+          {
+            "variantId": "heavy-armor-piercing-round-01",
+            "sourcePath": "./assets/card-art/heavy-armor-piercing-round/heavy-armor-piercing-round-01.png"
+          }
+        ]
       }
     },
     {
@@ -67861,7 +67973,7 @@
       "uid": "df060f7e-59a2-4f3b-8a60-572fbed47dec",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "7f9aa624617aa58c5876e28b4c758c32e8463485551a3378e10ae4126f2c06f1",
+        "reviewedDesignHash": "7d7d48e25d5298ebc788f606ff50ab83a8e5b0b8ec4104f21b2f9208531dec07",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -68008,7 +68120,7 @@
       "costResource": "Star",
       "costAmount": 10,
       "durability": 0,
-      "attack": 2,
+      "attack": 3,
       "health": 5,
       "movement": 1,
       "arrows": [
@@ -69089,8 +69201,13 @@
       "tags": [],
       "rulesText": "[唯一] 获得一张「世界线橡皮擦」。",
       "artwork": {
-        "key": null,
-        "selected": []
+        "key": "traceless-existence-erasure",
+        "selected": [
+          {
+            "variantId": "traceless-existence-erasure-01",
+            "sourcePath": "./assets/card-art/traceless-existence-erasure/traceless-existence-erasure-01.png"
+          }
+        ]
       }
     },
     {
@@ -70085,8 +70202,8 @@
     {
       "uid": "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8",
       "execution": {
-        "runtimeSupport": "Planned",
-        "reviewedDesignHash": null,
+        "runtimeSupport": "Implemented",
+        "reviewedDesignHash": "a8efacdc942dc3514479666ca41ac41107c8b01d28481b0fb511774d2f50d309",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -70095,7 +70212,7 @@
           ],
           "abilityRefs": [],
           "eventUnique": false,
-          "runtimeSupportNote": "Awaiting generic mechanism integration and acceptance (2026-11-29)."
+          "runtimeSupportNote": null
         },
         "keywordTags": [],
         "arrowMode": "Permanent",
@@ -70163,7 +70280,7 @@
           }
         ]
       },
-      "executionSha256": "610da0ea8463a427b0bae28e85f0ec0ef42dd135f56dd4e4d225ccb7dc68baeb",
+      "executionSha256": "0486fac071a88cbab78ce02f38d5bf0d1bdc903d6ff33bb98ae308c76d22f559",
       "displayId": "FNG-EV-036",
       "name": "黛紫色星云",
       "nameEn": "Violet Nebula",
@@ -70185,8 +70302,13 @@
       "tags": [],
       "rulesText": "你下一次商店刷新的所有商品均为史诗品质卡牌，获得三次商店刷新。",
       "artwork": {
-        "key": null,
-        "selected": []
+        "key": "violet-nebula",
+        "selected": [
+          {
+            "variantId": "violet-nebula-01",
+            "sourcePath": "./assets/card-art/violet-nebula/violet-nebula-01.png"
+          }
+        ]
       }
     },
     {
@@ -71328,11 +71450,11 @@
     {
       "uid": "f5a7b77c-f3b4-4bf5-8566-26687e299bac",
       "execution": {
-        "runtimeSupport": "Planned",
-        "reviewedDesignHash": null,
+        "runtimeSupport": "Implemented",
+        "reviewedDesignHash": "e0fc5d70f25ac88e66372c2166c52b00d7404539430f7ea464171348fd7522f0",
         "properties": {
           "constructionTarget": null,
-          "runtimeSupportNote": "Awaiting generic mechanism integration and acceptance (2026-11-29).",
+          "runtimeSupportNote": null,
           "upgradeToCardId": null,
           "upgradeToCardIds": [],
           "placeCost": null,
@@ -71543,7 +71665,7 @@
           }
         ]
       },
-      "executionSha256": "01d9a1801031426cc313e357ffe43caba0a6116164b1f1d3085eee05d77bafe2",
+      "executionSha256": "52aa30054ae953f60ebeb0dac672b6fbed1dc334dd1fdb9c3213231b15adf884",
       "displayId": "FNG-047",
       "name": "光能贯穿炮",
       "nameEn": "Photon Piercing Cannon",
@@ -71567,8 +71689,13 @@
       "tags": [],
       "rulesText": "入场：选择一个方向，以该方向上所有随从为目标，减少其2点护甲，然后对其造成3点伤害。",
       "artwork": {
-        "key": null,
-        "selected": []
+        "key": "photon-piercing-cannon",
+        "selected": [
+          {
+            "variantId": "photon-piercing-cannon-01",
+            "sourcePath": "./assets/card-art/photon-piercing-cannon/photon-piercing-cannon-01.png"
+          }
+        ]
       }
     },
     {
@@ -73768,14 +73895,14 @@
     {
       "uid": "ffb8df23-e4bf-4f4a-b54f-b51049122859",
       "execution": {
-        "runtimeSupport": "Planned",
-        "reviewedDesignHash": null,
+        "runtimeSupport": "Implemented",
+        "reviewedDesignHash": "7f1b001d4f7c4e8ff872c0f8182f381dac891fba1bf3a049942262963ff98cc6",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
           "continuousEffectRefs": [],
           "abilityRefs": [],
-          "runtimeSupportNote": "Awaiting generic mechanism integration and acceptance (2026-11-29).",
+          "runtimeSupportNote": null,
           "positiveGainsPermanent": true,
           "positiveGainMultiplier": 1
         },
@@ -73785,7 +73912,7 @@
         "continuousEffects": [],
         "plans": []
       },
-      "executionSha256": "4a46be6bb4ebdf90c1a3eeacc3130daea7a264ef0d2ee32682830122b53f43f7",
+      "executionSha256": "37bc5282bf3457b4ddbb746842a607a2019d5bae0c0cb8ddb4c27b4422cc8d3a",
       "displayId": "FNG-048",
       "name": "泰坦Z-原型机",
       "nameEn": "Titan Z Prototype",
@@ -73809,8 +73936,13 @@
       "tags": [],
       "rulesText": "该随从获得的非永久加成变为永久加成。",
       "artwork": {
-        "key": null,
-        "selected": []
+        "key": "titan-z-prototype",
+        "selected": [
+          {
+            "variantId": "titan-z-prototype-01",
+            "sourcePath": "./assets/card-art/titan-z-prototype/titan-z-prototype-01.png"
+          }
+        ]
       }
     }
   ],
