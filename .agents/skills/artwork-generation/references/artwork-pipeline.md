@@ -24,9 +24,17 @@ Do not restore legacy `flavorText`, `aiText`, or `cardImages` fields.
 
 Legendary cards must pass the shared reference's clarity gate before generation. A non-empty prompt is not sufficient when its defining identity, story beat, situation, or composition remains ambiguous.
 
-## Default style bridge
+## Approved style palette (2026-11-29)
 
-- Use `$artifact-template-industrial-sci-fi-anime` for every generated card-art variant unless the user explicitly requests a different style for the current task.
+The user requested visual diversity beyond one anime-game reference. Select the medium for the card's concept: industrial sci-fi anime for character/action readability; surreal oil painting for spatial concepts and dramatic atmosphere; decorative printmaking for iconic legendary symbols; watercolor for memory or disappearance. Preserve the sci-fi world and established faction/creature identity in every medium. Do not invent new civilizations or lore to fill a composition.
+
+Worldline Eraser establishes a central recognizable worn eraser with swirling slices of the game's civilizations and extraterrestrial environments. Subspace Gate uses an artistic, visibly traversable passage between spaces. These concept approvals permit autonomous composition exploration; they are not approval of unrelated lore changes.
+
+Do not attach the old character reference to other media. Reference content leakage (characters, costumes, machinery or composition) is a failed output. Use a previously approved card only for its required identity or explicitly selected visual language. Save distinct candidates in the editor; preserve the user's selected image unless replacement was requested.
+
+## Industrial Sci-Fi Anime bridge
+
+- Use `$artifact-template-industrial-sci-fi-anime` when Industrial Sci-Fi Anime is the chosen medium.
 - Let that template resolve its retained PNG through its own `artifact-template.json`; never copy, edit, or hardcode the retained reference path into project data.
 - Pass the retained PNG to `$imagegen` as a style reference and pass the card's polished `artDescription` as the content brief.
 - Preserve the template's premium industrial sci-fi anime rendering language: crisp anime silhouettes, hybrid cel-and-painterly surfaces, engineered materials, restrained accent colors, and cinematic atmosphere.
@@ -35,7 +43,7 @@ Legendary cards must pass the shared reference's clarity gate before generation.
 
 ## Style acceptance gate
 
-Every generated image must read immediately as both **anime illustration** and **science fiction** before it can be registered or selected.
+Every image must clearly express the selected artistic medium and the science-fiction setting. The following anime-specific checks apply only to the Industrial Sci-Fi Anime direction; approved painterly or printmaking approaches use their own visible brushwork, material, line and value language.
 
 - Anime evidence must remain visible even on object, landscape, spell, and creature cards: authored contour lines or crisp silhouette edges, deliberate cel-shaped value groups, simplified designed highlight shapes, controlled color blocking, and painterly rather than photographic atmosphere.
 - Science-fiction evidence must be specific and functional: engineered ceramic, composite, metal, energy, architecture, mechanisms, or faction technology with believable construction and material logic. Decorative glow by itself is not enough.
