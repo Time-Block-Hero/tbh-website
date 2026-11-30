@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revisionId": "issue167-20261129-playtest151",
+  "revisionId": "issue167-20261129-playtest150",
   "approvalUrl": "https://github.com/Time-Block-Hero/time-block-hero-unified/issues/167",
   "status": "DesignApproved_ExecutionNotValidated",
   "identityBridgeSha256": "c71406e41afc37f10d7dc0f02af716f7393680b5a2f8f62f59ad71e5286c4bb7",
@@ -262,7 +262,6 @@
     "e66c2fd5-ee14-4cb1-b55e-094324214830",
     "e76d3fa9-25b8-4f46-8147-cea3188daa1c",
     "e7d3fe6a-821b-4c83-b660-1ada41ee2368",
-    "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8",
     "ea18dc9c-79f3-46e5-8db8-8bf1211b6073",
     "eaa0b099-8c83-41bd-8f35-9e7d572bc9d8",
     "eae5f157-9d0f-41c4-a674-a989dc4007d5",
@@ -287,5 +286,13 @@
     "ff153fcb-5387-455c-b673-ecf2d9ddfbc2",
     "ff1bbeff-7e7b-4715-99ff-a9f8814359f1",
     "ffb8df23-e4bf-4f4a-b54f-b51049122859"
+  ],
+  "previousRevisionId": "issue167-20261129-playtest151",
+  "approvedRetiredCards": [
+    {
+      "uid": "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8",
+      "name": "黛紫色星云",
+      "reason": "用户删除该事件，下一次史诗商店刷新限制并入银河商道 III；不以编号映射为其他事件。"
+    }
   ]
 }

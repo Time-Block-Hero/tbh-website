@@ -1700,8 +1700,8 @@
         "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Legendary minion. Interstellar Commander Magellan is a tall, powerfully built adult man with swept-back white hair and a stern weathered face, wearing an iconic white fleet-command greatcoat over layered navy technical uniform, matte ceramic shoulder armor, gloves, gold navigation trim, and a long asymmetric command mantle. At the decisive moment aboard his flagship's panoramic command prow, he points one gloved hand toward the enemy formation while two fallen Space Soldiers reconstitute from cyan archive particles at his upper-left and upper-right flanks, answering his order from the discard. Use a dramatic tilted low-angle composition: Magellan's face, pointing gesture, white silhouette, and both returning soldiers dominate the upper square crop; the lower portrait extension reveals his vast neutral merchant-fleet turning beneath him across a star-filled battlefield, with converging ship trails reinforcing his command line. Singular Legendary storytelling, intentional asymmetry, exceptional material finish, premium industrial sci-fi anime rendering, crisp original facial design, white and navy against deep space, disciplined cyan resurrection light and warm gold rim light. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
         "artDescriptionNeedsPolish": false,
         "artRequest": 0,
-        "attack": 3,
-        "health": 6,
+        "attack": 4,
+        "health": 7,
         "movement": 3,
         "tribes": [
           "军队"
@@ -1711,7 +1711,7 @@
         "collectionKind": "Collectible",
         "execution": {
           "runtimeSupport": "Implemented",
-          "reviewedDesignHash": "3a0c04af726c35c5222ff4bced9c421bde8314b31d4b7cbaa06a26f99761dec6",
+          "reviewedDesignHash": "8ac736aeb252584a78406779351025f3d4f64797fb762dbddfc335f1c12078d7",
           "properties": {
             "constructionTarget": null,
             "runtimeSupportNote": null,
@@ -1874,7 +1874,7 @@
         "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Legendary minion. Interstellar Commander Magellan is a tall, powerfully built adult man with swept-back white hair and a stern weathered face, wearing an iconic white fleet-command greatcoat over layered navy technical uniform, matte ceramic shoulder armor, gloves, gold navigation trim, and a long asymmetric command mantle. At the decisive moment aboard his flagship's panoramic command prow, he points one gloved hand toward the enemy formation while two fallen Space Soldiers reconstitute from cyan archive particles at his upper-left and upper-right flanks, answering his order from the discard. Use a dramatic tilted low-angle composition: Magellan's face, pointing gesture, white silhouette, and both returning soldiers dominate the upper square crop; the lower portrait extension reveals his vast neutral merchant-fleet turning beneath him across a star-filled battlefield, with converging ship trails reinforcing his command line. Singular Legendary storytelling, intentional asymmetry, exceptional material finish, premium industrial sci-fi anime rendering, crisp original facial design, white and navy against deep space, disciplined cyan resurrection light and warm gold rim light. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
         "artDescriptionNeedsPolish": false,
         "artRequest": 0,
-        "attack": 4,
+        "attack": 6,
         "health": 10,
         "movement": 4,
         "tribes": [
@@ -1885,7 +1885,7 @@
         "collectionKind": "NonCollectible",
         "execution": {
           "runtimeSupport": "Implemented",
-          "reviewedDesignHash": "b1d83cad40fa5ae22affc1d53e2441e822f15c27a9ba28b64cdd5eee0ddf348b",
+          "reviewedDesignHash": "e305f66b60fbc7cb4cfae9b737a7b8312af238e31f3cdba233d85ee15cff61fd",
           "properties": {
             "constructionTarget": null,
             "runtimeSupportNote": null,
@@ -2038,7 +2038,7 @@
         "rarity": "Epic",
         "collectable": true,
         "costResource": "Star",
-        "costAmount": 4,
+        "costAmount": 5,
         "durability": 0,
         "rulesText": "入场：[快速] 抽2张牌。",
         "arrows": [
@@ -2055,7 +2055,7 @@
         "collectionKind": "Collectible",
         "execution": {
           "runtimeSupport": "Implemented",
-          "reviewedDesignHash": "bc04bbf4256b01f8eb655c6860901cd7ea6a088a23bf0a4520d032d075618ed7",
+          "reviewedDesignHash": "2aa98abad88e1a41904e3556acd3a255c57d4eac22005ecdf1bbd7ab562ac0ca",
           "properties": {
             "constructionTarget": null,
             "runtimeSupportNote": null,
@@ -2152,7 +2152,7 @@
         "rarity": "Epic",
         "collectable": false,
         "costResource": "Star",
-        "costAmount": 4,
+        "costAmount": 5,
         "durability": 0,
         "rulesText": "入场：[快速] 抽4张牌。",
         "arrows": [
@@ -2168,7 +2168,7 @@
         "collectionKind": "NonCollectible",
         "execution": {
           "runtimeSupport": "Implemented",
-          "reviewedDesignHash": "c8c4a6ecdddf51fbe9038bbedc966938dbc5109ea17d52d9b6e7e04e24cbb38e",
+          "reviewedDesignHash": "436dfd881fa1b29da4120336c9cc618f5deae07192370f4424ec5158cafbe0a0",
           "properties": {
             "constructionTarget": null,
             "runtimeSupportNote": null,
@@ -6390,7 +6390,7 @@
         "health": 4,
         "movement": 1,
         "durability": 0,
-        "rulesText": "发动：从你的牌堆随机展示最多三张牌，选择一张，无视通常放置规则将其放置于自身⬆️方格子，并触发其入场效果。",
+        "rulesText": "发动：从你的牌堆随机展示最多三张法术牌，选择一张，无视通常放置规则将其放置于自身⬆️方格子，并触发其入场效果。",
         "arrows": [],
         "tribes": [
           "晶灵"
@@ -6406,7 +6406,7 @@
         "collectionKind": "Collectible",
         "execution": {
           "runtimeSupport": "Implemented",
-          "reviewedDesignHash": "4406279b44893014eedd555a467e7c699508849a9a91f92b27238e4384120f2e",
+          "reviewedDesignHash": "e159c8bd04a113e7ac6b907e432d1d02f2aa35ce14eb0b22ee6b6cbce2da5132",
           "properties": {
             "constructionTarget": null,
             "runtimeSupportNote": null,
@@ -6467,7 +6467,14 @@
                     "saveAs": "sample",
                     "valueType": "Card",
                     "scope": {
-                      "query": "DrawPile"
+                      "query": "DrawPile",
+                      "filters": [
+                        {
+                          "field": "cardType",
+                          "op": "Equals",
+                          "value": "Spell"
+                        }
+                      ]
                     },
                     "policy": {
                       "kind": "RandomSelect",
@@ -6531,7 +6538,7 @@
               ],
               "annotations": {
                 "semanticRole": "ActivatedAbilityBody",
-                "rawRulesText": "发动：从你的牌堆随机展示最多三张牌，选择一张，无视通常放置规则将其放置于自身⬆️方格子，并触发其入场效果。",
+                "rawRulesText": "发动：从你的牌堆随机展示最多三张法术牌，选择一张，无视通常放置规则将其放置于自身⬆️方格子，并触发其入场效果。",
                 "committedSelection": "BoundCardDiscovery"
               }
             }
@@ -9317,7 +9324,7 @@
         "durability": 0,
         "rulesText": "入场：[快速] 为友方随从分配3点护甲。",
         "arrows": [
-          "S"
+          "E"
         ],
         "tags": [],
         "artPath": "",
@@ -9330,7 +9337,7 @@
         "collectionKind": "Collectible",
         "execution": {
           "runtimeSupport": "Implemented",
-          "reviewedDesignHash": "74e086dcb47592e6d15a6ca3b391d2101026ddc7c4235f663ec3a343d014c799",
+          "reviewedDesignHash": "db5f02bd322c5eb4da1e5a9a59356dacd9cbe3767ef6f1212724103a35cee726",
           "properties": {
             "constructionTarget": null,
             "runtimeSupportNote": null,
@@ -9545,7 +9552,7 @@
         "durability": 0,
         "rulesText": "入场：[快速] 为友方随从分配6点护甲。",
         "arrows": [
-          "S"
+          "E"
         ],
         "tags": [],
         "artworkKey": "domain-shield-upgraded",
@@ -9557,7 +9564,7 @@
         "collectionKind": "NonCollectible",
         "execution": {
           "runtimeSupport": "Implemented",
-          "reviewedDesignHash": "e350ac4ec1eafb27f53877f1ea99e7834976bca24d48f2f116ab80ed2ffa118f",
+          "reviewedDesignHash": "7c8caf21ce054faa90ee937a6616e96125d2910abbc1894e437d633020e82378",
           "properties": {
             "constructionTarget": null,
             "runtimeSupportNote": null,
@@ -15737,7 +15744,7 @@
         "costResource": "Star",
         "costAmount": 1,
         "durability": 0,
-        "rulesText": "获得一次商店刷新。",
+        "rulesText": "你下一次商店刷新的所有商品均为普通品质卡牌，获得一次商店刷新。",
         "arrows": [],
         "tags": [],
         "artPath": "",
@@ -15750,7 +15757,7 @@
         "collectionKind": "NonCollectible",
         "execution": {
           "runtimeSupport": "Implemented",
-          "reviewedDesignHash": "af5aba1722c8dc121c53a8ab2e56682fcf01cd11bc591844ef531255800ab655",
+          "reviewedDesignHash": "899445398967dc7a29e354833fd1ea5d1153866449b21a6d5c11ceb92c6d8032",
           "properties": {
             "constructionTarget": null,
             "upgradeToCardIds": [],
@@ -15800,7 +15807,17 @@
               "planId": "e4ebcb4d-46f4-4f71-938e-991d683946d7:event:body",
               "steps": [
                 {
-                  "elementId": "shopservice",
+                  "elementId": "queue-rarity-filter",
+                  "apply": {
+                    "package": "ShopService",
+                    "args": {
+                      "operation": "QueueRefreshFilter",
+                      "rarity": "Common"
+                    }
+                  }
+                },
+                {
+                  "elementId": "grant-refresh",
                   "apply": {
                     "package": "ShopService",
                     "args": {
@@ -15811,7 +15828,7 @@
                 }
               ],
               "annotations": {
-                "rawRulesText": "获得一次商店刷新。"
+                "rawRulesText": "你下一次商店刷新的所有商品均为普通品质卡牌，获得一次商店刷新。"
               }
             }
           ]
@@ -15830,7 +15847,7 @@
         "costResource": "Star",
         "costAmount": 2,
         "durability": 0,
-        "rulesText": "获得三次商店刷新。",
+        "rulesText": "你下一次商店刷新的所有商品均为稀有品质卡牌，获得三次商店刷新。",
         "arrows": [],
         "tags": [],
         "artPath": "",
@@ -15843,7 +15860,7 @@
         "collectionKind": "NonCollectible",
         "execution": {
           "runtimeSupport": "Implemented",
-          "reviewedDesignHash": "2027faa3418d1af527e40373e7202d4db8f19f0d9b28311a5149c3df2223560f",
+          "reviewedDesignHash": "fba49247fc56a935ea9208a882acee3fd4ea17e32119c3bc0b987f2e871d2a81",
           "properties": {
             "constructionTarget": null,
             "upgradeToCardIds": [],
@@ -15893,7 +15910,17 @@
               "planId": "f5c462d3-72ef-4681-9a72-153606f7992f:event:body",
               "steps": [
                 {
-                  "elementId": "shopservice",
+                  "elementId": "queue-rarity-filter",
+                  "apply": {
+                    "package": "ShopService",
+                    "args": {
+                      "operation": "QueueRefreshFilter",
+                      "rarity": "Rare"
+                    }
+                  }
+                },
+                {
+                  "elementId": "grant-refresh",
                   "apply": {
                     "package": "ShopService",
                     "args": {
@@ -15904,7 +15931,7 @@
                 }
               ],
               "annotations": {
-                "rawRulesText": "获得三次商店刷新。"
+                "rawRulesText": "你下一次商店刷新的所有商品均为稀有品质卡牌，获得三次商店刷新。"
               }
             }
           ]
@@ -15923,7 +15950,7 @@
         "costResource": "Star",
         "costAmount": 3,
         "durability": 0,
-        "rulesText": "获得4次商店刷新。",
+        "rulesText": "你下一次商店刷新的所有商品均为史诗品质卡牌，获得六次商店刷新。",
         "arrows": [],
         "tags": [],
         "artPath": "",
@@ -15936,7 +15963,7 @@
         "collectionKind": "NonCollectible",
         "execution": {
           "runtimeSupport": "Implemented",
-          "reviewedDesignHash": "bff5bcb72cde140fd465f5fb224684fe2cb6f533ec4e0f4f075e2a2caab3f361",
+          "reviewedDesignHash": "6c1323aaa81a1716cd5ab9669241f3c7f4323273ada009374cd55b7d1ae73e61",
           "properties": {
             "constructionTarget": null,
             "upgradeToCardIds": [],
@@ -15986,18 +16013,28 @@
               "planId": "91522169-f0ca-44ab-913a-32ab928fcf1b:event:body",
               "steps": [
                 {
-                  "elementId": "shopservice",
+                  "elementId": "queue-rarity-filter",
+                  "apply": {
+                    "package": "ShopService",
+                    "args": {
+                      "operation": "QueueRefreshFilter",
+                      "rarity": "Epic"
+                    }
+                  }
+                },
+                {
+                  "elementId": "grant-refresh",
                   "apply": {
                     "package": "ShopService",
                     "args": {
                       "operation": "GrantRefresh",
-                      "amount": 4
+                      "amount": 6
                     }
                   }
                 }
               ],
               "annotations": {
-                "rawRulesText": "获得4次商店刷新。"
+                "rawRulesText": "你下一次商店刷新的所有商品均为史诗品质卡牌，获得六次商店刷新。"
               }
             }
           ]
@@ -17987,110 +18024,6 @@
       },
       {
         "id": "FNG-EV-036",
-        "nameKey": "黛紫色星云",
-        "englishName": "Violet Nebula",
-        "cardType": "Event",
-        "classId": "Neutral",
-        "rarity": "Epic",
-        "collectable": false,
-        "upgradeOfUid": null,
-        "playtestReady": true,
-        "costResource": "Star",
-        "costAmount": 3,
-        "durability": 0,
-        "rulesText": "你下一次商店刷新的所有商品均为史诗品质卡牌，获得三次商店刷新。",
-        "arrows": [],
-        "tags": [],
-        "artPath": "",
-        "artworkKey": "violet-nebula",
-        "artDescription": "Use case stylized-concept. Standalone vertical 5:8 Time-Block Hero card art for Epic event 'Violet Nebula'. Reference solely industrial SCI-FI ANIME rendering language, not characters/composition. A vast midnight violet nebula hangs over a tiny orbital trading outpost; its three sweeping gas folds converge like majestic curtains framing a sharply silhouetted convoy of modular freight capsules emerging from hyperspace. Dramatic ultra-wide environmental scale translated to a portrait, outpost anchored low right, nebula and converging cargo lanes dominant in upper square crop, no central reactor or human portrait. A crescent of hard magenta backlight silhouettes angular freight structures, cool lavender cloud masses and pale silver rim edges, a small warm amber docking beacon creates a restrained complementary contrast. Convey rare goods being drawn from the cosmos into a market, not literal playing cards in space. Crisp contour edges on hardware, designed cel value groups on vast nebular folds, painterly atmosphere. Bold simple silhouette relationships, no photographic galaxies, generic glossy3D or fantasy runes. Artwork only, no text watermark logos UI frame or decorative border.",
-        "artDescriptionNeedsPolish": false,
-        "artRequest": 0,
-        "uid": "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8",
-        "parentUid": null,
-        "collectionKind": "NonCollectible",
-        "execution": {
-          "runtimeSupport": "Implemented",
-          "reviewedDesignHash": "a8efacdc942dc3514479666ca41ac41107c8b01d28481b0fb511774d2f50d309",
-          "properties": {
-            "constructionTarget": null,
-            "upgradeToCardIds": [],
-            "continuousEffectRefs": [
-              "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8:event"
-            ],
-            "abilityRefs": [],
-            "eventUnique": false,
-            "runtimeSupportNote": null
-          },
-          "keywordTags": [],
-          "arrowMode": "Permanent",
-          "abilities": [],
-          "continuousEffects": [
-            {
-              "id": "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8:event",
-              "lifetime": "WhileHostExists",
-              "activeCondition": {
-                "type": "Always"
-              },
-              "affectedScope": {
-                "query": "Self",
-                "host": "Host"
-              },
-              "contributions": [
-                {
-                  "type": "TriggeredEffect",
-                  "contributionId": "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8:event:contribution",
-                  "triggeredEffect": {
-                    "id": "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8:event:trigger",
-                    "trigger": {
-                      "type": "Passive",
-                      "eventKind": "EventResolved",
-                      "subject": "Self",
-                      "listenScope": "Self",
-                      "priority": 0,
-                      "filters": []
-                    },
-                    "bodyPlanRef": "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8:event:body"
-                  }
-                }
-              ]
-            }
-          ],
-          "plans": [
-            {
-              "planVersion": 1,
-              "planId": "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8:event:body",
-              "steps": [
-                {
-                  "elementId": "shopservice",
-                  "apply": {
-                    "package": "ShopService",
-                    "args": {
-                      "operation": "QueueRefreshFilter",
-                      "rarity": "Epic"
-                    }
-                  }
-                },
-                {
-                  "elementId": "grant-refresh",
-                  "apply": {
-                    "package": "ShopService",
-                    "args": {
-                      "operation": "GrantRefresh",
-                      "amount": 3
-                    }
-                  }
-                }
-              ],
-              "annotations": {
-                "rawRulesText": "你下一次商店刷新的所有商品均为史诗品质卡牌，获得三次商店刷新。"
-              }
-            }
-          ]
-        }
-      },
-      {
-        "id": "FNG-EV-037",
         "nameKey": "辉煌辐射",
         "englishName": "Glorious Radiation",
         "cardType": "Event",
@@ -35079,7 +35012,7 @@
         }
       },
       {
-        "id": "FNG-EV-038",
+        "id": "FNG-EV-037",
         "nameKey": "存在抹除 I",
         "englishName": "Existence Erasure I",
         "cardType": "Event",
@@ -35214,7 +35147,7 @@
         }
       },
       {
-        "id": "FNG-EV-039",
+        "id": "FNG-EV-038",
         "nameKey": "存在抹除 II",
         "englishName": "Existence Erasure II",
         "cardType": "Event",
@@ -35348,7 +35281,7 @@
         }
       },
       {
-        "id": "FNG-EV-040",
+        "id": "FNG-EV-039",
         "nameKey": "无痕-存在抹除",
         "englishName": "Traceless Existence Erasure",
         "cardType": "Event",
@@ -35511,6 +35444,18 @@
           "src": "./assets/card-art/oracle-crystal-spirit/oracle-crystal-spirit-01.png"
         }
       ],
+      "FNG-UN-008": [
+        {
+          "id": "lost-hollow-null-01",
+          "src": "./assets/card-art/lost-hollow-null/lost-hollow-null-01.png"
+        }
+      ],
+      "FNG-UN-011": [
+        {
+          "id": "hollow-time-lord-01",
+          "src": "./assets/card-art/hollow-time-lord/hollow-time-lord-01.png"
+        }
+      ],
       "FNG-019": [
         {
           "id": "cargo-puru-beast-01",
@@ -35669,10 +35614,10 @@
           "src": "./assets/card-art/elite-pantherkin-warrior/elite-pantherkin-warrior-01.png"
         }
       ],
-      "FNG-034": [
+      "FNG-035": [
         {
-          "id": "mini-satellite-01",
-          "src": "./assets/card-art/mini-satellite/mini-satellite-01.png"
+          "id": "know-it-all-tiffany-01",
+          "src": "./assets/card-art/know-it-all-tiffany/know-it-all-tiffany-01.png"
         }
       ],
       "FNG-026": [
@@ -36345,10 +36290,10 @@
           "src": "./assets/card-art/project-augustus/project-augustus-01.png"
         }
       ],
-      "FNG-035": [
+      "FNG-034": [
         {
-          "id": "know-it-all-tiffany-01",
-          "src": "./assets/card-art/know-it-all-tiffany/know-it-all-tiffany-01.png"
+          "id": "mini-satellite-01",
+          "src": "./assets/card-art/mini-satellite/mini-satellite-01.png"
         }
       ],
       "SC-021": [
@@ -36693,26 +36638,14 @@
           "src": "./assets/card-art/lucky-meteor-iv/lucky-meteor-iv-01.png"
         }
       ],
-      "FNG-EV-037": [
+      "FNG-EV-036": [
         {
           "id": "glorious-radiation-01",
           "src": "./assets/card-art/glorious-radiation/glorious-radiation-01.png"
         }
       ],
-      "FNG-034-UP": [],
       "FNG-035-UP": [],
-      "FNG-UN-008": [
-        {
-          "id": "lost-hollow-null-01",
-          "src": "./assets/card-art/lost-hollow-null/lost-hollow-null-01.png"
-        }
-      ],
-      "FNG-UN-011": [
-        {
-          "id": "hollow-time-lord-01",
-          "src": "./assets/card-art/hollow-time-lord/hollow-time-lord-01.png"
-        }
-      ],
+      "FNG-034-UP": [],
       "FNG-046": [
         {
           "id": "heavy-armor-piercing-round-01",
@@ -36731,24 +36664,6 @@
           "src": "./assets/card-art/titan-z-prototype/titan-z-prototype-01.png"
         }
       ],
-      "FNG-EV-036": [
-        {
-          "id": "violet-nebula-01",
-          "src": "./assets/card-art/violet-nebula/violet-nebula-01.png"
-        }
-      ],
-      "FNG-EV-038": [
-        {
-          "id": "existence-erasure-i-01",
-          "src": "./assets/card-art/existence-erasure-i/existence-erasure-i-01.png"
-        }
-      ],
-      "FNG-EV-039": [
-        {
-          "id": "existence-erasure-ii-01",
-          "src": "./assets/card-art/existence-erasure-ii/existence-erasure-ii-01.png"
-        }
-      ],
       "FNG-UN-007": [
         {
           "id": "worldline-eraser-01",
@@ -36759,7 +36674,19 @@
           "src": "./assets/card-art/worldline-eraser/worldline-eraser-02.png"
         }
       ],
-      "FNG-EV-040": [
+      "FNG-EV-037": [
+        {
+          "id": "existence-erasure-i-01",
+          "src": "./assets/card-art/existence-erasure-i/existence-erasure-i-01.png"
+        }
+      ],
+      "FNG-EV-038": [
+        {
+          "id": "existence-erasure-ii-01",
+          "src": "./assets/card-art/existence-erasure-ii/existence-erasure-ii-01.png"
+        }
+      ],
+      "FNG-EV-039": [
         {
           "id": "traceless-existence-erasure-01",
           "src": "./assets/card-art/traceless-existence-erasure/traceless-existence-erasure-01.png"
@@ -36777,6 +36704,8 @@
       "FNG-015": "puru-beast-cub-01",
       "FNG-022": "orbital-crystal-spirit-02",
       "FNG-024": "oracle-crystal-spirit-01",
+      "FNG-UN-008": "lost-hollow-null-01",
+      "FNG-UN-011": "hollow-time-lord-01",
       "FNG-019": "cargo-puru-beast-01",
       "FNG-004": "rare-star-ore-01",
       "FNG-006": "regular-bullet-01",
@@ -36800,7 +36729,7 @@
       "FNG-029": "creation-grove-healer-01",
       "FNG-032": "orbital-bombardment-01",
       "FNG-033": "elite-pantherkin-warrior-01",
-      "FNG-034": "mini-satellite-01",
+      "FNG-035": "know-it-all-tiffany-01",
       "FNG-026": "gold-wrench-engineer-01",
       "FNG-027": "titan-x-003-all-rounder-01",
       "FNG-028": "titan-x-003-assault-type-01",
@@ -36896,7 +36825,7 @@
       "SA-020": "general-foxnick-01",
       "SC-020": "guardian-halo-01",
       "AI-020-02": "project-augustus-01",
-      "FNG-035": "know-it-all-tiffany-01",
+      "FNG-034": "mini-satellite-01",
       "SC-021": "ashley-the-empowerer-01",
       "FNG-UN-002": "mercy-of-the-void-god-01",
       "AI-021": "shield-of-the-imperium-01",
@@ -36917,7 +36846,7 @@
       "FNG-UN-005": "armor-shard-01",
       "FNG-EV-005": "black-friday-i-01",
       "FNG-EV-006": "black-friday-ii-01",
-      "FNG-UN-006": "subspace-gate-03",
+      "FNG-UN-006": "subspace-gate-04",
       "FNG-EV-007": "black-friday-iii-01",
       "FNG-EV-008": "breakthrough-01",
       "FNG-EV-009": "conditioning-i-01",
@@ -36948,17 +36877,14 @@
       "FNG-EV-033": "lucky-meteor-ii-01",
       "FNG-EV-034": "lucky-meteor-iii-01",
       "FNG-EV-035": "lucky-meteor-iv-01",
-      "FNG-EV-037": "glorious-radiation-01",
-      "FNG-UN-008": "lost-hollow-null-01",
-      "FNG-UN-011": "hollow-time-lord-01",
+      "FNG-EV-036": "glorious-radiation-01",
       "FNG-046": "heavy-armor-piercing-round-01",
       "FNG-047": "photon-piercing-cannon-01",
       "FNG-048": "titan-z-prototype-01",
-      "FNG-EV-036": "violet-nebula-01",
-      "FNG-EV-038": "existence-erasure-i-01",
-      "FNG-EV-039": "existence-erasure-ii-01",
-      "FNG-UN-007": "worldline-eraser-01",
-      "FNG-EV-040": "traceless-existence-erasure-01"
+      "FNG-UN-007": "worldline-eraser-02",
+      "FNG-EV-037": "existence-erasure-i-01",
+      "FNG-EV-038": "existence-erasure-ii-01",
+      "FNG-EV-039": "traceless-existence-erasure-01"
     },
     "customRaces": [
       "机械",
@@ -36998,11 +36924,11 @@
   "source": {
     "repository": "https://github.com/Time-Block-Hero/tbh-website",
     "commit": null,
-    "cardsSha256": "60ecf08dab8e0eb034ed725d3cae226cb263f20b79ef869215af86cbc7578df9",
+    "cardsSha256": "cbfcd907f9eb8f59e855a82cf7f16361b4a4c2caccdf6f356b128d7866880d9e",
     "identityBridgeSha256": "c71406e41afc37f10d7dc0f02af716f7393680b5a2f8f62f59ad71e5286c4bb7",
     "sourceRevisionPath": "data/card-design-source-revision.json",
-    "sourceRevisionId": "issue167-20261129-playtest151",
-    "sourceRevisionSha256": "805f687cd7c10f4a65b14bd7e8a2ec5c895c23bd095761a168ddb72d10493078",
+    "sourceRevisionId": "issue167-20261129-playtest150",
+    "sourceRevisionSha256": "5a842205dcfd1baef4580b74f2d770f9072b8d4d96a373477bba20499e01a6ef",
     "datasetSchemaVersion": 6,
     "dirty": true,
     "selection": "all-designs"
@@ -37184,7 +37110,7 @@
         ]
       },
       "executionSha256": "f15bbb8fb2ec59cb5cb450b0df2e35807262c1ac2a041b4c25178a5476a5628f",
-      "displayId": "FNG-EV-039",
+      "displayId": "FNG-EV-038",
       "name": "存在抹除 II",
       "nameEn": "Existence Erasure II",
       "cardType": "Event",
@@ -42171,8 +42097,8 @@
         "key": "subspace-gate",
         "selected": [
           {
-            "variantId": "subspace-gate-03",
-            "sourcePath": "./assets/card-art/subspace-gate/subspace-gate-03.png"
+            "variantId": "subspace-gate-04",
+            "sourcePath": "./assets/card-art/subspace-gate/subspace-gate-04.png"
           }
         ]
       }
@@ -49303,8 +49229,8 @@
         "key": null,
         "selected": [
           {
-            "variantId": "subspace-gate-03",
-            "sourcePath": "./assets/card-art/subspace-gate/subspace-gate-03.png"
+            "variantId": "subspace-gate-04",
+            "sourcePath": "./assets/card-art/subspace-gate/subspace-gate-04.png"
           }
         ]
       }
@@ -51628,8 +51554,8 @@
         "key": null,
         "selected": [
           {
-            "variantId": "worldline-eraser-01",
-            "sourcePath": "./assets/card-art/worldline-eraser/worldline-eraser-01.png"
+            "variantId": "worldline-eraser-02",
+            "sourcePath": "./assets/card-art/worldline-eraser/worldline-eraser-02.png"
           }
         ]
       }
@@ -51876,7 +51802,7 @@
         ]
       },
       "executionSha256": "c43ff591fd4813983fbe33ff7d6187b17ef62957d115f61dcdb163fedf653228",
-      "displayId": "FNG-EV-038",
+      "displayId": "FNG-EV-037",
       "name": "存在抹除 I",
       "nameEn": "Existence Erasure I",
       "cardType": "Event",
@@ -52895,8 +52821,8 @@
         "key": "worldline-eraser",
         "selected": [
           {
-            "variantId": "worldline-eraser-01",
-            "sourcePath": "./assets/card-art/worldline-eraser/worldline-eraser-01.png"
+            "variantId": "worldline-eraser-02",
+            "sourcePath": "./assets/card-art/worldline-eraser/worldline-eraser-02.png"
           }
         ]
       }
@@ -56002,7 +55928,7 @@
       "uid": "91522169-f0ca-44ab-913a-32ab928fcf1b",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "bff5bcb72cde140fd465f5fb224684fe2cb6f533ec4e0f4f075e2a2caab3f361",
+        "reviewedDesignHash": "6c1323aaa81a1716cd5ab9669241f3c7f4323273ada009374cd55b7d1ae73e61",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -56052,23 +55978,33 @@
             "planId": "91522169-f0ca-44ab-913a-32ab928fcf1b:event:body",
             "steps": [
               {
-                "elementId": "shopservice",
+                "elementId": "queue-rarity-filter",
+                "apply": {
+                  "package": "ShopService",
+                  "args": {
+                    "operation": "QueueRefreshFilter",
+                    "rarity": "Epic"
+                  }
+                }
+              },
+              {
+                "elementId": "grant-refresh",
                 "apply": {
                   "package": "ShopService",
                   "args": {
                     "operation": "GrantRefresh",
-                    "amount": 4
+                    "amount": 6
                   }
                 }
               }
             ],
             "annotations": {
-              "rawRulesText": "获得4次商店刷新。"
+              "rawRulesText": "你下一次商店刷新的所有商品均为史诗品质卡牌，获得六次商店刷新。"
             }
           }
         ]
       },
-      "executionSha256": "2da9c1ec3022ef1ffef7443c207c311fb60afeb8c6ce9a8a4ac5f93525b6f217",
+      "executionSha256": "04a693f5e217cc12ca6bc5a91bf5bb8e08dc6bac7e5f6e8d2db35a8b91334fc7",
       "displayId": "FNG-EV-018",
       "name": "银河商道 III",
       "nameEn": "Galactic Trade Route III",
@@ -56088,7 +56024,7 @@
       "arrows": [],
       "tribes": [],
       "tags": [],
-      "rulesText": "获得4次商店刷新。",
+      "rulesText": "你下一次商店刷新的所有商品均为史诗品质卡牌，获得六次商店刷新。",
       "artwork": {
         "key": "galactic-trade-route-iii",
         "selected": [
@@ -56847,7 +56783,7 @@
       "uid": "9e4b95f3-d09c-4577-a05d-b8e5612d2d5e",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "74e086dcb47592e6d15a6ca3b391d2101026ddc7c4235f663ec3a343d014c799",
+        "reviewedDesignHash": "db5f02bd322c5eb4da1e5a9a59356dacd9cbe3767ef6f1212724103a35cee726",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -57064,7 +57000,7 @@
       "health": null,
       "movement": null,
       "arrows": [
-        "S"
+        "E"
       ],
       "tribes": [],
       "tags": [],
@@ -57196,7 +57132,7 @@
       "uid": "9e7a1fdc-e866-4dbc-b225-a72f5f431ac0",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "c8c4a6ecdddf51fbe9038bbedc966938dbc5109ea17d52d9b6e7e04e24cbb38e",
+        "reviewedDesignHash": "436dfd881fa1b29da4120336c9cc618f5deae07192370f4424ec5158cafbe0a0",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -57293,7 +57229,7 @@
       "classId": "Neutral",
       "rarity": "Epic",
       "costResource": "Star",
-      "costAmount": 4,
+      "costAmount": 5,
       "durability": 0,
       "attack": null,
       "health": null,
@@ -57468,7 +57404,7 @@
       "uid": "a292ef5b-2dad-4c95-af9a-7819a31491e9",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "e350ac4ec1eafb27f53877f1ea99e7834976bca24d48f2f116ab80ed2ffa118f",
+        "reviewedDesignHash": "7c8caf21ce054faa90ee937a6616e96125d2910abbc1894e437d633020e82378",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -57685,7 +57621,7 @@
       "health": null,
       "movement": null,
       "arrows": [
-        "S"
+        "E"
       ],
       "tribes": [],
       "tags": [],
@@ -63999,7 +63935,7 @@
       "uid": "c740ca57-412c-4a8a-b9bb-5a051a27f4de",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "b1d83cad40fa5ae22affc1d53e2441e822f15c27a9ba28b64cdd5eee0ddf348b",
+        "reviewedDesignHash": "e305f66b60fbc7cb4cfae9b737a7b8312af238e31f3cdba233d85ee15cff61fd",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -64154,7 +64090,7 @@
       "costResource": "Star",
       "costAmount": 10,
       "durability": 0,
-      "attack": 4,
+      "attack": 6,
       "health": 10,
       "movement": 4,
       "arrows": [
@@ -65087,7 +65023,7 @@
       "uid": "d05dacfa-1ef2-4aec-a94d-6dd8d6d27d4d",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "4406279b44893014eedd555a467e7c699508849a9a91f92b27238e4384120f2e",
+        "reviewedDesignHash": "e159c8bd04a113e7ac6b907e432d1d02f2aa35ce14eb0b22ee6b6cbce2da5132",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -65148,7 +65084,14 @@
                   "saveAs": "sample",
                   "valueType": "Card",
                   "scope": {
-                    "query": "DrawPile"
+                    "query": "DrawPile",
+                    "filters": [
+                      {
+                        "field": "cardType",
+                        "op": "Equals",
+                        "value": "Spell"
+                      }
+                    ]
                   },
                   "policy": {
                     "kind": "RandomSelect",
@@ -65212,13 +65155,13 @@
             ],
             "annotations": {
               "semanticRole": "ActivatedAbilityBody",
-              "rawRulesText": "发动：从你的牌堆随机展示最多三张牌，选择一张，无视通常放置规则将其放置于自身⬆️方格子，并触发其入场效果。",
+              "rawRulesText": "发动：从你的牌堆随机展示最多三张法术牌，选择一张，无视通常放置规则将其放置于自身⬆️方格子，并触发其入场效果。",
               "committedSelection": "BoundCardDiscovery"
             }
           }
         ]
       },
-      "executionSha256": "cfc18382e173a863bdb4ee24d30f33e2c9258ae54f016ae1044b202606d572f8",
+      "executionSha256": "8b4a1715fe9b907369c59c5629ea83d6260a20e44bbbb80e9271fa3134475a36",
       "displayId": "FNG-024",
       "name": "谕晶",
       "nameEn": "Oracle Crystal Spirit",
@@ -65240,7 +65183,7 @@
         "晶灵"
       ],
       "tags": [],
-      "rulesText": "发动：从你的牌堆随机展示最多三张牌，选择一张，无视通常放置规则将其放置于自身⬆️方格子，并触发其入场效果。",
+      "rulesText": "发动：从你的牌堆随机展示最多三张法术牌，选择一张，无视通常放置规则将其放置于自身⬆️方格子，并触发其入场效果。",
       "artwork": {
         "key": "oracle-crystal-spirit",
         "selected": [
@@ -67655,7 +67598,7 @@
       "uid": "dd21e939-7227-4e9e-87ef-e020d66c80ca",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "3a0c04af726c35c5222ff4bced9c421bde8314b31d4b7cbaa06a26f99761dec6",
+        "reviewedDesignHash": "8ac736aeb252584a78406779351025f3d4f64797fb762dbddfc335f1c12078d7",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -67809,8 +67752,8 @@
       "costResource": "Star",
       "costAmount": 10,
       "durability": 0,
-      "attack": 3,
-      "health": 6,
+      "attack": 4,
+      "health": 7,
       "movement": 3,
       "arrows": [
         "N"
@@ -67939,7 +67882,7 @@
         ]
       },
       "executionSha256": "de9148dc274167cc3e29616c66f1e9db3a8b6c2b163b917b71676de9319341ad",
-      "displayId": "FNG-EV-037",
+      "displayId": "FNG-EV-036",
       "name": "辉煌辐射",
       "nameEn": "Glorious Radiation",
       "cardType": "Event",
@@ -69180,7 +69123,7 @@
         ]
       },
       "executionSha256": "1c6ef67d1c5e96e61c37d9604f78453dfa3e256aa2ae9f9a28597c4c027aa0f6",
-      "displayId": "FNG-EV-040",
+      "displayId": "FNG-EV-039",
       "name": "无痕-存在抹除",
       "nameEn": "Traceless Existence Erasure",
       "cardType": "Event",
@@ -69358,7 +69301,7 @@
       "uid": "e4ebcb4d-46f4-4f71-938e-991d683946d7",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "af5aba1722c8dc121c53a8ab2e56682fcf01cd11bc591844ef531255800ab655",
+        "reviewedDesignHash": "899445398967dc7a29e354833fd1ea5d1153866449b21a6d5c11ceb92c6d8032",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -69408,7 +69351,17 @@
             "planId": "e4ebcb4d-46f4-4f71-938e-991d683946d7:event:body",
             "steps": [
               {
-                "elementId": "shopservice",
+                "elementId": "queue-rarity-filter",
+                "apply": {
+                  "package": "ShopService",
+                  "args": {
+                    "operation": "QueueRefreshFilter",
+                    "rarity": "Common"
+                  }
+                }
+              },
+              {
+                "elementId": "grant-refresh",
                 "apply": {
                   "package": "ShopService",
                   "args": {
@@ -69419,12 +69372,12 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "获得一次商店刷新。"
+              "rawRulesText": "你下一次商店刷新的所有商品均为普通品质卡牌，获得一次商店刷新。"
             }
           }
         ]
       },
-      "executionSha256": "20548c17ec55df9417f9b153936126155504f6f7cf134c2125c022b32b5f21be",
+      "executionSha256": "b86ebcda6f860918b099da80c15db2369b2fe6a6faefb01dae0c79cdbfb0d9d6",
       "displayId": "FNG-EV-016",
       "name": "银河商道 I",
       "nameEn": "Galactic Trade Route I",
@@ -69444,7 +69397,7 @@
       "arrows": [],
       "tribes": [],
       "tags": [],
-      "rulesText": "获得一次商店刷新。",
+      "rulesText": "你下一次商店刷新的所有商品均为普通品质卡牌，获得一次商店刷新。",
       "artwork": {
         "key": "galactic-trade-route-i",
         "selected": [
@@ -70200,118 +70153,6 @@
       }
     },
     {
-      "uid": "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8",
-      "execution": {
-        "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "a8efacdc942dc3514479666ca41ac41107c8b01d28481b0fb511774d2f50d309",
-        "properties": {
-          "constructionTarget": null,
-          "upgradeToCardIds": [],
-          "continuousEffectRefs": [
-            "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8:event"
-          ],
-          "abilityRefs": [],
-          "eventUnique": false,
-          "runtimeSupportNote": null
-        },
-        "keywordTags": [],
-        "arrowMode": "Permanent",
-        "abilities": [],
-        "continuousEffects": [
-          {
-            "id": "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8:event",
-            "lifetime": "WhileHostExists",
-            "activeCondition": {
-              "type": "Always"
-            },
-            "affectedScope": {
-              "query": "Self",
-              "host": "Host"
-            },
-            "contributions": [
-              {
-                "type": "TriggeredEffect",
-                "contributionId": "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8:event:contribution",
-                "triggeredEffect": {
-                  "id": "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8:event:trigger",
-                  "trigger": {
-                    "type": "Passive",
-                    "eventKind": "EventResolved",
-                    "subject": "Self",
-                    "listenScope": "Self",
-                    "priority": 0,
-                    "filters": []
-                  },
-                  "bodyPlanRef": "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8:event:body"
-                }
-              }
-            ]
-          }
-        ],
-        "plans": [
-          {
-            "planVersion": 1,
-            "planId": "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8:event:body",
-            "steps": [
-              {
-                "elementId": "shopservice",
-                "apply": {
-                  "package": "ShopService",
-                  "args": {
-                    "operation": "QueueRefreshFilter",
-                    "rarity": "Epic"
-                  }
-                }
-              },
-              {
-                "elementId": "grant-refresh",
-                "apply": {
-                  "package": "ShopService",
-                  "args": {
-                    "operation": "GrantRefresh",
-                    "amount": 3
-                  }
-                }
-              }
-            ],
-            "annotations": {
-              "rawRulesText": "你下一次商店刷新的所有商品均为史诗品质卡牌，获得三次商店刷新。"
-            }
-          }
-        ]
-      },
-      "executionSha256": "0486fac071a88cbab78ce02f38d5bf0d1bdc903d6ff33bb98ae308c76d22f559",
-      "displayId": "FNG-EV-036",
-      "name": "黛紫色星云",
-      "nameEn": "Violet Nebula",
-      "cardType": "Event",
-      "collectionKind": "NonCollectible",
-      "parentUid": null,
-      "upgradeOfUid": null,
-      "playtestReady": true,
-      "classId": "Neutral",
-      "rarity": "Epic",
-      "costResource": "Star",
-      "costAmount": 3,
-      "durability": 0,
-      "attack": null,
-      "health": null,
-      "movement": null,
-      "arrows": [],
-      "tribes": [],
-      "tags": [],
-      "rulesText": "你下一次商店刷新的所有商品均为史诗品质卡牌，获得三次商店刷新。",
-      "artwork": {
-        "key": "violet-nebula",
-        "selected": [
-          {
-            "variantId": "violet-nebula-01",
-            "sourcePath": "./assets/card-art/violet-nebula/violet-nebula-01.png"
-          }
-        ]
-      }
-    },
-    {
       "uid": "ea18dc9c-79f3-46e5-8db8-8bf1211b6073",
       "execution": {
         "runtimeSupport": "Implemented",
@@ -70961,7 +70802,7 @@
       "uid": "ebeba9c4-ca7f-4f5d-813b-a3b144772e97",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "bc04bbf4256b01f8eb655c6860901cd7ea6a088a23bf0a4520d032d075618ed7",
+        "reviewedDesignHash": "2aa98abad88e1a41904e3556acd3a255c57d4eac22005ecdf1bbd7ab562ac0ca",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -71058,7 +70899,7 @@
       "classId": "Neutral",
       "rarity": "Epic",
       "costResource": "Star",
-      "costAmount": 4,
+      "costAmount": 5,
       "durability": 0,
       "attack": null,
       "health": null,
@@ -71702,7 +71543,7 @@
       "uid": "f5c462d3-72ef-4681-9a72-153606f7992f",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "2027faa3418d1af527e40373e7202d4db8f19f0d9b28311a5149c3df2223560f",
+        "reviewedDesignHash": "fba49247fc56a935ea9208a882acee3fd4ea17e32119c3bc0b987f2e871d2a81",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -71752,7 +71593,17 @@
             "planId": "f5c462d3-72ef-4681-9a72-153606f7992f:event:body",
             "steps": [
               {
-                "elementId": "shopservice",
+                "elementId": "queue-rarity-filter",
+                "apply": {
+                  "package": "ShopService",
+                  "args": {
+                    "operation": "QueueRefreshFilter",
+                    "rarity": "Rare"
+                  }
+                }
+              },
+              {
+                "elementId": "grant-refresh",
                 "apply": {
                   "package": "ShopService",
                   "args": {
@@ -71763,12 +71614,12 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "获得三次商店刷新。"
+              "rawRulesText": "你下一次商店刷新的所有商品均为稀有品质卡牌，获得三次商店刷新。"
             }
           }
         ]
       },
-      "executionSha256": "f5a8f9762c5d95eef5cffd85247bd58082b7343879f41797988f36e3b9a6afaa",
+      "executionSha256": "5464bcf8a4e7a43e9d43b2adfdf074414f0c494afbecbb2f2bc9b9f75041dce4",
       "displayId": "FNG-EV-017",
       "name": "银河商道 II",
       "nameEn": "Galactic Trade Route II",
@@ -71788,7 +71639,7 @@
       "arrows": [],
       "tribes": [],
       "tags": [],
-      "rulesText": "获得三次商店刷新。",
+      "rulesText": "你下一次商店刷新的所有商品均为稀有品质卡牌，获得三次商店刷新。",
       "artwork": {
         "key": "galactic-trade-route-ii",
         "selected": [

@@ -44,7 +44,6 @@ const eventUids={
   "033": "dc1d8667-a035-4699-ab8e-a019d9fd8d79",
   "034": "3ab4140d-6887-459b-8d54-18ea2e45b9e9",
   "035": "a8ee2808-a01b-4e0c-9b93-cd9f7c27ee59",
-  "036": "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8",
   "037": "dda7b0e4-5a5f-47b0-b6a0-18ca7f743b21",
   "038": "68881020-17bf-4286-b3eb-3afe80faf51b",
   "039": "01b84584-821b-40e5-8eb2-bd317d420c11",
@@ -55,12 +54,12 @@ const values=(id,kind)=>nodes(byUid.get(id).execution).filter(n=>n.call?.name===
 const applies=(id,pkg)=>nodes(byUid.get(id).execution).filter(n=>n.apply?.package===pkg).map(n=>n.apply.args);
 const author=()=>toAuthoringDocument(source,{contentId:'test',contentVersion:'overhaul22'});
 
-test('approved identity inventory and bound selection admit exactly 56 originals, 55 upgrades and 40 events',()=>{
- assert.equal(source.cards.length,253);
+test('approved identity inventory and bound selection admit exactly 56 originals, 55 upgrades and 39 events',()=>{
+ assert.equal(source.cards.length,252);
  const bridgeBytes=read('data/card-identity-migration.json');
  validateSourceRevision(read('data/card-design-source-revision.json'),bridgeBytes,JSON.parse(bridgeBytes),source);
- assert.equal(selected.cards.length,151);
- assert.deepEqual(selected.cards.map(c=>c.uid).sort(),JSON.parse(read('tools/tests/fixtures/issue167-playtest151-uids.json')));
+ assert.equal(selected.cards.length,150);
+ assert.deepEqual(selected.cards.map(c=>c.uid).sort(),JSON.parse(read('tools/tests/fixtures/issue167-playtest150-uids.json')));
  assert.deepEqual(selected.cards.filter(c=>c.cardType==='Event').map(c=>c.uid).sort(),Object.values(eventUids).sort());
  const originals=new Map(source.cards.map(c=>[c.uid,c]));
  for(const c of source.cards){
@@ -68,7 +67,7 @@ test('approved identity inventory and bound selection admit exactly 56 originals
   assert.equal(byUid.has(c.uid),ready,c.uid);
  }
  assert.equal(selected.cards.filter(c=>c.upgradeOfUid).length,55);
- assert.equal(selected.cards.filter(c=>c.cardType==='Event').length,40);
+ assert.equal(selected.cards.filter(c=>c.cardType==='Event').length,39);
  assert.equal(selected.cards.filter(c=>!c.upgradeOfUid&&c.cardType!=='Event').length,56);
  assert.equal(selected.cards.filter(c=>c.collectable&&c.classId==='Neutral').length,45);
  assert.equal(selected.cards.filter(c=>c.collectionKind==='Hero').length,4);
@@ -248,4 +247,40 @@ test('confirmed pool events, direct upgrade and fruit effect restrictions export
   assert.equal(guard.then[1].apply.args.amount.call.args[0],1);
  }
 
+});
+
+test('trade-route events queue one rarity restriction and grant independent refresh balances',()=>{
+ for(const [uid,rarity,amount] of [
+  ['e4ebcb4d-46f4-4f71-938e-991d683946d7','Common',1],
+  ['f5c462d3-72ef-4681-9a72-153606f7992f','Rare',3],
+  ['91522169-f0ca-44ab-913a-32ab928fcf1b','Epic',6],
+ ]) assert.deepEqual(applies(uid,'ShopService'),[
+  {operation:'QueueRefreshFilter',rarity},{operation:'GrantRefresh',amount},
+ ]);
+ const retired='e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8';
+ assert.ok(!source.cards.some(c=>c.uid===retired));
+ assert.ok(!author().cardBundles.some(b=>b.card.uid===retired));
+ assert.ok(!Object.values(source.artworkVariants).flat().some(a=>a.id==='violet-nebula-01'));
+});
+
+test('Oracle Crystal normal samples spells before discovery while upgrade keeps its broader card pool',()=>{
+ const original=byUid.get('d05dacfa-1ef2-4aec-a94d-6dd8d6d27d4d');
+ const upgrade=selected.cards.find(c=>c.upgradeOfUid===original.uid);
+ const sample=card=>card.execution.plans.flatMap(p=>p.steps).find(s=>s.elementId==='choose-sample').select;
+ assert.deepEqual(sample(original).scope,{query:'DrawPile',filters:[{field:'cardType',op:'Equals',value:'Spell'}]});
+ assert.deepEqual(sample(original).policy,{kind:'RandomSelect',min:1,max:3,canCancel:false});
+ assert.ok(!sample(upgrade).scope.filters?.some(f=>f.field==='cardType'));
+});
+
+test('followup balance edits export matching stats costs and directions',()=>{
+ const cards=new Map(author().cardBundles.map(b=>[b.card.uid,b.card]));
+ for(const [uid,attack,health] of [
+  ['dd21e939-7227-4e9e-87ef-e020d66c80ca',4,7],
+  ['c740ca57-412c-4a8a-b9bb-5a051a27f4de',6,10],
+ ]){
+  assert.equal(cards.get(uid).attack,attack);
+  assert.equal(cards.get(uid).health,health);
+ }
+ for(const uid of ['ebeba9c4-ca7f-4f5d-813b-a3b144772e97','9e7a1fdc-e866-4dbc-b225-a72f5f431ac0']) assert.equal(cards.get(uid).costAmount,5);
+ for(const uid of ['9e4b95f3-d09c-4577-a05d-b8e5612d2d5e','a292ef5b-2dad-4c95-af9a-7819a31491e9']) assert.deepEqual(cards.get(uid).arrows,['E']);
 });

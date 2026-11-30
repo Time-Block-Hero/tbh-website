@@ -1,0 +1,222 @@
+{
+  "source": "用户11月29日新版Demo试玩后的编辑器修改",
+  "previousWebsiteCommit": "3a43dc2fba493bc3a89767faddf01d5126777a20",
+  "expectedPlaytestCount": 150,
+  "removedCards": [
+    {
+      "uid": "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8",
+      "name": "黛紫色星云"
+    }
+  ],
+  "changes": [
+    {
+      "uid": "dd21e939-7227-4e9e-87ef-e020d66c80ca",
+      "oldDisplayId": "FNG-008",
+      "newDisplayId": "FNG-008",
+      "name": "星际司令麦哲伦",
+      "changes": [
+        {
+          "field": "attack",
+          "before": 3,
+          "after": 4
+        },
+        {
+          "field": "health",
+          "before": 6,
+          "after": 7
+        }
+      ]
+    },
+    {
+      "uid": "c740ca57-412c-4a8a-b9bb-5a051a27f4de",
+      "oldDisplayId": "FNG-008-UP",
+      "newDisplayId": "FNG-008-UP",
+      "name": "星际司令麦哲伦",
+      "changes": [
+        {
+          "field": "attack",
+          "before": 4,
+          "after": 6
+        }
+      ]
+    },
+    {
+      "uid": "ebeba9c4-ca7f-4f5d-813b-a3b144772e97",
+      "oldDisplayId": "FNG-009",
+      "newDisplayId": "FNG-009",
+      "name": "商人的智慧",
+      "changes": [
+        {
+          "field": "costAmount",
+          "before": 4,
+          "after": 5
+        }
+      ]
+    },
+    {
+      "uid": "9e7a1fdc-e866-4dbc-b225-a72f5f431ac0",
+      "oldDisplayId": "FNG-009-UP",
+      "newDisplayId": "FNG-009-UP",
+      "name": "商人的智慧",
+      "changes": [
+        {
+          "field": "costAmount",
+          "before": 4,
+          "after": 5
+        }
+      ]
+    },
+    {
+      "uid": "d05dacfa-1ef2-4aec-a94d-6dd8d6d27d4d",
+      "oldDisplayId": "FNG-024",
+      "newDisplayId": "FNG-024",
+      "name": "谕晶",
+      "changes": [
+        {
+          "field": "rulesText",
+          "before": "发动：从你的牌堆随机展示最多三张牌，选择一张，无视通常放置规则将其放置于自身⬆️方格子，并触发其入场效果。",
+          "after": "发动：从你的牌堆随机展示最多三张法术牌，选择一张，无视通常放置规则将其放置于自身⬆️方格子，并触发其入场效果。"
+        }
+      ]
+    },
+    {
+      "uid": "9e4b95f3-d09c-4577-a05d-b8e5612d2d5e",
+      "oldDisplayId": "FNG-036",
+      "newDisplayId": "FNG-036",
+      "name": "领域防护罩",
+      "changes": [
+        {
+          "field": "arrows",
+          "before": [
+            "S"
+          ],
+          "after": [
+            "E"
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "a292ef5b-2dad-4c95-af9a-7819a31491e9",
+      "oldDisplayId": "FNG-036-UP",
+      "newDisplayId": "FNG-036-UP",
+      "name": "领域防护罩",
+      "changes": [
+        {
+          "field": "arrows",
+          "before": [
+            "S"
+          ],
+          "after": [
+            "E"
+          ]
+        }
+      ]
+    },
+    {
+      "uid": "e4ebcb4d-46f4-4f71-938e-991d683946d7",
+      "oldDisplayId": "FNG-EV-016",
+      "newDisplayId": "FNG-EV-016",
+      "name": "银河商道 I",
+      "changes": [
+        {
+          "field": "rulesText",
+          "before": "获得一次商店刷新。",
+          "after": "你下一次商店刷新的所有商品均为普通品质卡牌，获得一次商店刷新。"
+        }
+      ]
+    },
+    {
+      "uid": "f5c462d3-72ef-4681-9a72-153606f7992f",
+      "oldDisplayId": "FNG-EV-017",
+      "newDisplayId": "FNG-EV-017",
+      "name": "银河商道 II",
+      "changes": [
+        {
+          "field": "rulesText",
+          "before": "获得三次商店刷新。",
+          "after": "你下一次商店刷新的所有商品均为稀有品质卡牌，获得三次商店刷新。"
+        }
+      ]
+    },
+    {
+      "uid": "91522169-f0ca-44ab-913a-32ab928fcf1b",
+      "oldDisplayId": "FNG-EV-018",
+      "newDisplayId": "FNG-EV-018",
+      "name": "银河商道 III",
+      "changes": [
+        {
+          "field": "rulesText",
+          "before": "获得4次商店刷新。",
+          "after": "你下一次商店刷新的所有商品均为史诗品质卡牌，获得六次商店刷新。"
+        }
+      ]
+    },
+    {
+      "uid": "dda7b0e4-5a5f-47b0-b6a0-18ca7f743b21",
+      "oldDisplayId": "FNG-EV-037",
+      "newDisplayId": "FNG-EV-036",
+      "name": "辉煌辐射",
+      "changes": [
+        {
+          "field": "id",
+          "before": "FNG-EV-037",
+          "after": "FNG-EV-036"
+        }
+      ]
+    },
+    {
+      "uid": "68881020-17bf-4286-b3eb-3afe80faf51b",
+      "oldDisplayId": "FNG-EV-038",
+      "newDisplayId": "FNG-EV-037",
+      "name": "存在抹除 I",
+      "changes": [
+        {
+          "field": "id",
+          "before": "FNG-EV-038",
+          "after": "FNG-EV-037"
+        }
+      ]
+    },
+    {
+      "uid": "01b84584-821b-40e5-8eb2-bd317d420c11",
+      "oldDisplayId": "FNG-EV-039",
+      "newDisplayId": "FNG-EV-038",
+      "name": "存在抹除 II",
+      "changes": [
+        {
+          "field": "id",
+          "before": "FNG-EV-039",
+          "after": "FNG-EV-038"
+        }
+      ]
+    },
+    {
+      "uid": "e3136c1c-f8f7-4839-aff0-46bed6ff4a3b",
+      "oldDisplayId": "FNG-EV-040",
+      "newDisplayId": "FNG-EV-039",
+      "name": "无痕-存在抹除",
+      "changes": [
+        {
+          "field": "id",
+          "before": "FNG-EV-040",
+          "after": "FNG-EV-039"
+        }
+      ]
+    }
+  ],
+  "selectedArtworkChanges": [
+    {
+      "uid": "70eb8fa0-6144-400c-b57e-7cbeb6849ea8",
+      "name": "世界线橡皮擦",
+      "from": "worldline-eraser-01",
+      "to": "worldline-eraser-02"
+    },
+    {
+      "name": "亚空间之门",
+      "from": "subspace-gate-03",
+      "to": "subspace-gate-04",
+      "uid": "1d356afd-21ee-4bec-9d40-fe289ee89af2"
+    }
+  ]
+}
