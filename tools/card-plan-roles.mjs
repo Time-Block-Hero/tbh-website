@@ -28,6 +28,10 @@ export function plansWithSemanticRoles(execution) {
       own(apply.args?.bodyPlanRef, 'ActivatedAbilityBody');
     for (const item of Object.values(value)) visit(item);
   }
+  if (execution.properties.placeCost) {
+    own(execution.properties.placeCost.preparationPlanRef, 'ActivationPreparation');
+    own(execution.properties.placeCost.costPlanRef, 'CostPlan');
+  }
   visit(execution.properties);
   visit(execution.continuousEffects);
   visit(plans);

@@ -593,8 +593,8 @@
     },
     {
       "uid": "0dde3972-5b69-4c3c-a17b-855656bf15cf",
-      "atlasSha256": "31f035b098bc047398e8f86f61301175491e76f6719cb5f21b02a0f887bd0a03",
-      "scale": 1.11701,
+      "atlasSha256": "f87f4b8307765d0dff87d66bf2bd395e7307d221a1e8a4b92302749ef84314cc",
+      "scale": 1.245616,
       "offset": {
         "x": 0,
         "y": 0,
@@ -642,17 +642,18 @@
       "bodyKind": "humanoid",
       "artworkFacesRight": true,
       "prompt": {
-        "base": "Unit SA-019 / 老资历探险者 / Veteran Explorer.\nUse the following card description ONLY for identity, species, costume and primary equipment. Disregard its portrait composition, scenery, cinematic viewpoint and pose:\nStandalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Common minion. Make one battle-worn elderly Skyborne explorer the sole and overwhelming subject, occupying more than seventy percent of the frame. He stands alone on the broken rim of a newly reached frontier world, leaning into violent wind while scanning the unclaimed horizon with a scarred mechanical survey monocular. He has a deeply weathered face, gray hair and short gray beard, tired but unbroken eyes, a heavy deep forest-green expedition coat, dark oxblood-red scarf, charcoal field armor, patched prosthetic knee, old climbing harness, map cylinder, and a backpack rebuilt across decades of journeys. His stance and equipment should communicate exceptional stamina, strength, and hard-won experience rather than ceremonial mentorship. Use a medium-low three-quarter portrait with his face, monocular, rugged silhouette, and prosthetic leg readable inside the upper square crop; keep the environment economical: one breached boundary wall, distant alien terrain, patched expedition ships on the horizon, dust and cold directional light. Premium industrial sci-fi anime rendering, polished Common-card clarity, tactile worn fabric and metal. Do not show a rookie, successor, handoff, paired adventurer, or any second foreground person. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
-        "notes": "",
+        "base": "Skyborne Commando, adult MALE sci-fi covert operative, dark brown tousled short hair, sharp gray eyes, small transparent cyan tactical monocular visor over one eye. Dark forest-green and graphite powered exoskeleton with segmented ceramic chest armor, visible elbow/knee servo joints, carbon undersuit, compact shoulder thrusters, belt magnetic grappling reel, bulky articulated boots. Short dark burgundy red scarf and angular red armor accents. Compact futuristic coilgun with cyan energy cell, held consistently as equipment in all poses. This is the new mechanical-armored commando, NOT the retired elderly explorer, NO long adventurer coat, NO wizard elements. 2.8-head tactical chibi rendering. Idle ready sidearm low, blink; three distinct running strides with short scarf flow and gun tucked; hit recoil bracing gun; attack aims compact gun to right, no projectile; effect raises forearm scanner/glove near visor, small integrated cyan flash only. One male per cell, full gun and limbs within wide transparent gutters.\n",
+        "notes": "原版与升级版共用；初始尺寸按第一帧可见高度统一校准；非用户逐项验收。",
         "actions": {}
       },
       "exportReady": true,
       "sizeClass": "standard",
       "provenance": {
-        "source": "ACv9 accepted overall collection; ACv10 explicit calibration",
+        "source": "MCC/SA faction candidate 2026-12-08; builtin imagegen",
         "individualHumanApproval": false,
-        "sourceBodyType": "humanoid",
-        "generationPromptPath": "./assets/chibi-prompts/0dde3972-5b69-4c3c-a17b-855656bf15cf.txt"
+        "generationPromptPath": "./assets/chibi-prompts/0dde3972-5b69-4c3c-a17b-855656bf15cf.txt",
+        "calibrationMethod": "Initial first-idle visible height; one scale across all nine poses",
+        "targetVisibleHeightInTiles": 1.04
       }
     },
     {
@@ -5630,77 +5631,6 @@
       }
     },
     {
-      "uid": "da873ed9-d6f2-4ab0-a01f-b0a39971a6b4",
-      "atlasSha256": "2a3751ceedd43232aef9fc139a586bbeef4a91a20dbde50fac329bba163ef539",
-      "scale": 0.78,
-      "offset": {
-        "x": 0,
-        "y": 0.07,
-        "z": 0
-      },
-      "anchor": null,
-      "actions": {
-        "idle": {
-          "fps": 3,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        },
-        "move": {
-          "fps": 6,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        },
-        "hit": {
-          "fps": 6,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        },
-        "attack": {
-          "fps": 6,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        },
-        "effect": {
-          "fps": 6,
-          "offset": {
-            "x": 0,
-            "y": 0
-          }
-        }
-      },
-      "frames": {
-        "2": {
-          "anchor": {
-            "x": 0.43823746701846966,
-            "y": 0.03623437499999993
-          }
-        }
-      },
-      "bodyKind": "floating",
-      "artworkFacesRight": true,
-      "prompt": {
-        "base": "Unit MCC-013 / 天庭机灵 / Celestial Sprite.\nUse the following card description ONLY for identity, species, costume and primary equipment. Disregard its portrait composition, scenery, cinematic viewpoint and pose:\n",
-        "notes": "",
-        "actions": {}
-      },
-      "exportReady": true,
-      "sizeClass": "floating",
-      "provenance": {
-        "source": "ACv9 accepted overall collection; ACv10 explicit calibration",
-        "individualHumanApproval": false,
-        "sourceBodyType": "drone",
-        "generationPromptPath": "./assets/chibi-prompts/da873ed9-d6f2-4ab0-a01f-b0a39971a6b4.txt"
-      }
-    },
-    {
       "uid": "dadb0449-68f4-49d4-8fa5-bfb29099e3e0",
       "atlasSha256": "6be2d32f23e664c2a378c17732c422db6f6202645afd7b2c7767999f072a1313",
       "scale": 1,
@@ -6816,6 +6746,591 @@
         "source": "Issue177 approved overhaul art task",
         "individualHumanApproval": false,
         "generationPromptPath": "./docs/design/artwork/2026-11-29/titan_chibi-prompt.txt"
+      }
+    },
+    {
+      "uid": "95cafaa8-76d6-44a7-a054-bc7f7547de55",
+      "atlasSha256": "9c0819f0d7883c70286cf3f25220a18dd14204e4d1330827d3d97bdec44defa4",
+      "scale": 1.153103,
+      "offset": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "anchor": null,
+      "actions": {
+        "idle": {
+          "fps": 3,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "move": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "hit": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "attack": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "effect": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      },
+      "frames": {},
+      "bodyKind": "humanoid",
+      "artworkFacesRight": true,
+      "prompt": {
+        "base": "Vivian the Phantom, adult woman with short asymmetrical swept lavender-purple hair, one shaved undercut side, violet eyes, black ear communications implant, a calm shrewd expression. Dark forest-green high collar technical coat with muted burgundy red lining and angular straps, black fitted segmented tactical bodysuit, heavy boots, fingerless gloves, compact pistol and wrist hologram projector. 2.8-head science-fiction tactical anime chibi. IMPORTANT: unlike the reference illustration, each frame must contain ONLY ONE solid actual Vivian body, NO ghost copies, NO silhouettes, NO floating miniature Vivians. Idle poised with pistol lowered; subtle breath and blink. Three different moving strides, coat short enough to keep feet visible. Hit recoil guards head, pistol retained; attack aims compact pistol viewer-right, no projectile outside cell; effect taps wrist projector with tiny close-fitting purple holographic geometry confined near wrist. Preserve confident adult femininity, not a little child or male. All limbs and coat hems fully visible inside margins. No background, no large ghostly aura.\n",
+        "notes": "原版与升级版共用；初始尺寸按第一帧可见高度统一校准；非用户逐项验收。",
+        "actions": {}
+      },
+      "exportReady": true,
+      "sizeClass": "standard",
+      "provenance": {
+        "source": "MCC/SA faction candidate 2026-12-08; builtin imagegen",
+        "individualHumanApproval": false,
+        "generationPromptPath": "./assets/chibi-prompts/95cafaa8-76d6-44a7-a054-bc7f7547de55.txt",
+        "calibrationMethod": "Initial first-idle visible height; one scale across all nine poses",
+        "targetVisibleHeightInTiles": 1.04
+      }
+    },
+    {
+      "uid": "dfdf7085-bfcd-4c9e-bddf-fef4f8cbde40",
+      "atlasSha256": "b2dee234860cb3422d7f7a50f6ded3c74018a9e1b6ed62aa43a1f6d317adde1f",
+      "scale": 1.203333,
+      "offset": {
+        "x": 0,
+        "y": 0.1,
+        "z": 0
+      },
+      "anchor": null,
+      "actions": {
+        "idle": {
+          "fps": 3,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "move": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "hit": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "attack": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "effect": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      },
+      "frames": {},
+      "bodyKind": "floating",
+      "artworkFacesRight": true,
+      "prompt": {
+        "base": "Aggregate of Longing, a NONHUMAN floating time-fragment apparition. Do NOT turn into a human, astronaut in suit, cute robot face or a humanoid with legs. Preserve reference2 iconic compact mass: broken ivory orbital helmet/glass shell around an ABSOLUTELY BLACK opaque void core, two floating pale ceramic articulated HANDS connected by short gold filaments, ragged dark olive technical-cloth fragments below, a small bronze memorial medallion at one side and a few tiny green leaves rooted in cracked joints. A compact crescent of broken white ship ribs encloses the upper silhouette. Keep fragment group tightly bounded, all tiny leaves and flecks within each cell; no far-flung dust. Bold tactical-anime ink and simplified cel shading, ghost with strong small-board silhouette. NO eyes or human face added to the black core. Bottom cloth tapers in 2–3 pieces, no feet. Idle frames subtle suspended fragment shifts; move sequence three directional tilts with cloth following; hit shells pull inward; attack one ceramic hand reaches compactly to right; effect both hands frame the opaque void core and a few gold connecting lines. Same scale and identity in nine cells. No giant light ring, background or ground shadow.\n",
+        "notes": "原版与升级版共用；初始尺寸按第一帧可见高度统一校准；非用户逐项验收。",
+        "actions": {}
+      },
+      "exportReady": true,
+      "sizeClass": "floating",
+      "provenance": {
+        "source": "MCC/SA faction candidate 2026-12-08; builtin imagegen",
+        "individualHumanApproval": false,
+        "generationPromptPath": "./assets/chibi-prompts/dfdf7085-bfcd-4c9e-bddf-fef4f8cbde40.txt",
+        "calibrationMethod": "Initial first-idle visible height; one scale across all nine poses",
+        "targetVisibleHeightInTiles": 0.95
+      }
+    },
+    {
+      "uid": "e5e037be-5663-42c6-8eca-bc1df6ce1793",
+      "atlasSha256": "d3f5ac19bc9d414d5f075d6c539779ff3f9e49ec7112804f00542f5b700fe696",
+      "scale": 1.214302,
+      "offset": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "anchor": null,
+      "actions": {
+        "idle": {
+          "fps": 3,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "move": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "hit": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "attack": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "effect": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      },
+      "frames": {},
+      "bodyKind": "humanoid",
+      "artworkFacesRight": true,
+      "prompt": {
+        "base": "Multi-Agent Warlock is a young adult MALE robotics engineer, tousled short dark navy-blue hair, amber-brown eyes, confident kind focused face. White technical lab-coat/jacket with cobalt shoulder strips, rolled sleeves, black zippered shirt, charcoal utility trousers, substantial dark boots, fingerless black optical-fiber control gloves with thin gold circuits. Preserve male identity and original costume from reference2 in 2.8-head chibi proportions. DO NOT add robots, apprentices or any additional figures to the atlas. No wizard hat, staff, medieval robes. Idle hands ready, blink, breathing; move 3 distinct running strides with coat tail swing; hit shields face with glove; attack a rightward focused command gesture with small fingertip light only; effect both hands orchestrate compact gold/cyan connections between his own fingertips, no puppet character. Ensure full figure stays in each cell.\n",
+        "notes": "原版与升级版共用；初始尺寸按第一帧可见高度统一校准；非用户逐项验收。",
+        "actions": {}
+      },
+      "exportReady": true,
+      "sizeClass": "standard",
+      "provenance": {
+        "source": "MCC/SA faction candidate 2026-12-08; builtin imagegen",
+        "individualHumanApproval": false,
+        "generationPromptPath": "./assets/chibi-prompts/e5e037be-5663-42c6-8eca-bc1df6ce1793.txt",
+        "calibrationMethod": "Initial first-idle visible height; one scale across all nine poses",
+        "targetVisibleHeightInTiles": 1.04
+      }
+    },
+    {
+      "uid": "bdf7df39-7bd9-4b07-843a-e77ff04928ce",
+      "atlasSha256": "0cf28f32e49ddcc2709041c4313e3ac4928c8791f39790be5bcaca943fe62603",
+      "scale": 1.045,
+      "offset": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "anchor": null,
+      "actions": {
+        "idle": {
+          "fps": 3,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "move": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "hit": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "attack": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "effect": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      },
+      "frames": {},
+      "bodyKind": "humanoid",
+      "artworkFacesRight": true,
+      "prompt": {
+        "base": "Celestial Sprite ASSAULT FORM. Compact bipedal white-ceramic and cobalt-blue armored robot, 2.5 heads tall, large rounded trapezoid helmet, twin swept cobalt fins, dark face screen with cyan eyes, amber chest learning core. Streamlined cobalt shoulder BOOSTERS with coral-orange vent slits, TWO compact FOREARM PULSE CANNONS, short mechanical legs and magnetic boots. Preserve exact engineered cute identity in reference 2. Idle alert gun-arm lowered, move three running strides, hit guarded recoil, attack one forearm cannon raised to right with only tiny orange muzzle dot (no long beam), effect both boosters activate tiny inbuilt orange vent glow. NO extra robot, shields, crown, cape, floor or external smoke. Entire cannon and fins within every cell. These are unit paint colours, not the red spell-blueprint colour.\n",
+        "notes": "原版与升级版共用；初始尺寸按第一帧可见高度统一校准；非用户逐项验收。",
+        "actions": {}
+      },
+      "exportReady": true,
+      "sizeClass": "small",
+      "provenance": {
+        "source": "MCC/SA faction candidate 2026-12-08; builtin imagegen",
+        "individualHumanApproval": false,
+        "generationPromptPath": "./assets/chibi-prompts/bdf7df39-7bd9-4b07-843a-e77ff04928ce.txt",
+        "calibrationMethod": "Initial first-idle visible height; one scale across all nine poses",
+        "targetVisibleHeightInTiles": 0.8
+      }
+    },
+    {
+      "uid": "2d33a151-418e-441a-8614-d3e4281d5b63",
+      "atlasSha256": "9290aec65793da6c67af58148be6bd3299361088a4fec0c14d631bb533361710",
+      "scale": 1.2375,
+      "offset": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "anchor": null,
+      "actions": {
+        "idle": {
+          "fps": 3,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "move": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "hit": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "attack": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "effect": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      },
+      "frames": {},
+      "bodyKind": "humanoid",
+      "artworkFacesRight": true,
+      "prompt": {
+        "base": "Celestial Sprite BULWARK FORM. Friendly compact bipedal white ceramic/cobalt-blue machine with rounded trapezoid head, twin swept cobalt sensor fins, dark visor cyan oval eyes, amber chest core. Much BROADER square defensive silhouette than base: stacked oversized shoulder SHIELDS, thick rounded protective forearms, rear armor-distribution backpack, stout short boots. Preserve two legs and two mechanical hands, not a tank. Nine poses keep these exact armor modules. Attack is a compact defensive shoulder/forearm shove to right, no sword or gun. Effect extends one protective forearm with a small gold panel close to wrist, no giant field or extra robot. Idle blink and 3 distinct heavy stepping poses. No environmental shield wall. Entire shoulder shields stay within margins. Paint stays white/blue like identity, not green blueprint lighting.\n",
+        "notes": "原版与升级版共用；初始尺寸按第一帧可见高度统一校准；非用户逐项验收。",
+        "actions": {}
+      },
+      "exportReady": true,
+      "sizeClass": "heavy",
+      "provenance": {
+        "source": "MCC/SA faction candidate 2026-12-08; builtin imagegen",
+        "individualHumanApproval": false,
+        "generationPromptPath": "./assets/chibi-prompts/2d33a151-418e-441a-8614-d3e4281d5b63.txt",
+        "calibrationMethod": "Initial first-idle visible height; one scale across all nine poses",
+        "targetVisibleHeightInTiles": 0.9
+      }
+    },
+    {
+      "uid": "634ce9a4-898f-4fee-9149-0b36cd2cef2c",
+      "atlasSha256": "702d76b9dbc9402d0bfc1198809fb458b34178af47e84098251327994f5d12a9",
+      "scale": 1.131529,
+      "offset": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "anchor": null,
+      "actions": {
+        "idle": {
+          "fps": 3,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "move": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "hit": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "attack": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "effect": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      },
+      "frames": {},
+      "bodyKind": "humanoid",
+      "artworkFacesRight": true,
+      "prompt": {
+        "base": "Celestial Sprite COMMAND FORM. Same compact white ceramic/cobalt bipedal friendly small robot as reference 2, rounded trapezoid head, twin swept fins, dark face screen with cyan oval eyes, amber learning core, short legs and boots. Distinctive equipment: a SMALL segmented communications ring crown floats close above head, dark indigo layered relay panels forming short cape, short slim command baton topped with amber sensor. Ring and baton MUST be kept compact enough inside each cell, not giant halo. Hands have three fingers. Idle serene posture and eye blink; moving three small marching strides with cape reaction; hit guards chest; attack points baton right, no long laser; effect raises free hand in command while crown rotates slightly. Single robot per cell, no followers or other figures. Original white/blue/gold palette, not purple spell-blueprint colour.\n",
+        "notes": "原版与升级版共用；初始尺寸按第一帧可见高度统一校准；非用户逐项验收。",
+        "actions": {}
+      },
+      "exportReady": true,
+      "sizeClass": "standard",
+      "provenance": {
+        "source": "MCC/SA faction candidate 2026-12-08; builtin imagegen",
+        "individualHumanApproval": false,
+        "generationPromptPath": "./assets/chibi-prompts/634ce9a4-898f-4fee-9149-0b36cd2cef2c.txt",
+        "calibrationMethod": "Initial first-idle visible height; one scale across all nine poses",
+        "targetVisibleHeightInTiles": 0.85
+      }
+    },
+    {
+      "uid": "ca89907e-39d3-4a97-99e8-f79c2d2a68b6",
+      "atlasSha256": "5c82520f14993765967c4c2fda237c5af5c3c6c1672171417c54b32f4bba7b7d",
+      "scale": 1.224563,
+      "offset": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "anchor": null,
+      "actions": {
+        "idle": {
+          "fps": 3,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "move": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "hit": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "attack": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "effect": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      },
+      "frames": {},
+      "bodyKind": "humanoid",
+      "artworkFacesRight": true,
+      "prompt": {
+        "base": "Albi Zero data angel, a HUMANOID GIRL with normal human legs, silver-white bob hair with one long side lock, warm amber eyes, calm intelligent expression. Ivory and black layered engineering dress/coat with asymmetrical long coat tails, fine gold seams, small cyan data detail, black fitted leggings and substantial black boots. Legendary character identity from reference2. NO wings, no halo, no legless machine body. No surrounding mini robots; the chibi must be ONE single girl per cell. Keep precisely this white/black/gold outfit consistent in all frames, compact approximately 2.8-head chibi like reference1. Idle 3 frames blink/breath; move clear coat-sway stride sequence; hit covers chest; attack extends mechanical-gloved palm toward right in a compact directed gesture; ability gathers a tiny cyan geometric model between hands, kept within torso width, no text or large cloud. No weapon invented, no extra character.\n",
+        "notes": "原版与升级版共用；初始尺寸按第一帧可见高度统一校准；非用户逐项验收。",
+        "actions": {}
+      },
+      "exportReady": true,
+      "sizeClass": "standard",
+      "provenance": {
+        "source": "MCC/SA faction candidate 2026-12-08; builtin imagegen",
+        "individualHumanApproval": false,
+        "generationPromptPath": "./assets/chibi-prompts/ca89907e-39d3-4a97-99e8-f79c2d2a68b6.txt",
+        "calibrationMethod": "Initial first-idle visible height; one scale across all nine poses",
+        "targetVisibleHeightInTiles": 1.04
+      }
+    },
+    {
+      "uid": "93edf25f-e7a5-4630-b9f3-b8d12ff853bc",
+      "atlasSha256": "dbd9b3ba1cd0f53832c183a1fc58598f0ba7bb2f77163cbe42b541747dd2dcb5",
+      "scale": 1.291573,
+      "offset": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "anchor": null,
+      "actions": {
+        "idle": {
+          "fps": 3,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "move": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "hit": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "attack": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "effect": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      },
+      "frames": {},
+      "bodyKind": "humanoid",
+      "artworkFacesRight": true,
+      "prompt": {
+        "base": "The Mentor is an ADVANCED TALL-BODIED HUMANOID ROBOT, NOT a Celestial Sprite and NOT a human. Adapt its proportions to compact tactical chibi about 3 heads tall with substantial machinery. Angular ivory ceramic helmet with a narrow horizontal cyan optic slit and pointed chin, NO giant cute face screen or oval eyes; broad ivory/indigo layered shoulder armor, graphite inner frame, gold trim, small geometric amber chest computation core, precision five-finger mechanical hands, articulated knees and heavy boots. Technical memory plates on shoulders/back form a compact layered silhouette, not wings. Sole robot per cell; NO students or mini robots. Neutral poised sage-like posture. Idle servo/optic changes, 3 distinct heavy strides, hit guard, attack a forward palm-strike, effect raises precision fingers around a small amber geometric knowledge model at chest. Exact reference2 chassis translated to chibi cel linework; keep differentiation from the tiny rounded Sprite family.\n",
+        "notes": "原版与升级版共用；初始尺寸按第一帧可见高度统一校准；非用户逐项验收。",
+        "actions": {}
+      },
+      "exportReady": true,
+      "sizeClass": "heavy",
+      "provenance": {
+        "source": "MCC/SA faction candidate 2026-12-08; builtin imagegen",
+        "individualHumanApproval": false,
+        "generationPromptPath": "./assets/chibi-prompts/93edf25f-e7a5-4630-b9f3-b8d12ff853bc.txt",
+        "calibrationMethod": "Initial first-idle visible height; one scale across all nine poses",
+        "targetVisibleHeightInTiles": 1.1
+      }
+    },
+    {
+      "uid": "0866ae89-88bb-48df-8a07-950fd6e1cfb5",
+      "atlasSha256": "dc56894a6e7fa68f7ab2b5b0577c18ca443899e29e40f1075adf41e0b6b501e2",
+      "scale": 0.869827,
+      "offset": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "anchor": null,
+      "actions": {
+        "idle": {
+          "fps": 3,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "move": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "hit": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "attack": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        "effect": {
+          "fps": 6,
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      },
+      "frames": {},
+      "bodyKind": "humanoid",
+      "artworkFacesRight": true,
+      "prompt": {
+        "base": "Celestial Sprite BASE FORM. Compact friendly two-and-a-half-heads-tall BIPEDAL maintenance robot, pearl white rounded trapezoid helmet with TWO swept-back cobalt sensor fins, glossy dark face display showing two cyan oval eyes, round amber learning core, white/cobalt egg-shaped torso, graphite ball joints, small three-finger tool hands and short split-toe magnetic boots. No gun, no shield, no command crown. Attack is a short punch; effect gesture is one open palm with a tiny amber star, no other object or companion. Keep compact robot geometry, not a human in armor.\n",
+        "notes": "原版与升级版共用；初始尺寸按第一帧可见高度统一校准；非用户逐项验收。",
+        "actions": {}
+      },
+      "exportReady": true,
+      "sizeClass": "small",
+      "provenance": {
+        "source": "MCC/SA faction candidate 2026-12-08; builtin imagegen",
+        "individualHumanApproval": false,
+        "generationPromptPath": "./assets/chibi-prompts/0866ae89-88bb-48df-8a07-950fd6e1cfb5.txt",
+        "calibrationMethod": "Initial first-idle visible height; one scale across all nine poses",
+        "targetVisibleHeightInTiles": 0.72
       }
     }
   ],
