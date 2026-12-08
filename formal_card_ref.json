@@ -40998,7 +40998,8 @@
                     },
                     "bodyPlanRef": "8dfcf6c3-76f5-4a2d-9a3b-28b6005049f7:entry:body",
                     "executionTiming": "Slow",
-                    "preparationPlanRef": "8dfcf6c3-76f5-4a2d-9a3b-28b6005049f7:entry:prepare"
+                    "preparationPlanRef": "8dfcf6c3-76f5-4a2d-9a3b-28b6005049f7:entry:prepare",
+                    "costPlanRef": "8dfcf6c3-76f5-4a2d-9a3b-28b6005049f7:entry:cost"
                   }
                 }
               ]
@@ -41009,44 +41010,6 @@
               "planVersion": 1,
               "planId": "8dfcf6c3-76f5-4a2d-9a3b-28b6005049f7:entry:body",
               "steps": [
-                {
-                  "elementId": "bind-levelValue",
-                  "let": {
-                    "saveAs": "levelValue",
-                    "value": {
-                      "call": {
-                        "name": "FloorDiv",
-                        "args": [
-                          {
-                            "call": {
-                              "name": "CardLevel",
-                              "args": [
-                                {
-                                  "var": "target"
-                                }
-                              ]
-                            }
-                          },
-                          4
-                        ]
-                      }
-                    }
-                  }
-                },
-                {
-                  "elementId": "sacrifice-target",
-                  "apply": {
-                    "package": "TransferCard",
-                    "args": {
-                      "card": "$target",
-                      "requiredSourceZone": "Battlefield",
-                      "requiredSourceOwner": "SourceController",
-                      "destinationOwner": "SourceController",
-                      "destinationZone": "DiscardPile",
-                      "reason": "SacrificeCost"
-                    }
-                  }
-                },
                 {
                   "elementId": "select-grids",
                   "select": {
@@ -41100,7 +41063,7 @@
               "annotations": {
                 "rawRulesText": "入场：解放场上一个友方机械以发动，召唤数量等同于目标自身等级1/4的天庭机灵。",
                 "inputs": [
-                  "target"
+                  "levelValue"
                 ]
               }
             },
@@ -41148,6 +41111,62 @@
                   "target"
                 ],
                 "semanticRole": "ActivationPreparation"
+              }
+            },
+            {
+              "planVersion": 1,
+              "planId": "8dfcf6c3-76f5-4a2d-9a3b-28b6005049f7:entry:cost",
+              "steps": [
+                {
+                  "elementId": "bind-levelValue",
+                  "let": {
+                    "saveAs": "levelValue",
+                    "value": {
+                      "call": {
+                        "name": "FloorDiv",
+                        "args": [
+                          {
+                            "call": {
+                              "name": "CardLevel",
+                              "args": [
+                                {
+                                  "var": "target"
+                                }
+                              ]
+                            }
+                          },
+                          4
+                        ]
+                      }
+                    }
+                  }
+                },
+                {
+                  "elementId": "sacrifice-target",
+                  "apply": {
+                    "package": "TransferCard",
+                    "args": {
+                      "card": "$target",
+                      "requiredSourceZone": "Battlefield",
+                      "requiredSourceOwner": "SourceController",
+                      "destinationOwner": "SourceController",
+                      "destinationZone": "DiscardPile",
+                      "reason": "SacrificeCost"
+                    },
+                    "failurePolicy": "AbortPlan",
+                    "cancelPolicy": "AbortPlan"
+                  }
+                }
+              ],
+              "annotations": {
+                "rawRulesText": "入场：解放场上一个友方机械以发动，召唤数量等同于目标自身等级1/4的天庭机灵。",
+                "semanticRole": "CostPlan",
+                "inputs": [
+                  "target"
+                ],
+                "exports": [
+                  "levelValue"
+                ]
               }
             }
           ]
@@ -41221,7 +41240,8 @@
                     },
                     "bodyPlanRef": "00272657-a7ce-4270-b10a-ca4975fd38e4:entry:body",
                     "executionTiming": "Slow",
-                    "preparationPlanRef": "00272657-a7ce-4270-b10a-ca4975fd38e4:entry:prepare"
+                    "preparationPlanRef": "00272657-a7ce-4270-b10a-ca4975fd38e4:entry:prepare",
+                    "costPlanRef": "00272657-a7ce-4270-b10a-ca4975fd38e4:entry:cost"
                   }
                 }
               ]
@@ -41232,44 +41252,6 @@
               "planVersion": 1,
               "planId": "00272657-a7ce-4270-b10a-ca4975fd38e4:entry:body",
               "steps": [
-                {
-                  "elementId": "bind-levelValue",
-                  "let": {
-                    "saveAs": "levelValue",
-                    "value": {
-                      "call": {
-                        "name": "FloorDiv",
-                        "args": [
-                          {
-                            "call": {
-                              "name": "CardLevel",
-                              "args": [
-                                {
-                                  "var": "target"
-                                }
-                              ]
-                            }
-                          },
-                          2
-                        ]
-                      }
-                    }
-                  }
-                },
-                {
-                  "elementId": "sacrifice-target",
-                  "apply": {
-                    "package": "TransferCard",
-                    "args": {
-                      "card": "$target",
-                      "requiredSourceZone": "Battlefield",
-                      "requiredSourceOwner": "SourceController",
-                      "destinationOwner": "SourceController",
-                      "destinationZone": "DiscardPile",
-                      "reason": "SacrificeCost"
-                    }
-                  }
-                },
                 {
                   "elementId": "select-grids",
                   "select": {
@@ -41323,7 +41305,7 @@
               "annotations": {
                 "rawRulesText": "入场：解放场上一个友方机械以发动，召唤数量等同于目标自身等级一半的天庭机灵。",
                 "inputs": [
-                  "target"
+                  "levelValue"
                 ]
               }
             },
@@ -41371,6 +41353,62 @@
                   "target"
                 ],
                 "semanticRole": "ActivationPreparation"
+              }
+            },
+            {
+              "planVersion": 1,
+              "planId": "00272657-a7ce-4270-b10a-ca4975fd38e4:entry:cost",
+              "steps": [
+                {
+                  "elementId": "bind-levelValue",
+                  "let": {
+                    "saveAs": "levelValue",
+                    "value": {
+                      "call": {
+                        "name": "FloorDiv",
+                        "args": [
+                          {
+                            "call": {
+                              "name": "CardLevel",
+                              "args": [
+                                {
+                                  "var": "target"
+                                }
+                              ]
+                            }
+                          },
+                          2
+                        ]
+                      }
+                    }
+                  }
+                },
+                {
+                  "elementId": "sacrifice-target",
+                  "apply": {
+                    "package": "TransferCard",
+                    "args": {
+                      "card": "$target",
+                      "requiredSourceZone": "Battlefield",
+                      "requiredSourceOwner": "SourceController",
+                      "destinationOwner": "SourceController",
+                      "destinationZone": "DiscardPile",
+                      "reason": "SacrificeCost"
+                    },
+                    "failurePolicy": "AbortPlan",
+                    "cancelPolicy": "AbortPlan"
+                  }
+                }
+              ],
+              "annotations": {
+                "rawRulesText": "入场：解放场上一个友方机械以发动，召唤数量等同于目标自身等级一半的天庭机灵。",
+                "semanticRole": "CostPlan",
+                "inputs": [
+                  "target"
+                ],
+                "exports": [
+                  "levelValue"
+                ]
               }
             }
           ]
@@ -47934,7 +47972,7 @@
   "source": {
     "repository": "https://github.com/Time-Block-Hero/tbh-website",
     "commit": null,
-    "cardsSha256": "8ce35bb599fb1e8bcb126918e76d2844c79bf1952f14e4d0253d0f099242ee02",
+    "cardsSha256": "466b02c1d8c46f18cb053b3605ffc51943eeac667330cb9867201f69bcb80a54",
     "identityBridgeSha256": "c71406e41afc37f10d7dc0f02af716f7393680b5a2f8f62f59ad71e5286c4bb7",
     "sourceRevisionPath": "data/card-design-source-revision.json",
     "sourceRevisionId": "issue179-20261208-factions248",
@@ -47989,7 +48027,8 @@
                   },
                   "bodyPlanRef": "00272657-a7ce-4270-b10a-ca4975fd38e4:entry:body",
                   "executionTiming": "Slow",
-                  "preparationPlanRef": "00272657-a7ce-4270-b10a-ca4975fd38e4:entry:prepare"
+                  "preparationPlanRef": "00272657-a7ce-4270-b10a-ca4975fd38e4:entry:prepare",
+                  "costPlanRef": "00272657-a7ce-4270-b10a-ca4975fd38e4:entry:cost"
                 }
               }
             ]
@@ -48000,44 +48039,6 @@
             "planVersion": 1,
             "planId": "00272657-a7ce-4270-b10a-ca4975fd38e4:entry:body",
             "steps": [
-              {
-                "elementId": "bind-levelValue",
-                "let": {
-                  "saveAs": "levelValue",
-                  "value": {
-                    "call": {
-                      "name": "FloorDiv",
-                      "args": [
-                        {
-                          "call": {
-                            "name": "CardLevel",
-                            "args": [
-                              {
-                                "var": "target"
-                              }
-                            ]
-                          }
-                        },
-                        2
-                      ]
-                    }
-                  }
-                }
-              },
-              {
-                "elementId": "sacrifice-target",
-                "apply": {
-                  "package": "TransferCard",
-                  "args": {
-                    "card": "$target",
-                    "requiredSourceZone": "Battlefield",
-                    "requiredSourceOwner": "SourceController",
-                    "destinationOwner": "SourceController",
-                    "destinationZone": "DiscardPile",
-                    "reason": "SacrificeCost"
-                  }
-                }
-              },
               {
                 "elementId": "select-grids",
                 "select": {
@@ -48091,7 +48092,7 @@
             "annotations": {
               "rawRulesText": "入场：解放场上一个友方机械以发动，召唤数量等同于目标自身等级一半的天庭机灵。",
               "inputs": [
-                "target"
+                "levelValue"
               ]
             }
           },
@@ -48140,10 +48141,66 @@
               ],
               "semanticRole": "ActivationPreparation"
             }
+          },
+          {
+            "planVersion": 1,
+            "planId": "00272657-a7ce-4270-b10a-ca4975fd38e4:entry:cost",
+            "steps": [
+              {
+                "elementId": "bind-levelValue",
+                "let": {
+                  "saveAs": "levelValue",
+                  "value": {
+                    "call": {
+                      "name": "FloorDiv",
+                      "args": [
+                        {
+                          "call": {
+                            "name": "CardLevel",
+                            "args": [
+                              {
+                                "var": "target"
+                              }
+                            ]
+                          }
+                        },
+                        2
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "elementId": "sacrifice-target",
+                "apply": {
+                  "package": "TransferCard",
+                  "args": {
+                    "card": "$target",
+                    "requiredSourceZone": "Battlefield",
+                    "requiredSourceOwner": "SourceController",
+                    "destinationOwner": "SourceController",
+                    "destinationZone": "DiscardPile",
+                    "reason": "SacrificeCost"
+                  },
+                  "failurePolicy": "AbortPlan",
+                  "cancelPolicy": "AbortPlan"
+                }
+              }
+            ],
+            "annotations": {
+              "rawRulesText": "入场：解放场上一个友方机械以发动，召唤数量等同于目标自身等级一半的天庭机灵。",
+              "semanticRole": "CostPlan",
+              "inputs": [
+                "target"
+              ],
+              "exports": [
+                "levelValue"
+              ]
+            }
           }
         ]
       },
-      "executionSha256": "ab7ce1cc2f2a66a76ee2a979e65724adb808ac4f6d6a407d62437dfa8f0d4b3a",
+      "executionSha256": "ed81366e169a6d87c6b963d8e2aa92fb82a8c05c992a1112998baa67e15bcd4c",
       "displayId": "MCC-023-UP",
       "name": "爆裂蒸馏",
       "nameEn": "",
@@ -72267,7 +72324,8 @@
                   },
                   "bodyPlanRef": "8dfcf6c3-76f5-4a2d-9a3b-28b6005049f7:entry:body",
                   "executionTiming": "Slow",
-                  "preparationPlanRef": "8dfcf6c3-76f5-4a2d-9a3b-28b6005049f7:entry:prepare"
+                  "preparationPlanRef": "8dfcf6c3-76f5-4a2d-9a3b-28b6005049f7:entry:prepare",
+                  "costPlanRef": "8dfcf6c3-76f5-4a2d-9a3b-28b6005049f7:entry:cost"
                 }
               }
             ]
@@ -72278,44 +72336,6 @@
             "planVersion": 1,
             "planId": "8dfcf6c3-76f5-4a2d-9a3b-28b6005049f7:entry:body",
             "steps": [
-              {
-                "elementId": "bind-levelValue",
-                "let": {
-                  "saveAs": "levelValue",
-                  "value": {
-                    "call": {
-                      "name": "FloorDiv",
-                      "args": [
-                        {
-                          "call": {
-                            "name": "CardLevel",
-                            "args": [
-                              {
-                                "var": "target"
-                              }
-                            ]
-                          }
-                        },
-                        4
-                      ]
-                    }
-                  }
-                }
-              },
-              {
-                "elementId": "sacrifice-target",
-                "apply": {
-                  "package": "TransferCard",
-                  "args": {
-                    "card": "$target",
-                    "requiredSourceZone": "Battlefield",
-                    "requiredSourceOwner": "SourceController",
-                    "destinationOwner": "SourceController",
-                    "destinationZone": "DiscardPile",
-                    "reason": "SacrificeCost"
-                  }
-                }
-              },
               {
                 "elementId": "select-grids",
                 "select": {
@@ -72369,7 +72389,7 @@
             "annotations": {
               "rawRulesText": "入场：解放场上一个友方机械以发动，召唤数量等同于目标自身等级1/4的天庭机灵。",
               "inputs": [
-                "target"
+                "levelValue"
               ]
             }
           },
@@ -72418,10 +72438,66 @@
               ],
               "semanticRole": "ActivationPreparation"
             }
+          },
+          {
+            "planVersion": 1,
+            "planId": "8dfcf6c3-76f5-4a2d-9a3b-28b6005049f7:entry:cost",
+            "steps": [
+              {
+                "elementId": "bind-levelValue",
+                "let": {
+                  "saveAs": "levelValue",
+                  "value": {
+                    "call": {
+                      "name": "FloorDiv",
+                      "args": [
+                        {
+                          "call": {
+                            "name": "CardLevel",
+                            "args": [
+                              {
+                                "var": "target"
+                              }
+                            ]
+                          }
+                        },
+                        4
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "elementId": "sacrifice-target",
+                "apply": {
+                  "package": "TransferCard",
+                  "args": {
+                    "card": "$target",
+                    "requiredSourceZone": "Battlefield",
+                    "requiredSourceOwner": "SourceController",
+                    "destinationOwner": "SourceController",
+                    "destinationZone": "DiscardPile",
+                    "reason": "SacrificeCost"
+                  },
+                  "failurePolicy": "AbortPlan",
+                  "cancelPolicy": "AbortPlan"
+                }
+              }
+            ],
+            "annotations": {
+              "rawRulesText": "入场：解放场上一个友方机械以发动，召唤数量等同于目标自身等级1/4的天庭机灵。",
+              "semanticRole": "CostPlan",
+              "inputs": [
+                "target"
+              ],
+              "exports": [
+                "levelValue"
+              ]
+            }
           }
         ]
       },
-      "executionSha256": "5ce4d911f6ac4ea0b622fac064f1d15be2f0117074a06a0edcb0d536b4f24bf2",
+      "executionSha256": "4cc1c596a369eae39ccb245dda8bc3c87031c0e58629b8d9d22ad7f7912ec783",
       "displayId": "MCC-023",
       "name": "爆裂蒸馏",
       "nameEn": "Burst Distillation",
