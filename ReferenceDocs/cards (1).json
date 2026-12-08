@@ -41527,7 +41527,7 @@
       "upgradeOfUid": null,
       "playtestReady": true,
       "costResource": "Star",
-      "costAmount": 1,
+      "costAmount": 0,
       "durability": 0,
       "rulesText": "本随从的攻击和速度等同于其等级的一半。",
       "arrows": [
@@ -41544,7 +41544,7 @@
       "collectionKind": "Token",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "e9012a30dda1d01d89075592fd8ec08ea982feb7f310eb9c884bf350c8181c8f",
+        "reviewedDesignHash": "2704b7b4b572c64734d3ab49845e0b71afb7d237c260d9c0533ab82386b945ff",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -41625,7 +41625,7 @@
       "upgradeOfUid": "bdf7df39-7bd9-4b07-843a-e77ff04928ce",
       "playtestReady": true,
       "costResource": "Star",
-      "costAmount": 1,
+      "costAmount": 0,
       "durability": 0,
       "rulesText": "本随从的攻击和速度等同于其等级。",
       "arrows": [
@@ -41641,7 +41641,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "6467d1e80050c37725823e09a582f49e36cab86c3703f5032bb5f1cec86b2c19",
+        "reviewedDesignHash": "d7f185336d84c4fa814825a7e3c1cbac8576b8b03c41e00bfb1c13f5fc533b50",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -41971,7 +41971,7 @@
       "upgradeOfUid": null,
       "playtestReady": true,
       "costResource": "Star",
-      "costAmount": 1,
+      "costAmount": 0,
       "durability": 0,
       "rulesText": "时动阶段结束时：随机为友方随从分配总计等于该随从等级一半的护甲。",
       "arrows": [
@@ -41988,7 +41988,7 @@
       "collectionKind": "Token",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "aaa873002cb405c889292fed03760773349462918be949c9ae8a4b24af600ebf",
+        "reviewedDesignHash": "93ae899b21bb14f9c8c9075d7bf1bbbe211205eba4d3a6b2103a025d11d8dfdc",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -42163,7 +42163,7 @@
       "upgradeOfUid": "2d33a151-418e-441a-8614-d3e4281d5b63",
       "playtestReady": true,
       "costResource": "Star",
-      "costAmount": 1,
+      "costAmount": 0,
       "durability": 0,
       "rulesText": "时动阶段结束时：随机为友方随从分配总计等于该随从等级的护甲。",
       "arrows": [
@@ -42179,7 +42179,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "32369f4d6ff579019f34f8a0bf9692d82f907a7b2e0b6fc48649fbcfff30f71f",
+        "reviewedDesignHash": "a37fddebe4033a9a59a9fd2ae16da9dfc741910fc98a5247decf249d7123356c",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -42585,7 +42585,7 @@
       "upgradeOfUid": null,
       "playtestReady": true,
       "costResource": "Star",
-      "costAmount": 1,
+      "costAmount": 0,
       "durability": 0,
       "rulesText": "光环：该随从3x3范围内的友方非英雄机械随从获得等同于该随从等级一半的全属性。",
       "arrows": [],
@@ -42600,7 +42600,7 @@
       "collectionKind": "Token",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "06e16685d8193e3ca3b0995658ac185da92b8fcf9fe29cd2852cba6a53e9eb2b",
+        "reviewedDesignHash": "8d532c7f27429d851cd0be9b2755478fc0e954a8c460c33442be7eaa7521f6cb",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -42716,7 +42716,7 @@
       "upgradeOfUid": "634ce9a4-898f-4fee-9149-0b36cd2cef2c",
       "playtestReady": true,
       "costResource": "Star",
-      "costAmount": 1,
+      "costAmount": 0,
       "durability": 0,
       "rulesText": "光环：该随从3x3范围内的友方非英雄机械随从获得等同于该随从等级的全属性。",
       "arrows": [],
@@ -42730,7 +42730,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "8a0458d6a7bc2239c392a4446cfbcf66b51052fff202146f3dbc50157165e191",
+        "reviewedDesignHash": "12ad2147b5da55c7042a3bb1ae106d7b0391aacbab680db7557ca7a563b82093",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
