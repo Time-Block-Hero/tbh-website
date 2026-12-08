@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "source": {
     "processingVersion": "chibi-alpha-bake-v1",
-    "websiteCommit": "1f7d07ae44fc3f590991eaf9b177194b44b62cc2",
+    "websiteCommit": "66ee4482e392619af0877a0cc80a288c69f8416a",
     "reviewManifestSha256": "df097d3a1b6713add3dd8c722b5329ef496379ca54c74727ab9c08c7973c6239",
-    "workbenchSha256": "626449b2e211ff415d613fa90966229c0557bff593c11baa3db4cdcddef55938",
+    "workbenchSha256": "a4aabda1ce9eacc5f58a52adcf8521d657b8946ca247cb3d94c90e4213af8584",
     "goldenSha256": "2e75c2188a734691bd43a27a776baad9b0ba8bdac93bbb335c6ca90ed3d1660e"
   },
   "units": [
@@ -1176,8 +1176,8 @@
               "height": 418
             },
             "pivot": {
-              "x": 0.5,
-              "y": 0.0813397
+              "x": 0.5940000000000001,
+              "y": 0.07823437499999997
             },
             "offsetInTiles": {
               "x": 0,
@@ -1192,8 +1192,8 @@
               "height": 418
             },
             "pivot": {
-              "x": 0.5,
-              "y": 0.0813397
+              "x": 0.522,
+              "y": 0.08023437499999997
             },
             "offsetInTiles": {
               "x": 0,
@@ -1208,8 +1208,8 @@
               "height": 418
             },
             "pivot": {
-              "x": 0.5,
-              "y": 0.0813397
+              "x": 0.47600000000000003,
+              "y": 0.08223437500000008
             },
             "offsetInTiles": {
               "x": 0,
@@ -1374,7 +1374,7 @@
         "exclusionRectCount": 0,
         "repairs": []
       },
-      "calibrationSha256": "ddbe8f3e02038931d26e8d97cef037ba170776788f41c9a6db70fa9c82e35728"
+      "calibrationSha256": "eb00d01b42cc301304d686b1d3eef382d8d20142d438b905f8422b2302631cf0"
     },
     {
       "uid": "094a41e6-d797-42ea-85ac-d44bd6049c47",
@@ -2316,8 +2316,8 @@
               "height": 418
             },
             "pivot": {
-              "x": 0.5,
-              "y": 0.0287081
+              "x": 0.566,
+              "y": 0.03423437500000004
             },
             "offsetInTiles": {
               "x": 0,
@@ -2332,8 +2332,8 @@
               "height": 418
             },
             "pivot": {
-              "x": 0.5,
-              "y": 0.0287081
+              "x": 0.478,
+              "y": 0.030234375000000036
             },
             "offsetInTiles": {
               "x": 0,
@@ -2348,8 +2348,8 @@
               "height": 418
             },
             "pivot": {
-              "x": 0.5,
-              "y": 0.0287081
+              "x": 0.42200000000000004,
+              "y": 0.03223437500000004
             },
             "offsetInTiles": {
               "x": 0,
@@ -2514,7 +2514,7 @@
         "exclusionRectCount": 0,
         "repairs": []
       },
-      "calibrationSha256": "662ab3d687f0bb629f4026d9c829a0682953f8a183c0d34fbd7e5541e5b1bd87"
+      "calibrationSha256": "cc0bd3c781acd0ddfa33d5596f13a5da4ab889d3112d79c225799e9f76c7ea0c"
     },
     {
       "uid": "0f329ffc-f031-448f-aaa0-4f4456f81298",
@@ -13716,8 +13716,8 @@
               "height": 418
             },
             "pivot": {
-              "x": 0.5,
-              "y": 0.0430622
+              "x": 0.5640000000000001,
+              "y": 0.04423437500000005
             },
             "offsetInTiles": {
               "x": 0,
@@ -13748,8 +13748,8 @@
               "height": 418
             },
             "pivot": {
-              "x": 0.5,
-              "y": 0.0430622
+              "x": 0.436,
+              "y": 0.040234375000000044
             },
             "offsetInTiles": {
               "x": 0,
@@ -13914,7 +13914,7 @@
         "exclusionRectCount": 0,
         "repairs": []
       },
-      "calibrationSha256": "7a434a11ad83bfe4e437b099d8c5dc2b393efe4c1f828f0d0764d3afa8fcbd07"
+      "calibrationSha256": "35fe0b33a4d679601bb5e23421c4703ddf59abfa777312a1920112bb599d8a23"
     },
     {
       "uid": "95cafaa8-76d6-44a7-a054-bc7f7547de55",
@@ -13944,8 +13944,8 @@
               "height": 418
             },
             "pivot": {
-              "x": 0.5,
-              "y": 0.0191388
+              "x": 0.544,
+              "y": 0.018234375000000025
             },
             "offsetInTiles": {
               "x": 0,
@@ -13960,8 +13960,8 @@
               "height": 418
             },
             "pivot": {
-              "x": 0.5,
-              "y": 0.0191388
+              "x": 0.48,
+              "y": 0.020234375000000027
             },
             "offsetInTiles": {
               "x": 0,
@@ -13976,8 +13976,8 @@
               "height": 418
             },
             "pivot": {
-              "x": 0.5,
-              "y": 0.0191388
+              "x": 0.41600000000000004,
+              "y": 0.02223437500000003
             },
             "offsetInTiles": {
               "x": 0,
@@ -14142,7 +14142,7 @@
         "exclusionRectCount": 0,
         "repairs": []
       },
-      "calibrationSha256": "a0aaf5dfedd5346a64e1fff5efb56601e850e5d8df202aff0bdbfa9804382614"
+      "calibrationSha256": "62c1b25a5bdd2473e72d85068b968c9eaa4c6ea435a8284add5cb7cc67452ccd"
     },
     {
       "uid": "97538b9d-68f1-4a74-861c-3b6a517890ba",
@@ -17592,8 +17592,8 @@
               "height": 418
             },
             "pivot": {
-              "x": 0.5,
-              "y": 0.069378
+              "x": 0.578,
+              "y": 0.07023437499999996
             },
             "offsetInTiles": {
               "x": 0,
@@ -17624,8 +17624,8 @@
               "height": 418
             },
             "pivot": {
-              "x": 0.5,
-              "y": 0.069378
+              "x": 0.452,
+              "y": 0.07223437500000007
             },
             "offsetInTiles": {
               "x": 0,
@@ -17790,7 +17790,7 @@
         "exclusionRectCount": 0,
         "repairs": []
       },
-      "calibrationSha256": "4529e24045f4a725b85c9a38c00769e8c9a7f71599d335d202b48311bb560621"
+      "calibrationSha256": "65a65e37dd43a732be853713459da6de99a1132da7fb8b55af484e0f0f7d794e"
     },
     {
       "uid": "bf071411-bdf6-41bb-847f-0e836ffffa17",
@@ -19416,8 +19416,8 @@
               "height": 418
             },
             "pivot": {
-              "x": 0.5,
-              "y": 0.0287081
+              "x": 0.552,
+              "y": 0.028234374999999923
             },
             "offsetInTiles": {
               "x": 0,
@@ -19432,8 +19432,8 @@
               "height": 418
             },
             "pivot": {
-              "x": 0.5,
-              "y": 0.0287081
+              "x": 0.486,
+              "y": 0.030234375000000036
             },
             "offsetInTiles": {
               "x": 0,
@@ -19448,8 +19448,8 @@
               "height": 418
             },
             "pivot": {
-              "x": 0.5,
-              "y": 0.0287081
+              "x": 0.428,
+              "y": 0.030234375000000036
             },
             "offsetInTiles": {
               "x": 0,
@@ -19614,7 +19614,7 @@
         "exclusionRectCount": 0,
         "repairs": []
       },
-      "calibrationSha256": "be19780fa0d01450b287359383247a6d2a5a90fbb80a6ff1a2d6f27f39fee101"
+      "calibrationSha256": "bf80ada930729437cc9ca6294bb9ef293316efa6f44541e066b3fb105f8623bb"
     },
     {
       "uid": "caaf4d44-6a11-4b8a-a040-d77ce6f4ae84",
@@ -21924,8 +21924,8 @@
               "height": 418
             },
             "pivot": {
-              "x": 0.5,
-              "y": 0.0239234
+              "x": 0.554,
+              "y": 0.02423437500000003
             },
             "offsetInTiles": {
               "x": 0,
@@ -21940,8 +21940,8 @@
               "height": 418
             },
             "pivot": {
-              "x": 0.5,
-              "y": 0.0239234
+              "x": 0.486,
+              "y": 0.028234374999999923
             },
             "offsetInTiles": {
               "x": 0,
@@ -21956,8 +21956,8 @@
               "height": 418
             },
             "pivot": {
-              "x": 0.5,
-              "y": 0.0239234
+              "x": 0.43,
+              "y": 0.02423437500000003
             },
             "offsetInTiles": {
               "x": 0,
@@ -22122,7 +22122,7 @@
         "exclusionRectCount": 0,
         "repairs": []
       },
-      "calibrationSha256": "7e98311e30160073e6ccef206aae1a408aad06e3d6288bdbd3bee75f2921a825"
+      "calibrationSha256": "339eac24be515e9c8174a3be42aba84c21c12dc7bb6defac1e8f1840daa7e188"
     },
     {
       "uid": "e66c2fd5-ee14-4cb1-b55e-094324214830",
