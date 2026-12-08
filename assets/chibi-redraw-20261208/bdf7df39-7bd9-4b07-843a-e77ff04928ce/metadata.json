@@ -1,0 +1,58 @@
+{
+  "uid": "bdf7df39-7bd9-4b07-843a-e77ff04928ce",
+  "name": "强袭型",
+  "sourcePath": "/Users/jesusmicah/.codex/generated_images/01a25574-28ab-75b1-aecd-d854af847e97/exec-bd156017-57a5-42a0-9725-953d1ebef4ff.png",
+  "outputPath": "/Users/jesusmicah/Documents/Time_Block_Hero/.worktrees/chibi-robot-redraw-20261208/assets/chibi-redraw-20261208/bdf7df39-7bd9-4b07-843a-e77ff04928ce/atlas.png",
+  "identityReference": "/Users/jesusmicah/Documents/Time_Block_Hero/.worktrees/faction-content-20261208/assets/card-art/celestial-sprite-assault-form/celestial-sprite-assault-form-01.png",
+  "tool": "builtin image_gen",
+  "status": "generated",
+  "notes": "Native output copied unchanged; no raster processing. Five actions: idle0-2, move3-5, hit6, attack7, effect8. Pending root import and in-game review.",
+  "sha256": "15a18c332d429221c4c8f3e79a1d584aa930616de48e8131fc7630dc503b6949",
+  "sourceSha256": "15a18c332d429221c4c8f3e79a1d584aa930616de48e8131fc7630dc503b6949",
+  "id": "MCC-024-01",
+  "atlasSha256": "15a18c332d429221c4c8f3e79a1d584aa930616de48e8131fc7630dc503b6949",
+  "frameCount": 9,
+  "styleReferenceSha256": "2e75c2188a734691bd43a27a776baad9b0ba8bdac93bbb335c6ca90ed3d1660e",
+  "clips": {
+    "idle": {
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "fps": 3,
+      "loop": true
+    },
+    "move": {
+      "frames": [
+        3,
+        4,
+        5
+      ],
+      "fps": 6,
+      "loop": true
+    },
+    "hit": {
+      "frames": [
+        6
+      ],
+      "fps": 6,
+      "loop": false
+    },
+    "attack": {
+      "frames": [
+        7
+      ],
+      "fps": 6,
+      "loop": false
+    },
+    "effect": {
+      "frames": [
+        8
+      ],
+      "fps": 6,
+      "loop": false
+    }
+  },
+  "sourceCardId": "MCC-024-01"
+}

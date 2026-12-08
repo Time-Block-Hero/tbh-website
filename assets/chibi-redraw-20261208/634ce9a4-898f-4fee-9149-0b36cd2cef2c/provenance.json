@@ -1,0 +1,12 @@
+{
+  "uid": "634ce9a4-898f-4fee-9149-0b36cd2cef2c",
+  "name": "统御型",
+  "sourcePath": "/Users/jesusmicah/.codex/generated_images/01a25574-28ab-75b1-aecd-d854af847e97/exec-f4ee4227-886f-4637-b2c6-1243a444d7d7.png",
+  "outputPath": "/Users/jesusmicah/Documents/Time_Block_Hero/.worktrees/chibi-robot-redraw-20261208/assets/chibi-redraw-20261208/634ce9a4-898f-4fee-9149-0b36cd2cef2c/atlas.png",
+  "identityReference": "/Users/jesusmicah/Documents/Time_Block_Hero/.worktrees/faction-content-20261208/assets/card-art/celestial-sprite-command-form/celestial-sprite-command-form-01.png",
+  "tool": "builtin image_gen",
+  "status": "generated",
+  "notes": "Native output copied unchanged; no raster processing. Five actions: idle0-2, move3-5, hit6, attack7, effect8. Pending root import and in-game review.",
+  "sha256": "2932d33973ef37e37095e2972e4bb51df390dcb8f606fc2b3fc462cb432d15c4",
+  "sourceSha256": "2932d33973ef37e37095e2972e4bb51df390dcb8f606fc2b3fc462cb432d15c4"
+}

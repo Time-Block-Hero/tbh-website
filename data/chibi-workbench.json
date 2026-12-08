@@ -593,8 +593,8 @@
     },
     {
       "uid": "0dde3972-5b69-4c3c-a17b-855656bf15cf",
-      "atlasSha256": "f87f4b8307765d0dff87d66bf2bd395e7307d221a1e8a4b92302749ef84314cc",
-      "scale": 1.245616,
+      "atlasSha256": "ab728c29f18c0a46b74abb37b2829f30a55aeb9a11a32a5c742e0e63f0adad38",
+      "scale": 1.111816,
       "offset": {
         "x": 0,
         "y": 0,
@@ -638,12 +638,67 @@
           }
         }
       },
-      "frames": {},
+      "frames": {
+        "0": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0287081
+          }
+        },
+        "1": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0287081
+          }
+        },
+        "2": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0287081
+          }
+        },
+        "3": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0741627
+          }
+        },
+        "4": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0598086
+          }
+        },
+        "5": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0526316
+          }
+        },
+        "6": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0478469
+          }
+        },
+        "7": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0454545
+          }
+        },
+        "8": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0454545
+          }
+        }
+      },
       "bodyKind": "humanoid",
       "artworkFacesRight": true,
       "prompt": {
-        "base": "Skyborne Commando, adult MALE sci-fi covert operative, dark brown tousled short hair, sharp gray eyes, small transparent cyan tactical monocular visor over one eye. Dark forest-green and graphite powered exoskeleton with segmented ceramic chest armor, visible elbow/knee servo joints, carbon undersuit, compact shoulder thrusters, belt magnetic grappling reel, bulky articulated boots. Short dark burgundy red scarf and angular red armor accents. Compact futuristic coilgun with cyan energy cell, held consistently as equipment in all poses. This is the new mechanical-armored commando, NOT the retired elderly explorer, NO long adventurer coat, NO wizard elements. 2.8-head tactical chibi rendering. Idle ready sidearm low, blink; three distinct running strides with short scarf flow and gun tucked; hit recoil bracing gun; attack aims compact gun to right, no projectile; effect raises forearm scanner/glove near visor, small integrated cyan flash only. One male per cell, full gun and limbs within wide transparent gutters.\n",
-        "notes": "原版与升级版共用；初始尺寸按第一帧可见高度统一校准；非用户逐项验收。",
+        "base": "Use case style-transfer. Create one production transparent square 3x3 nine-frame game animation atlas. Reference1 is precise style target: dark clean ink, anime chibi 2.8-head ratio, large expressive face, compact torso, substantial chunky boots, controlled cel shading, detailed clothing. Reference2 is identity only: male Hunt-Sky Commando in mechanical sci-fi operative exosuit, messy dark brown hair, cyan monocle optic, angular graphite/olive armored chest, mechanical elbows/knees, short red scarf, compact rifle. No realistic adult proportions or photographic lighting.\nNine full-body independent figures, equal camera/scale, 3/4 facing viewer-right. Generous transparent separation between cells and around edges, no clipping. Single subject per cell, no scenery, no rope.\nTop row idle ready rifle low: eyes open, half blink slight breathing, closed-eye blink.\nMiddle row locomotion with rifle held steady: first pose left boot forward/right back; middle both boots under hips; third RIGHT boot forward and LEFT boot BACK, with changed scarf and arm motion. Strong two distinct step contacts, not duplicated running poses. Head and torso same orientation. Bottom row recoil shielding self, then rifle aimed forward firing pose with NO muzzle effects, then upright activating wrist device other hand raised. All equipment stays inside cells.\nKeep strong 2D colored animation-drawing aesthetic matching reference1. Do not add glossy figurine polish, background, grid, labels, halos, sticker cut border, ground plane or shadows. Native transparent RGBA.\n",
+        "notes": "2026-12-08 重绘；原生透明九帧，按新图重新校准。生成稿待用户美术验收。",
         "actions": {}
       },
       "exportReady": true,
@@ -651,8 +706,8 @@
       "provenance": {
         "source": "MCC/SA faction candidate 2026-12-08; builtin imagegen",
         "individualHumanApproval": false,
-        "generationPromptPath": "./assets/chibi-prompts/0dde3972-5b69-4c3c-a17b-855656bf15cf.txt",
-        "calibrationMethod": "Initial first-idle visible height; one scale across all nine poses",
+        "generationPromptPath": "./assets/chibi-redraw-20261208/0dde3972-5b69-4c3c-a17b-855656bf15cf/prompt.txt",
+        "calibrationMethod": "New atlas rebind; first idle visible height, shared scale; fixed body-root X and inspected per-frame ground Y",
         "targetVisibleHeightInTiles": 1.04
       }
     },
@@ -6750,8 +6805,8 @@
     },
     {
       "uid": "95cafaa8-76d6-44a7-a054-bc7f7547de55",
-      "atlasSha256": "9c0819f0d7883c70286cf3f25220a18dd14204e4d1330827d3d97bdec44defa4",
-      "scale": 1.153103,
+      "atlasSha256": "6b571a937ec1a0b9d27d076d0218302143278d130213b8c5f83ce4e704abe4f0",
+      "scale": 1.097778,
       "offset": {
         "x": 0,
         "y": 0,
@@ -6795,12 +6850,67 @@
           }
         }
       },
-      "frames": {},
+      "frames": {
+        "0": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0191388
+          }
+        },
+        "1": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0191388
+          }
+        },
+        "2": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0191388
+          }
+        },
+        "3": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0430622
+          }
+        },
+        "4": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0311005
+          }
+        },
+        "5": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0287081
+          }
+        },
+        "6": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0406699
+          }
+        },
+        "7": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0478469
+          }
+        },
+        "8": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0382775
+          }
+        }
+      },
       "bodyKind": "humanoid",
       "artworkFacesRight": true,
       "prompt": {
-        "base": "Vivian the Phantom, adult woman with short asymmetrical swept lavender-purple hair, one shaved undercut side, violet eyes, black ear communications implant, a calm shrewd expression. Dark forest-green high collar technical coat with muted burgundy red lining and angular straps, black fitted segmented tactical bodysuit, heavy boots, fingerless gloves, compact pistol and wrist hologram projector. 2.8-head science-fiction tactical anime chibi. IMPORTANT: unlike the reference illustration, each frame must contain ONLY ONE solid actual Vivian body, NO ghost copies, NO silhouettes, NO floating miniature Vivians. Idle poised with pistol lowered; subtle breath and blink. Three different moving strides, coat short enough to keep feet visible. Hit recoil guards head, pistol retained; attack aims compact pistol viewer-right, no projectile outside cell; effect taps wrist projector with tiny close-fitting purple holographic geometry confined near wrist. Preserve confident adult femininity, not a little child or male. All limbs and coat hems fully visible inside margins. No background, no large ghostly aura.\n",
-        "notes": "原版与升级版共用；初始尺寸按第一帧可见高度统一校准；非用户逐项验收。",
+        "base": "Use case style-transfer. Production transparent RGBA 3x3 nine-pose chibi sprite atlas. Reference1 style target: bold dark clean ink, expressive anime face, large head/compact torso, chunky boots, 2.8-head chibi proportions, precise controlled 2-tone cel shading. Reference2 identity only: Vivian Phantom, adult female covert agent, asymmetrical short mauve hair with one undercut, purple eyes, tiny black earpiece, dark green long coat with maroon lining, fitted black tactical undersuit, straps/buckles, gloves, tall boots, compact pistol in right hand. Exclude her three spectral doubles and all background; one single real character per cell. Do not imitate cinematic realistic proportions.\nEqual invisible 3x3 cells; camera 3/4 right, consistent scale and root, complete body in middle75% of each cell, generous transparent separation. Top row idle: confident relaxed pistol low, slight breath halfblink, closed-eye blink. Middle row walking: frame3 near leg bent BACK behind body with sole visible to left, far leg steps FORWARD right, near arm forward; frame4 passing both boots near under hips; frame5 near leg stretched FORWARD right with far leg back, near arm behind. Exaggerate opposite leg silhouette and coat swing, do not repeat same leading leg. Bottom row: recoils shielding forehead; crouched forward pistol aiming attack with no muzzle flash; upright activates wrist hologram with small light only, other palm extended. Hair, costume, face and scale consistent across9.\nNo floor/shadow, sticker border, outlines around cell, text, labels, companions, ghost bodies, big VFX. Crisp hand-drawn anime chibi, not glossy 3D toy. True transparent background.\n",
+        "notes": "2026-12-08 重绘；原生透明九帧，按新图重新校准。生成稿待用户美术验收。",
         "actions": {}
       },
       "exportReady": true,
@@ -6808,18 +6918,18 @@
       "provenance": {
         "source": "MCC/SA faction candidate 2026-12-08; builtin imagegen",
         "individualHumanApproval": false,
-        "generationPromptPath": "./assets/chibi-prompts/95cafaa8-76d6-44a7-a054-bc7f7547de55.txt",
-        "calibrationMethod": "Initial first-idle visible height; one scale across all nine poses",
+        "generationPromptPath": "./assets/chibi-redraw-20261208/95cafaa8-76d6-44a7-a054-bc7f7547de55/prompt.txt",
+        "calibrationMethod": "New atlas rebind; first idle visible height, shared scale; fixed body-root X and inspected per-frame ground Y",
         "targetVisibleHeightInTiles": 1.04
       }
     },
     {
       "uid": "dfdf7085-bfcd-4c9e-bddf-fef4f8cbde40",
-      "atlasSha256": "b2dee234860cb3422d7f7a50f6ded3c74018a9e1b6ed62aa43a1f6d317adde1f",
-      "scale": 1.203333,
+      "atlasSha256": "6ee742654ad4ca2b0afaba52a77dc37fc1b57e673c8bc22fbdcb61c9bf90eca3",
+      "scale": 1.096961,
       "offset": {
         "x": 0,
-        "y": 0.1,
+        "y": 0,
         "z": 0
       },
       "anchor": null,
@@ -6860,12 +6970,67 @@
           }
         }
       },
-      "frames": {},
+      "frames": {
+        "0": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.069378
+          }
+        },
+        "1": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.062201
+          }
+        },
+        "2": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0574163
+          }
+        },
+        "3": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0885167
+          }
+        },
+        "4": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.1363636
+          }
+        },
+        "5": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.1507177
+          }
+        },
+        "6": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0980861
+          }
+        },
+        "7": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.1148325
+          }
+        },
+        "8": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0956938
+          }
+        }
+      },
       "bodyKind": "floating",
       "artworkFacesRight": true,
       "prompt": {
-        "base": "Aggregate of Longing, a NONHUMAN floating time-fragment apparition. Do NOT turn into a human, astronaut in suit, cute robot face or a humanoid with legs. Preserve reference2 iconic compact mass: broken ivory orbital helmet/glass shell around an ABSOLUTELY BLACK opaque void core, two floating pale ceramic articulated HANDS connected by short gold filaments, ragged dark olive technical-cloth fragments below, a small bronze memorial medallion at one side and a few tiny green leaves rooted in cracked joints. A compact crescent of broken white ship ribs encloses the upper silhouette. Keep fragment group tightly bounded, all tiny leaves and flecks within each cell; no far-flung dust. Bold tactical-anime ink and simplified cel shading, ghost with strong small-board silhouette. NO eyes or human face added to the black core. Bottom cloth tapers in 2–3 pieces, no feet. Idle frames subtle suspended fragment shifts; move sequence three directional tilts with cloth following; hit shells pull inward; attack one ceramic hand reaches compactly to right; effect both hands frame the opaque void core and a few gold connecting lines. Same scale and identity in nine cells. No giant light ring, background or ground shadow.\n",
-        "notes": "原版与升级版共用；初始尺寸按第一帧可见高度统一校准；非用户逐项验收。",
+        "base": "Generate a production 3x3 animation sprite atlas, exactly 9 separate full body poses on transparent background. Reference 1 is STYLE only, same bold dark anime ink, compact chibi silhouette, flat two-tone cel shadows, sharp readable costume details. Reference2 is IDENTITY only: Aggregate of Longing, a floating hollow broken spacesuit relic with large cracked round spherical astronaut helmet, pitch black empty face, cream ivory ceramic articulated hands, muted green torn short tabard with gold seams, two small trailing ribbons. Not a human, no face, no legs or added feet. Convert ornate cinematic illustration into clear cute compact 2D game sprite: oversized round helmet, short body, substantial expressive hands. NOT 3D rendering, no photorealism, no sepia wash.\nInvisible equal 3x3 cells, each character same 3/4 viewer-right camera and same proportions, occupy only middle 75% of each cell with generous empty gutters. No clipped parts. One entity per cell, no background world or other beings.\nTop row 0 serene float hands lowered; 1 slightly raised hands/helmet and gently billowing cloth; 2 settles back with hands slightly opened. Middle row 3 forward glide, cloth trailing back and left hand reaching forward; 4 passing glide arms under body; 5 alternate glide, right hand reaching and left hand back, cloth swings opposite, strong distinct silhouettes. Bottom row 6 recoiling hurt with both hands guarding helmet; 7 lunging forward one ceramic claw thrust; 8 upright spreads both hands summoning tiny star between palms. Keep all disconnected pieces near body and within same cell. Same character scale across all9; do not simply translate or rotate identical drawing. No labels, borders, grid, ground, floor shadows, large VFX, halos. Real alpha background.\n",
+        "notes": "2026-12-08 重绘；原生透明九帧，按新图重新校准。生成稿待用户美术验收。",
         "actions": {}
       },
       "exportReady": true,
@@ -6873,15 +7038,15 @@
       "provenance": {
         "source": "MCC/SA faction candidate 2026-12-08; builtin imagegen",
         "individualHumanApproval": false,
-        "generationPromptPath": "./assets/chibi-prompts/dfdf7085-bfcd-4c9e-bddf-fef4f8cbde40.txt",
-        "calibrationMethod": "Initial first-idle visible height; one scale across all nine poses",
+        "generationPromptPath": "./assets/chibi-redraw-20261208/dfdf7085-bfcd-4c9e-bddf-fef4f8cbde40/prompt.txt",
+        "calibrationMethod": "New atlas rebind; first idle visible height, shared scale; fixed body-root X and inspected per-frame ground Y",
         "targetVisibleHeightInTiles": 0.95
       }
     },
     {
       "uid": "e5e037be-5663-42c6-8eca-bc1df6ce1793",
-      "atlasSha256": "d3f5ac19bc9d414d5f075d6c539779ff3f9e49ec7112804f00542f5b700fe696",
-      "scale": 1.214302,
+      "atlasSha256": "1e163527f268d2f148b9341f13fc4830ec8f287ddf5c6c8a5e1bf712a7f31f71",
+      "scale": 1.095013,
       "offset": {
         "x": 0,
         "y": 0,
@@ -6925,12 +7090,67 @@
           }
         }
       },
-      "frames": {},
+      "frames": {
+        "0": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0239234
+          }
+        },
+        "1": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0239234
+          }
+        },
+        "2": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0239234
+          }
+        },
+        "3": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0454545
+          }
+        },
+        "4": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0263158
+          }
+        },
+        "5": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0358852
+          }
+        },
+        "6": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0358852
+          }
+        },
+        "7": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0358852
+          }
+        },
+        "8": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0263158
+          }
+        }
+      },
       "bodyKind": "humanoid",
       "artworkFacesRight": true,
       "prompt": {
-        "base": "Multi-Agent Warlock is a young adult MALE robotics engineer, tousled short dark navy-blue hair, amber-brown eyes, confident kind focused face. White technical lab-coat/jacket with cobalt shoulder strips, rolled sleeves, black zippered shirt, charcoal utility trousers, substantial dark boots, fingerless black optical-fiber control gloves with thin gold circuits. Preserve male identity and original costume from reference2 in 2.8-head chibi proportions. DO NOT add robots, apprentices or any additional figures to the atlas. No wizard hat, staff, medieval robes. Idle hands ready, blink, breathing; move 3 distinct running strides with coat tail swing; hit shields face with glove; attack a rightward focused command gesture with small fingertip light only; effect both hands orchestrate compact gold/cyan connections between his own fingertips, no puppet character. Ensure full figure stays in each cell.\n",
-        "notes": "原版与升级版共用；初始尺寸按第一帧可见高度统一校准；非用户逐项验收。",
+        "base": "Use case: style-transfer. Production transparent RGBA square 3 by 3 animation atlas, exactly nine separate full body drawings of ONE character. Image 1 is the GAME STYLE target only: strong clean dark ink, controlled two/three tone cel shading, expressive anime face, compact body, big substantial boots, 2.8-head chibi. Image 2 supplies character identity only: Multi-Agent Warlock, mischievous young adult male with messy deep indigo hair, brown amber eyes, white long lab coat with cobalt blue shoulder accents and tiny gold fasteners, black shirt, black cargo pants, fingerless gloves, boots. No companions, no strings spanning cells, no scenery. Do not imitate image2 realistic proportions or lighting.\nNine equal invisible cells. Every figure at matching scale, head about one third body height, centered with 12% transparent gutters; camera 3/4 facing viewer-right. Exactly one full figure per cell, no clipping.\nTop row idle: 0 relaxed confident, hands down; 1 slight breath/half blink; 2 closed eyes blink. Same body root.\nMiddle row actual locomotion: 3 near leg extended forward-right, far leg backward-left, near arm back; 4 passing, both legs under hips; 5 REVERSE contact: near leg backward-left and far leg forward-right, near arm forward. Not three poses with same leading leg. Clear opposite arm/leg silhouettes.\nBottom row: 6 recoiling shielding face hurt; 7 forceful forward fist/hand attack lean; 8 upright open palm raised commanding a tiny glow contained at hand. No big VFX, no ground/shadows, no sticker border, no UI, no text/grid. True transparent background. Render detailed 2D anime sprite, not glossy 3D figurine.\n",
+        "notes": "2026-12-08 重绘；原生透明九帧，按新图重新校准。生成稿待用户美术验收。",
         "actions": {}
       },
       "exportReady": true,
@@ -6938,15 +7158,15 @@
       "provenance": {
         "source": "MCC/SA faction candidate 2026-12-08; builtin imagegen",
         "individualHumanApproval": false,
-        "generationPromptPath": "./assets/chibi-prompts/e5e037be-5663-42c6-8eca-bc1df6ce1793.txt",
-        "calibrationMethod": "Initial first-idle visible height; one scale across all nine poses",
+        "generationPromptPath": "./assets/chibi-redraw-20261208/e5e037be-5663-42c6-8eca-bc1df6ce1793/prompt.txt",
+        "calibrationMethod": "New atlas rebind; first idle visible height, shared scale; fixed body-root X and inspected per-frame ground Y",
         "targetVisibleHeightInTiles": 1.04
       }
     },
     {
       "uid": "bdf7df39-7bd9-4b07-843a-e77ff04928ce",
-      "atlasSha256": "0cf28f32e49ddcc2709041c4313e3ac4928c8791f39790be5bcaca943fe62603",
-      "scale": 1.045,
+      "atlasSha256": "15a18c332d429221c4c8f3e79a1d584aa930616de48e8131fc7630dc503b6949",
+      "scale": 0.934078,
       "offset": {
         "x": 0,
         "y": 0,
@@ -6990,12 +7210,67 @@
           }
         }
       },
-      "frames": {},
+      "frames": {
+        "0": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.069378
+          }
+        },
+        "1": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.069378
+          }
+        },
+        "2": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.069378
+          }
+        },
+        "3": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0741627
+          }
+        },
+        "4": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0741627
+          }
+        },
+        "5": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0741627
+          }
+        },
+        "6": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0909091
+          }
+        },
+        "7": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0813397
+          }
+        },
+        "8": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0861244
+          }
+        }
+      },
       "bodyKind": "humanoid",
       "artworkFacesRight": true,
       "prompt": {
-        "base": "Celestial Sprite ASSAULT FORM. Compact bipedal white-ceramic and cobalt-blue armored robot, 2.5 heads tall, large rounded trapezoid helmet, twin swept cobalt fins, dark face screen with cyan eyes, amber chest learning core. Streamlined cobalt shoulder BOOSTERS with coral-orange vent slits, TWO compact FOREARM PULSE CANNONS, short mechanical legs and magnetic boots. Preserve exact engineered cute identity in reference 2. Idle alert gun-arm lowered, move three running strides, hit guarded recoil, attack one forearm cannon raised to right with only tiny orange muzzle dot (no long beam), effect both boosters activate tiny inbuilt orange vent glow. NO extra robot, shields, crown, cape, floor or external smoke. Entire cannon and fins within every cell. These are unit paint colours, not the red spell-blueprint colour.\n",
-        "notes": "原版与升级版共用；初始尺寸按第一帧可见高度统一校准；非用户逐项验收。",
+        "base": "# Generation step 1: assaultPrompt\n\nCreate a production transparent 3x3 nine-frame 2D anime chibi sprite atlas. Reference1 is the style authority: dark ink contour, crisp interior strokes, 2-3 flat cel shades, hand-drawn miniature tactical anime. Reference2 is ONLY this robot's identity, equipment and colours, not its realistic rendering. Reference3 is its basic family body drawn in the desired cel style; keep family head, cyan screen eyes, cheekmarks and amber chestcore, but entirely redraw correct distinct action poses. No glossy plastic, 3D rendering, soft metallic gradients, photo texture, broad bloom. Each character about 2.7 heads tall. Regular equal square cells, same scale, stable floor root, 3/4 right facing. All equipment fully within cell with 15% transparent padding. Transparent PNG, no labels, grids, boxes, ground shadows, stickers or white outline. Top row: idle open eyes, tiny crouch/half blink, closed-eye blink. Middle row: genuinely animated WALK CYCLE. LEFT near-side arm BEHIND hip, near-side knee FORWARD, far knee BEHIND. CENTER passing step both knees close with one lifted. RIGHT NEAR-SIDE ARM FORWARD across chest, NEAR-SIDE KNEE BEHIND the hip toward lower LEFT, FAR knee FORWARD toward lower RIGHT. Middle left/right must exchange which leg leads; never use same forward leg in both. Do not mirror face/body. Bottom row: hit recoil protective posture, attack specific to equipment, active ability specific to equipment. Nine original drawings, no copied poses shifted. CHARACTER: Celestial Sprite Assault form. White/cobalt shell with highly visible red-orange accelerator vents on two swept shoulder thruster pods; slim sharp armoured boots and compact twin forearm pulse cannons (hands still present). Angry determined cyan screen eyes. Keep distinctive swept head fins. Reduce panel detail to chunky clear shapes. Its role reads speedy striking robot, not basic model or heavyweight. Bottom hit recoils on one bent knee, bottom attack aims both arm cannons toward right in grounded wide stance with only a tiny orange muzzle accent, bottom ability crouches charging shoulder boosters with forearms drawn back, NO giant plume. Use red-orange accents confidently so assault reads separately from base.\n\n# Generation step 2: assaultGaitFixPrompt\n\nEdit this sprite atlas in ONE place only: redraw the character in MIDDLE ROW, LEFT COLUMN (walking frame 1). All other eight cells must remain unchanged, retain identical arrangement/scale/character design and native transparency. In this ONE character, replace the LEGS AND ARMS to create the opposite half of a walking stride: the NEAR leg is the leg attached to the hip on the LEFT side of the torso. Bend this near leg BACKWARD so its boot is lifted at the LEFT behind the body, exposing its sole at left. The FAR leg plants straight down slightly forward to RIGHT, carrying weight. Bring the NEAR arm forward over chest, far arm back. Make this a clear left-leg-back pose, NOT another forward kick. Face/body still looks right. Keep head and chest position/size, style, original white/cobalt ASSAULT robot identity, shoulder booster pods with orange vents and forearm cannons, dark ink outlines, flat cel colours exactly. No added effects or objects. Exactly nine cells, no labels, no boxes or floor/shadow.\n\n",
+        "notes": "2026-12-08 重绘；原生透明九帧，按新图重新校准。生成稿待用户美术验收。",
         "actions": {}
       },
       "exportReady": true,
@@ -7003,15 +7278,15 @@
       "provenance": {
         "source": "MCC/SA faction candidate 2026-12-08; builtin imagegen",
         "individualHumanApproval": false,
-        "generationPromptPath": "./assets/chibi-prompts/bdf7df39-7bd9-4b07-843a-e77ff04928ce.txt",
-        "calibrationMethod": "Initial first-idle visible height; one scale across all nine poses",
+        "generationPromptPath": "./assets/chibi-redraw-20261208/bdf7df39-7bd9-4b07-843a-e77ff04928ce/generation-prompts.md",
+        "calibrationMethod": "New atlas rebind; first idle visible height, shared scale; fixed body-root X and inspected per-frame ground Y",
         "targetVisibleHeightInTiles": 0.8
       }
     },
     {
       "uid": "2d33a151-418e-441a-8614-d3e4281d5b63",
-      "atlasSha256": "9290aec65793da6c67af58148be6bd3299361088a4fec0c14d631bb533361710",
-      "scale": 1.2375,
+      "atlasSha256": "3521d943bd21513cbca06725b2978ef0bb6168100c43d880cf664cf35cdc510a",
+      "scale": 1.065722,
       "offset": {
         "x": 0,
         "y": 0,
@@ -7055,12 +7330,67 @@
           }
         }
       },
-      "frames": {},
+      "frames": {
+        "0": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0789474
+          }
+        },
+        "1": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0861244
+          }
+        },
+        "2": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0789474
+          }
+        },
+        "3": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0885167
+          }
+        },
+        "4": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0861244
+          }
+        },
+        "5": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0789474
+          }
+        },
+        "6": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0885167
+          }
+        },
+        "7": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0933014
+          }
+        },
+        "8": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0861244
+          }
+        }
+      },
       "bodyKind": "humanoid",
       "artworkFacesRight": true,
       "prompt": {
-        "base": "Celestial Sprite BULWARK FORM. Friendly compact bipedal white ceramic/cobalt-blue machine with rounded trapezoid head, twin swept cobalt sensor fins, dark visor cyan oval eyes, amber chest core. Much BROADER square defensive silhouette than base: stacked oversized shoulder SHIELDS, thick rounded protective forearms, rear armor-distribution backpack, stout short boots. Preserve two legs and two mechanical hands, not a tank. Nine poses keep these exact armor modules. Attack is a compact defensive shoulder/forearm shove to right, no sword or gun. Effect extends one protective forearm with a small gold panel close to wrist, no giant field or extra robot. Idle blink and 3 distinct heavy stepping poses. No environmental shield wall. Entire shoulder shields stay within margins. Paint stays white/blue like identity, not green blueprint lighting.\n",
-        "notes": "原版与升级版共用；初始尺寸按第一帧可见高度统一校准；非用户逐项验收。",
+        "base": "# Generation step 1: bulwarkPrompt\n\nCreate a production transparent 3x3 nine-frame 2D anime chibi sprite atlas. Reference1 is the style authority: dark ink contour, crisp interior strokes, 2-3 flat cel shades, hand-drawn miniature tactical anime. Reference2 is ONLY this robot's identity, equipment and colours, not its realistic rendering. There is no third reference. Keep white round head with two swept fins, black cyan-eyed faceplate, three cyan cheekmarks and amber core. No glossy plastic, 3D rendering, soft metallic gradients, photo texture, broad bloom. Each character about 2.7 heads tall. Regular equal square cells, same scale, stable floor root, 3/4 right facing. All equipment fully within cell with 15% transparent padding. Transparent PNG, no labels, grids, boxes, ground shadows, stickers or white outline. Top row: idle open eyes, tiny crouch/half blink, closed-eye blink. Middle row: genuinely animated WALK CYCLE. LEFT near-side arm BEHIND hip, near-side knee FORWARD, far knee BEHIND. CENTER passing step both knees close with one lifted. RIGHT NEAR-SIDE ARM FORWARD across chest, NEAR-SIDE KNEE BEHIND the hip toward lower LEFT, FAR knee FORWARD toward lower RIGHT. Middle left/right must exchange which leg leads; never use same forward leg in both. Do not mirror face/body. Bottom row: hit recoil protective posture, attack specific to equipment, active ability specific to equipment. Nine original drawings, no copied poses shifted. CHARACTER: Celestial Sprite Bulwark form. Same friendly round white head with two swept fins, but BIG broad heavy steel-blue double layered shoulder armour, white thick barrel forearms with shield plates, heavy broad boots, broad little chest and visible amber core. Much heavier silhouette than basic robot. Blue armour, white ceramic, warm amber lights. Upper row idle open eyes/half blink/closed eyes. Bottom row hit recoil behind one thick raised forearm, attack powerful short shoulder bash to right with fists braced, effect deploys BOTH shield-palms in front of chest, no giant projected VFX. Keep small details economical.\nCRITICAL animation instruction: IGNORE reference1 middle-row poses. For the middle LEFT frame, show the character's NEAR LEG bent backward, lifted behind its body, near arm forward. Middle CENTER feet nearly together. Middle RIGHT show the NEAR LEG planted in front, near arm back. The visible hip-to-knee connections must show OPPOSITE legs leading. Precisely 9 whole figures, and 15 percent padding inside EACH cell, no cut-off equipment.\n\n# Generation step 2: bulwarkGaitFixPrompt\n\nEdit this sprite atlas in ONE place only: redraw the character in MIDDLE ROW, LEFT COLUMN (walking frame 1). All other eight cells must remain unchanged, retain identical arrangement/scale/character design and native transparency. In this ONE character, replace the LEGS AND ARMS to create the opposite half of a walking stride: the NEAR leg is the leg attached to the hip on the LEFT side of the torso. Bend this near leg BACKWARD so its boot is lifted at the LEFT behind the body, exposing its sole at left. The FAR leg plants straight down slightly forward to RIGHT, carrying weight. Bring the NEAR arm forward over chest, far arm back. Make this a clear left-leg-back pose, NOT another forward kick. Face/body still looks right. Keep head and chest position/size, style, original bulky white/steel-blue BULWARK robot identity, large double-layer shoulder armour and thick shield forearms, dark ink outlines, flat cel colours exactly. No added effects or objects. Exactly nine cells, no labels, no boxes or floor/shadow.\n\n# Generation step 3: bulwarkAnatomyFixPrompt\n\nRepair an anatomical mistake in this 3x3 transparent sprite atlas, ONLY in MIDDLE ROW LEFT CELL. That one bulky blue/white robot currently appears to have THREE arms: an extra white forearm hangs diagonally backward at the far left under the big near shoulder, in addition to the proper near forearm across its chest and far clenched fist at right. REMOVE that extra backward-hanging far-left forearm entirely and replace that tiny region with transparent air or the torso as anatomically appropriate. Keep exactly TWO arms: near shoulder connects to the forearm held across chest, far shoulder connects to raised fist at image-right. Keep the BACKWARD-bent near leg with exposed boot sole at left completely unchanged. Do not alter the other eight cells or the grid, scale, root, artwork style or equipment. Native transparent background, clean ink contours and flat cel colours. No new effects.\n\n",
+        "notes": "2026-12-08 重绘；原生透明九帧，按新图重新校准。生成稿待用户美术验收。",
         "actions": {}
       },
       "exportReady": true,
@@ -7068,15 +7398,15 @@
       "provenance": {
         "source": "MCC/SA faction candidate 2026-12-08; builtin imagegen",
         "individualHumanApproval": false,
-        "generationPromptPath": "./assets/chibi-prompts/2d33a151-418e-441a-8614-d3e4281d5b63.txt",
-        "calibrationMethod": "Initial first-idle visible height; one scale across all nine poses",
+        "generationPromptPath": "./assets/chibi-redraw-20261208/2d33a151-418e-441a-8614-d3e4281d5b63/generation-prompts.md",
+        "calibrationMethod": "New atlas rebind; first idle visible height, shared scale; fixed body-root X and inspected per-frame ground Y",
         "targetVisibleHeightInTiles": 0.9
       }
     },
     {
       "uid": "634ce9a4-898f-4fee-9149-0b36cd2cef2c",
-      "atlasSha256": "702d76b9dbc9402d0bfc1198809fb458b34178af47e84098251327994f5d12a9",
-      "scale": 1.131529,
+      "atlasSha256": "2932d33973ef37e37095e2972e4bb51df390dcb8f606fc2b3fc462cb432d15c4",
+      "scale": 1.05744,
       "offset": {
         "x": 0,
         "y": 0,
@@ -7120,12 +7450,67 @@
           }
         }
       },
-      "frames": {},
+      "frames": {
+        "0": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0717703
+          }
+        },
+        "1": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0717703
+          }
+        },
+        "2": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0717703
+          }
+        },
+        "3": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.069378
+          }
+        },
+        "4": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0789474
+          }
+        },
+        "5": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.076555
+          }
+        },
+        "6": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.1028708
+          }
+        },
+        "7": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.1004785
+          }
+        },
+        "8": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.1028708
+          }
+        }
+      },
       "bodyKind": "humanoid",
       "artworkFacesRight": true,
       "prompt": {
-        "base": "Celestial Sprite COMMAND FORM. Same compact white ceramic/cobalt bipedal friendly small robot as reference 2, rounded trapezoid head, twin swept fins, dark face screen with cyan oval eyes, amber learning core, short legs and boots. Distinctive equipment: a SMALL segmented communications ring crown floats close above head, dark indigo layered relay panels forming short cape, short slim command baton topped with amber sensor. Ring and baton MUST be kept compact enough inside each cell, not giant halo. Hands have three fingers. Idle serene posture and eye blink; moving three small marching strides with cape reaction; hit guards chest; attack points baton right, no long laser; effect raises free hand in command while crown rotates slightly. Single robot per cell, no followers or other figures. Original white/blue/gold palette, not purple spell-blueprint colour.\n",
-        "notes": "原版与升级版共用；初始尺寸按第一帧可见高度统一校准；非用户逐项验收。",
+        "base": "# Generation step 1: commandPrompt\n\nCreate one original production game sprite atlas on native transparency: equal 3 by 3 grid, NINE whole drawings of Celestial Sprite COMMAND form, complete equipment never cropped, large transparent gutters around every figure. No text, lines, boxes, floor, cast shadows, border or sticker stroke.\nUse image1 only as DRAWING STYLE reference: bold deep-dark ink outlines, 2-3 flat cel tones, clean miniature anime, paper-like flat shapes. No realism, plastic gloss, soft gradients or 3D shading. Image2 gives CHARACTER IDENTITY ONLY: original white/cobalt round robot with twin swept fins, black face screen and cyan eyes/cheekticks, amber chest core, engineered purple-indigo segmented cape with gold clasps, small GOLD command baton with plain amber terminal, 3 floating segmented communications crown plates just above fins. Simplify crown to three sturdy flat shapes, no orbiting satellites or particle cloud. Heroic intelligent small robot, about 2.7 heads tall, not adult body. Same size, root and front-three-quarter right orientation for every cell.\nNine actions, read left-to-right:\n1. relaxed alert standing holding baton close.\n2. subtle body compression, half blink, baton sameplace.\n3. closed eyes brief blink, quiet return upright.\n4. Walking pose A: character's nearer LEFT thigh projects FORWARD to image-right, near boot planted forward, rear leg bent backward to left. NEAR ARM swings back left; far arm holding baton forward. This is a long stride.\n5. Passing pose: near leg vertical under hips, far knee bent in front, baton tucked.\n6. Walking pose B: OPPOSITE LEADING LEG to pose4. Near LEFT thigh extends BACKWARD to image-left, near knee bent behind body, far right leg extends forward to image-right. Near arm swings forward across chest. Baton held near body. Near leg in pose6 points LEFT, near leg in pose4 points RIGHT. Make the reversed connection visibly obvious. Do not copy any poses from style atlas. Never mirror the head or cape.\n7. Hit: bent recoil shielding face with forearm, baton retained.\n8. Attack: deliberate low baton thrust to right, planted wide legs.\n9. Effect: baton raised diagonally beside head and free open palm held forward, cape panels slightly spread, crown holds together. No large magic flare.\nAtlas has consistent scale/ground root with 15% free alpha margin for each cell; equipment stays close within cell. Keep visual design identical across all nine drawings.\n\n# Generation step 2: commandGaitFixPrompt\n\nEdit this sprite atlas in ONE place only: redraw the character in MIDDLE ROW, LEFT COLUMN (walking frame 1). All other eight cells must remain unchanged, retain identical arrangement/scale/character design and native transparency. In this ONE character, replace the LEGS AND ARMS to create the opposite half of a walking stride: the NEAR leg is the leg attached to the hip on the LEFT side of the torso. Bend this near leg BACKWARD so its boot is lifted at the LEFT behind the body, exposing its sole at left. The FAR leg plants straight down slightly forward to RIGHT, carrying weight. The near arm can swing forward gently; the far hand continues holding its gold baton close beside the chest, preserve two arms only. Make this a clear left-leg-back pose, NOT another forward kick. Face/body still looks right. Keep head and chest position/size, style, original COMMAND robot identity, purple-indigo segmented cape, floating three-piece communications crown, gold baton held by the far hand, dark ink outlines, flat cel colours exactly. No added effects or objects. Exactly nine cells, no labels, no boxes or floor/shadow.\n\n# Generation step 3: commandCleanPrompt\n\nClean this nine-frame transparent sprite atlas without redesigning any character or changing any pose. Remove ALL glowing clouds, particle speckles, red/yellow fuzzy pixels and light haze surrounding the floating three-piece communications crown, baton tip and around bodies in EVERY cell. The crown must be just three discrete SOLID mechanical plates with black ink edges and flat gold insets, floating in perfectly empty transparent air. Baton tip must be a SOLID small amber orb with ink outline, not glowing haze. No bloom, dust, sparks or particles anywhere. Preserve the original transparent background, nine equal cells, robot designs, actual flat colour surfaces, all walking leg poses, hand poses and exact layout. Replace only unwanted surrounding haze with alpha. In the top row leave clear free space ABOVE the crown; nothing may touch top image edge. Keep 15% transparent safety gutter around every complete figure, make each crown closer to its head if needed so all crowns are fully contained. Do not add boxes, labels, shadow, ground or borders.\n\n",
+        "notes": "2026-12-08 重绘；原生透明九帧，按新图重新校准。生成稿待用户美术验收。",
         "actions": {}
       },
       "exportReady": true,
@@ -7133,15 +7518,15 @@
       "provenance": {
         "source": "MCC/SA faction candidate 2026-12-08; builtin imagegen",
         "individualHumanApproval": false,
-        "generationPromptPath": "./assets/chibi-prompts/634ce9a4-898f-4fee-9149-0b36cd2cef2c.txt",
-        "calibrationMethod": "Initial first-idle visible height; one scale across all nine poses",
+        "generationPromptPath": "./assets/chibi-redraw-20261208/634ce9a4-898f-4fee-9149-0b36cd2cef2c/generation-prompts.md",
+        "calibrationMethod": "New atlas rebind; first idle visible height, shared scale; fixed body-root X and inspected per-frame ground Y",
         "targetVisibleHeightInTiles": 0.85
       }
     },
     {
       "uid": "ca89907e-39d3-4a97-99e8-f79c2d2a68b6",
-      "atlasSha256": "5c82520f14993765967c4c2fda237c5af5c3c6c1672171417c54b32f4bba7b7d",
-      "scale": 1.224563,
+      "atlasSha256": "dc6c574c95f9a744fc4ced528cdeee9e8b5c2e1e740b9be513b8d611c94c5bf9",
+      "scale": 1.147018,
       "offset": {
         "x": 0,
         "y": 0,
@@ -7185,12 +7570,67 @@
           }
         }
       },
-      "frames": {},
+      "frames": {
+        "0": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0287081
+          }
+        },
+        "1": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0287081
+          }
+        },
+        "2": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0287081
+          }
+        },
+        "3": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0502392
+          }
+        },
+        "4": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0550239
+          }
+        },
+        "5": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.069378
+          }
+        },
+        "6": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0885167
+          }
+        },
+        "7": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0861244
+          }
+        },
+        "8": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0741627
+          }
+        }
+      },
       "bodyKind": "humanoid",
       "artworkFacesRight": true,
       "prompt": {
-        "base": "Albi Zero data angel, a HUMANOID GIRL with normal human legs, silver-white bob hair with one long side lock, warm amber eyes, calm intelligent expression. Ivory and black layered engineering dress/coat with asymmetrical long coat tails, fine gold seams, small cyan data detail, black fitted leggings and substantial black boots. Legendary character identity from reference2. NO wings, no halo, no legless machine body. No surrounding mini robots; the chibi must be ONE single girl per cell. Keep precisely this white/black/gold outfit consistent in all frames, compact approximately 2.8-head chibi like reference1. Idle 3 frames blink/breath; move clear coat-sway stride sequence; hit covers chest; attack extends mechanical-gloved palm toward right in a compact directed gesture; ability gathers a tiny cyan geometric model between hands, kept within torso width, no text or large cloud. No weapon invented, no extra character.\n",
-        "notes": "原版与升级版共用；初始尺寸按第一帧可见高度统一校准；非用户逐项验收。",
+        "base": "Use IMAGE 1 as the strict STYLE template and REDRAW its nine-frame sprite sheet as the silver-haired character in IMAGE 2. Do NOT render the original red-haired character. Create a FRESH drawing, not a recolour, costume swap, or reused old poses. Albi Zero is the single human girl: silver-white bob with one longer side lock, amber eyes, gold triangular hair clip, white asymmetrical engineering longcoat over black sci-fi suit, fine gold clasps, black gloves and substantial boots. Remove ALL mini robots and environment from image2. Exact same confident dark ink and two-to-three-step flat cel paint as image1. NO soft glossy gradients, realistic portrait lighting, plastic toy or 3D render. Chibi body 2.8 heads high, expressive face, compact anatomy, precise layered fabric. Transparent RGBA square 3x3 nine equal cells. Fixed same camera, scale, body root and baseline. Every pose stays within its cell with 12% transparent margins; no lettering or grid borders. View is 3/4 screen-right. Top row: ready, breath/halfblink, full blink. Middle row MUST be an actual alternating gait: left cell NEAR LEG WITH WHITE BOOT toe extends forward to screen-right, FAR LEG trails back left; center cell upright weight passing with feet close under hips; right cell NEAR LEG WITH WHITE BOOT is clearly stretched BACK toward screen-left while FAR LEG strides forward toward screen-right. This opposite stride is crucial: do not redraw the same leading leg as left cell. Arms exchange counter-swing; coat tails shift naturally. Bottom row: defensive recoil crouch; decisive forward arm strike with torso rotation; two-handed small geometric data-core activation. Complete hair/coat/hands/feet visible, consistent design, no floating particles crossing gutters, no white paper outline, no floor/shadow/VFX aura, no text, no companions. Visual goal is a cohesive hand-inked anime tactical boardgame sprite set with clear motion, not an illustrated doll contact sheet.\n\nTargeted gait revision:\nEdit ONLY the MIDDLE ROW RIGHT CELL (frame 5) of this transparent 3x3 Albi Zero atlas. Keep all other eight drawings, transparency, art style, costume, face, scale, and cell layout unchanged. The middle-left frame currently leads with the near leg. Draw the opposite support/contact phase in frame5: near-side thigh angles BACK AND LEFT from hip; near knee clearly appears at lower-left of body; its white boot is behind the body at the LEFT, heel raised. The far-side leg reaches FORWARD to the RIGHT with its boot planted, crossing visually behind the near leg. Near arm reaches FORWARD to the right, far arm trails backward. The two arms and two legs must visibly exchange their leading roles compared with middle-left. Torso remains three-quarter facing right; feet and coat remain completely inside frame5 transparent gutter. This must NOT be the same rightward-jumping pose repeated. Use a grounded fast walk stride instead of a jump: one foot on the shared ground baseline, trailing foot lifted only slightly. Preserve dark outlines and flat cel shading; do not alter any other cells or invent new clothing.\n",
+        "notes": "2026-12-08 重绘；原生透明九帧，按新图重新校准。生成稿待用户美术验收。",
         "actions": {}
       },
       "exportReady": true,
@@ -7198,15 +7638,15 @@
       "provenance": {
         "source": "MCC/SA faction candidate 2026-12-08; builtin imagegen",
         "individualHumanApproval": false,
-        "generationPromptPath": "./assets/chibi-prompts/ca89907e-39d3-4a97-99e8-f79c2d2a68b6.txt",
-        "calibrationMethod": "Initial first-idle visible height; one scale across all nine poses",
+        "generationPromptPath": "./assets/chibi-redraw-20261208/ca89907e-39d3-4a97-99e8-f79c2d2a68b6/prompt.txt",
+        "calibrationMethod": "New atlas rebind; first idle visible height, shared scale; fixed body-root X and inspected per-frame ground Y",
         "targetVisibleHeightInTiles": 1.04
       }
     },
     {
       "uid": "93edf25f-e7a5-4630-b9f3-b8d12ff853bc",
-      "atlasSha256": "dbd9b3ba1cd0f53832c183a1fc58598f0ba7bb2f77163cbe42b541747dd2dcb5",
-      "scale": 1.291573,
+      "atlasSha256": "1294e7465139ff609abdd38780a31a96bcc863bb1393d5fda818904e23627baa",
+      "scale": 1.182005,
       "offset": {
         "x": 0,
         "y": 0,
@@ -7250,12 +7690,67 @@
           }
         }
       },
-      "frames": {},
+      "frames": {
+        "0": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0430622
+          }
+        },
+        "1": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0430622
+          }
+        },
+        "2": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0430622
+          }
+        },
+        "3": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0526316
+          }
+        },
+        "4": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0478469
+          }
+        },
+        "5": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0502392
+          }
+        },
+        "6": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0526316
+          }
+        },
+        "7": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0502392
+          }
+        },
+        "8": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0478469
+          }
+        }
+      },
       "bodyKind": "humanoid",
       "artworkFacesRight": true,
       "prompt": {
-        "base": "The Mentor is an ADVANCED TALL-BODIED HUMANOID ROBOT, NOT a Celestial Sprite and NOT a human. Adapt its proportions to compact tactical chibi about 3 heads tall with substantial machinery. Angular ivory ceramic helmet with a narrow horizontal cyan optic slit and pointed chin, NO giant cute face screen or oval eyes; broad ivory/indigo layered shoulder armor, graphite inner frame, gold trim, small geometric amber chest computation core, precision five-finger mechanical hands, articulated knees and heavy boots. Technical memory plates on shoulders/back form a compact layered silhouette, not wings. Sole robot per cell; NO students or mini robots. Neutral poised sage-like posture. Idle servo/optic changes, 3 distinct heavy strides, hit guard, attack a forward palm-strike, effect raises precision fingers around a small amber geometric knowledge model at chest. Exact reference2 chassis translated to chibi cel linework; keep differentiation from the tiny rounded Sprite family.\n",
-        "notes": "原版与升级版共用；初始尺寸按第一帧可见高度统一校准；非用户逐项验收。",
+        "base": "# Generation step 1: mentorPrompt\n\nUse case: stylized-concept game sprite atlas. Create a transparent square 3x3 atlas of NINE full-body drawings of THE MENTOR advanced robot from reference2.\nSTYLE from reference1 only: handdrawn 2D chibi anime with deep near-black outlines, bold economical shape language, crisp 2-3 cel-shadow planes, flat ivory/navy/graphite colours and small gold/cyan accents. NO photo texture, no airbrush, no chrome reflections, NO 3D toy aesthetic.\nMentor must remain an advanced mature robot: angular beaklike white helm with swept sharp rear crest and narrow cyan visor, broad layered ivory shoulder armour, deep navy broad chest, graphite joints, segmented navy armoured skirt panels, articulate hands and broad boots, stacked vertical back memory plates kept close and compact. No round baby face or screen smile, no other robots. Translate adult mechanical anatomy into three-head-tall CHIBI proportions (oversized angular helmet, compact torso, short stout legs), never miniature adult proportions. Design recognisably the same every frame. Serious commanding body language.\nExactly nine equal square cells on native clear alpha. Same scale, fixed camera front-three-quarter right, root/floor line fixed, 15% transparent margin within each cell including back crest and fingers. No cast shadows, ground, labels, lines, panel boxes, white sticker edge, background.\nTop row: quiet idle hands at sides eyes open; tiny breathing compression and visor narrowed; slight return and blink visor nearly closed. Idle subtle.\nMiddle row three WALK phases: A RIGHT FOOT LEADS, near left foot trailing behind to image-left; near left arm swings forward to image-right. B passing pose feet under hips with one knee lifted. C LEFT FOOT LEADS, near left boot extends toward image-right; near left arm swings behind hip toward image-left. The visible near thigh must point BACK in A, FORWARD in C. Never repeat same leading leg. Preserve face heading.\nBottom: hit defensive flinch forearm covers torso; attack grounded precise palm strike toward right; effect both open hands arranging one tiny cyan geometric data cube near chest. No oversized light cloud or particles.\n\n# Generation step 2: mentorGaitFixPrompt\n\nEdit this sprite atlas in ONE place only: redraw the character in MIDDLE ROW, LEFT COLUMN (walking frame 1). All other eight cells must remain unchanged, retain identical arrangement/scale/character design and native transparency. In this ONE character, replace the LEGS AND ARMS to create the opposite half of a walking stride: the NEAR leg is the leg attached to the hip on the LEFT side of the torso. Bend this near leg BACKWARD so its boot is lifted at the LEFT behind the body, exposing its sole at left. The FAR leg plants straight down slightly forward to RIGHT, carrying weight. Bring the NEAR arm forward over chest, far arm back. Make this a clear left-leg-back pose, NOT another forward kick. Face/body still looks right. Keep head and chest position/size, style, original advanced angular white/navy MENTOR mecha identity, angular swept helmet, narrow cyan visor, layered armour, back memory plates and short dark skirt panels, dark ink outlines, flat cel colours exactly. No added effects or objects. Exactly nine cells, no labels, no boxes or floor/shadow.\n\n",
+        "notes": "2026-12-08 重绘；原生透明九帧，按新图重新校准。生成稿待用户美术验收。",
         "actions": {}
       },
       "exportReady": true,
@@ -7263,15 +7758,15 @@
       "provenance": {
         "source": "MCC/SA faction candidate 2026-12-08; builtin imagegen",
         "individualHumanApproval": false,
-        "generationPromptPath": "./assets/chibi-prompts/93edf25f-e7a5-4630-b9f3-b8d12ff853bc.txt",
-        "calibrationMethod": "Initial first-idle visible height; one scale across all nine poses",
+        "generationPromptPath": "./assets/chibi-redraw-20261208/93edf25f-e7a5-4630-b9f3-b8d12ff853bc/generation-prompts.md",
+        "calibrationMethod": "New atlas rebind; first idle visible height, shared scale; fixed body-root X and inspected per-frame ground Y",
         "targetVisibleHeightInTiles": 1.1
       }
     },
     {
       "uid": "0866ae89-88bb-48df-8a07-950fd6e1cfb5",
-      "atlasSha256": "dc56894a6e7fa68f7ab2b5b0577c18ca443899e29e40f1075adf41e0b6b501e2",
-      "scale": 0.869827,
+      "atlasSha256": "58e7e0930584768e5d05993b607618624358439aba392c4896517e450502ea21",
+      "scale": 0.845393,
       "offset": {
         "x": 0,
         "y": 0,
@@ -7315,12 +7810,67 @@
           }
         }
       },
-      "frames": {},
+      "frames": {
+        "0": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0813397
+          }
+        },
+        "1": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0813397
+          }
+        },
+        "2": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0813397
+          }
+        },
+        "3": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.076555
+          }
+        },
+        "4": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0741627
+          }
+        },
+        "5": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0645933
+          }
+        },
+        "6": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0909091
+          }
+        },
+        "7": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0909091
+          }
+        },
+        "8": {
+          "anchor": {
+            "x": 0.5,
+            "y": 0.0980861
+          }
+        }
+      },
       "bodyKind": "humanoid",
       "artworkFacesRight": true,
       "prompt": {
-        "base": "Celestial Sprite BASE FORM. Compact friendly two-and-a-half-heads-tall BIPEDAL maintenance robot, pearl white rounded trapezoid helmet with TWO swept-back cobalt sensor fins, glossy dark face display showing two cyan oval eyes, round amber learning core, white/cobalt egg-shaped torso, graphite ball joints, small three-finger tool hands and short split-toe magnetic boots. No gun, no shield, no command crown. Attack is a short punch; effect gesture is one open palm with a tiny amber star, no other object or companion. Keep compact robot geometry, not a human in armor.\n",
-        "notes": "原版与升级版共用；初始尺寸按第一帧可见高度统一校准；非用户逐项验收。",
+        "base": "# Generation step 1: robotBasePrompt2\n\nReplace the red-haired humanoid character of reference image 1 with the original white/cobalt robot from reference image 2, while translating its identity into precisely the drawing style of image 1. This is a COMPLETE newly drawn production nine-frame sprite atlas, not a filter or a reskin of an existing robot sheet.\nSTYLE AUTHORITY image 1: hand-drawn tactical anime chibi with deep dark ink outlines, tiny crisp interior strokes and limited sharp-edged cel colour shapes. Neutral white, cobalt blue, graphite joints, cyan face and amber core. NO 3D render, glossy plastic, metallic airbrush gradients, lighting bloom, photoreal texture or toy packaging. Image 2 defines ONLY shell shape, two swept fins, face screen, eyes, amber oval learning core, hands and boots, NOT its realistic rendering or background.\nOriginal Celestial Sprite: about 2.7 heads tall, compact humanoid robot, large round trapezoid white head with two swept blue sensor fins; face is black screen with cyan oval eyes and three cheek marks; white/blue torso with amber oval learning core; short dark joints, white forearms and calves, three-finger hands, chunky split boots. One identical character per cell.\nTransparent square PNG, regular 3 by 3 cells, ample transparent gutters, exactly nine whole characters. Fixed same pixel scale, same root/ground location within each cell, front-three-quarter looking right. Preserve full fins, feet and hands. NO text, grid, panel lines, floor, shadows, border, white outline, particles, extra characters.\nRow1: idle ready stance, quiet slight crouch with half-closed eyes, returning upright with eyes fully blinked. Tiny mechanical breathing, not a celebration.\nRow2 must be three genuinely different WALK-CYCLE silhouettes. Do NOT copy poses from image1. Frame3 (middle LEFT): near-side leg extends strongly FORWARD to lower-right and the large near boot is nearest viewer; far leg pushes BACK. Near arm swings BACK to lower-left, far fist comes forward. Frame4 (middle CENTER): PASSING step, near leg bent directly under hips, far knee lifts through, arms passing. Frame5 (middle RIGHT): reverse the support completely: near-side leg pushes strongly BACK to lower-left and near boot is behind the hip, far leg extends FORWARD to lower-right. Near fist swings conspicuously FORWARD to upper-right in front of chest, far arm swings back. The near arm/near leg in frame5 must be visibly opposite frame3, not the same silhouette moved. Keep character facing right; never mirror the whole body or face.\nRow3: hit = bent protective recoil with hand raised to head; attack = grounded rightward straight punch; effect = two palms open around the amber core as if processing a thought, tiny core accent only, no large light clouds. All nine figures maintain the exact same scale, anatomy, head design and colour palette. At least 12% transparent margin around every pose inside each cell.\n\n# Generation step 2: baseGaitFixPrompt\n\nEdit this sprite atlas in ONE place only: redraw the character in MIDDLE ROW, LEFT COLUMN (walking frame 1). All other eight cells must remain unchanged, retain identical arrangement/scale/character design and native transparency. In this ONE character, replace the LEGS AND ARMS to create the opposite half of a walking stride: the NEAR leg is the leg attached to the hip on the LEFT side of the torso. Bend this near leg BACKWARD so its boot is lifted at the LEFT behind the body, exposing its sole at left. The FAR leg plants straight down slightly forward to RIGHT, carrying weight. Bring the NEAR arm forward over chest, far arm back. Make this a clear left-leg-back pose, NOT another forward kick. Face/body still looks right. Keep head and chest position/size, style, original white/cobalt robot identity, dark ink outlines, flat cel colours exactly. No added effects or objects. Exactly nine cells, no labels, no boxes or floor/shadow.\n\n",
+        "notes": "2026-12-08 重绘；原生透明九帧，按新图重新校准。生成稿待用户美术验收。",
         "actions": {}
       },
       "exportReady": true,
@@ -7328,8 +7878,8 @@
       "provenance": {
         "source": "MCC/SA faction candidate 2026-12-08; builtin imagegen",
         "individualHumanApproval": false,
-        "generationPromptPath": "./assets/chibi-prompts/0866ae89-88bb-48df-8a07-950fd6e1cfb5.txt",
-        "calibrationMethod": "Initial first-idle visible height; one scale across all nine poses",
+        "generationPromptPath": "./assets/chibi-redraw-20261208/0866ae89-88bb-48df-8a07-950fd6e1cfb5/generation-prompts.md",
+        "calibrationMethod": "New atlas rebind; first idle visible height, shared scale; fixed body-root X and inspected per-frame ground Y",
         "targetVisibleHeightInTiles": 0.72
       }
     }

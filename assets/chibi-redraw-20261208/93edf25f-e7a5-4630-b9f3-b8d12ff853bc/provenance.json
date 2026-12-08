@@ -1,0 +1,12 @@
+{
+  "uid": "93edf25f-e7a5-4630-b9f3-b8d12ff853bc",
+  "name": "导师",
+  "sourcePath": "/Users/jesusmicah/.codex/generated_images/01a25574-28ab-75b1-aecd-d854af847e97/exec-04cd7698-ee2e-4944-9686-6f0d73c0e0f7.png",
+  "outputPath": "/Users/jesusmicah/Documents/Time_Block_Hero/.worktrees/chibi-robot-redraw-20261208/assets/chibi-redraw-20261208/93edf25f-e7a5-4630-b9f3-b8d12ff853bc/atlas.png",
+  "identityReference": "/Users/jesusmicah/Documents/Time_Block_Hero/.worktrees/faction-content-20261208/assets/card-art/the-mentor/the-mentor-02.png",
+  "tool": "builtin image_gen",
+  "status": "generated",
+  "notes": "Native output copied unchanged; no raster processing. Five actions: idle0-2, move3-5, hit6, attack7, effect8. Pending root import and in-game review.",
+  "sha256": "1294e7465139ff609abdd38780a31a96bcc863bb1393d5fda818904e23627baa",
+  "sourceSha256": "1294e7465139ff609abdd38780a31a96bcc863bb1393d5fda818904e23627baa"
+}
