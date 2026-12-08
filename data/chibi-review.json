@@ -1818,325 +1818,6 @@
       }
     },
     {
-      "uid": "0866ae89-88bb-48df-8a07-950fd6e1cfb5",
-      "status": "generated",
-      "atlasSrc": "./assets/chibi-review/0866ae89-88bb-48df-8a07-950fd6e1cfb5/atlas.png",
-      "atlasSha256": "58e7e0930584768e5d05993b607618624358439aba392c4896517e450502ea21",
-      "frameCount": 9,
-      "layout": {
-        "schemaVersion": 1,
-        "sourceWidth": 1254,
-        "sourceHeight": 1254,
-        "columns": 3,
-        "rows": 3,
-        "nominalCellWidth": 418.0,
-        "nominalCellHeight": 418.0,
-        "frames": [
-          {
-            "rect": {
-              "x": 0,
-              "y": 836,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5933014,
-              "y": 0.0813397
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 836,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5370813,
-              "y": 0.0813397
-            }
-          },
-          {
-            "rect": {
-              "x": 836,
-              "y": 836,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4808612,
-              "y": 0.0813397
-            }
-          },
-          {
-            "rect": {
-              "x": 0,
-              "y": 418,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.6925837,
-              "y": 0.076555
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 418,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4952153,
-              "y": 0.0741627
-            }
-          },
-          {
-            "rect": {
-              "x": 836,
-              "y": 418,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5035885,
-              "y": 0.0645933
-            }
-          },
-          {
-            "rect": {
-              "x": 0,
-              "y": 0,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5143541,
-              "y": 0.0909091
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 0,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4473684,
-              "y": 0.0909091
-            }
-          },
-          {
-            "rect": {
-              "x": 836,
-              "y": 0,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4856459,
-              "y": 0.0980861
-            }
-          }
-        ],
-        "clips": {
-          "idle": {
-            "frames": [
-              0,
-              1,
-              2
-            ],
-            "fps": 3,
-            "loop": true
-          },
-          "move": {
-            "frames": [
-              3,
-              4,
-              5
-            ],
-            "fps": 6,
-            "loop": true
-          },
-          "hit": {
-            "frames": [
-              6
-            ],
-            "fps": 6,
-            "loop": false
-          },
-          "attack": {
-            "frames": [
-              7
-            ],
-            "fps": 6,
-            "loop": false
-          },
-          "effect": {
-            "frames": [
-              8
-            ],
-            "fps": 6,
-            "loop": false
-          }
-        }
-      },
-      "analysis": {
-        "xCuts": [
-          0,
-          418,
-          836,
-          1254
-        ],
-        "rowXCuts": [
-          [
-            0,
-            418,
-            836,
-            1254
-          ],
-          [
-            0,
-            418,
-            836,
-            1254
-          ],
-          [
-            0,
-            418,
-            836,
-            1254
-          ]
-        ],
-        "yCutsTopOrigin": [
-          0,
-          418,
-          836,
-          1254
-        ],
-        "columnYCutsTopOrigin": null,
-        "partitionStrategy": "row-first",
-        "warnings": [],
-        "outerEdgeContacts": {
-          "top": 0,
-          "bottom": 0,
-          "left": 0,
-          "right": 0
-        },
-        "frameMetrics": [
-          {
-            "index": 0,
-            "opaqueBoundsTopOrigin": [
-              135,
-              28,
-              349,
-              384
-            ],
-            "visibleWidthInTiles": 0.563,
-            "visibleHeightInTiles": 0.937
-          },
-          {
-            "index": 1,
-            "opaqueBoundsTopOrigin": [
-              113,
-              42,
-              324,
-              384
-            ],
-            "visibleWidthInTiles": 0.555,
-            "visibleHeightInTiles": 0.9
-          },
-          {
-            "index": 2,
-            "opaqueBoundsTopOrigin": [
-              89,
-              29,
-              301,
-              384
-            ],
-            "visibleWidthInTiles": 0.558,
-            "visibleHeightInTiles": 0.934
-          },
-          {
-            "index": 3,
-            "opaqueBoundsTopOrigin": [
-              109,
-              17,
-              341,
-              386
-            ],
-            "visibleWidthInTiles": 0.611,
-            "visibleHeightInTiles": 0.971
-          },
-          {
-            "index": 4,
-            "opaqueBoundsTopOrigin": [
-              109,
-              20,
-              313,
-              387
-            ],
-            "visibleWidthInTiles": 0.537,
-            "visibleHeightInTiles": 0.966
-          },
-          {
-            "index": 5,
-            "opaqueBoundsTopOrigin": [
-              75,
-              21,
-              331,
-              391
-            ],
-            "visibleWidthInTiles": 0.674,
-            "visibleHeightInTiles": 0.974
-          },
-          {
-            "index": 6,
-            "opaqueBoundsTopOrigin": [
-              123,
-              44,
-              333,
-              380
-            ],
-            "visibleWidthInTiles": 0.553,
-            "visibleHeightInTiles": 0.884
-          },
-          {
-            "index": 7,
-            "opaqueBoundsTopOrigin": [
-              76,
-              28,
-              381,
-              380
-            ],
-            "visibleWidthInTiles": 0.803,
-            "visibleHeightInTiles": 0.926
-          },
-          {
-            "index": 8,
-            "opaqueBoundsTopOrigin": [
-              89,
-              19,
-              310,
-              377
-            ],
-            "visibleWidthInTiles": 0.582,
-            "visibleHeightInTiles": 0.942
-          }
-        ],
-        "pivotMethod": "opaque bottom contact; inspect/override pivots for airborne poses"
-      },
-      "qaNotes": [],
-      "provenance": {
-        "sourceCardId": "MCC-UN-001",
-        "sourceArtId": "celestial-sprite-02",
-        "styleReferenceSha256": "2e75c2188a734691bd43a27a776baad9b0ba8bdac93bbb335c6ca90ed3d1660e",
-        "note": "本轮按洛岚黄金参考重绘；原生透明图集，尚未完成美术审阅"
-      }
-    },
-    {
       "uid": "094a41e6-d797-42ea-85ac-d44bd6049c47",
       "status": "generated",
       "atlasSrc": "./assets/chibi-review/094a41e6-d797-42ea-85ac-d44bd6049c47/atlas.png",
@@ -8983,325 +8664,6 @@
       }
     },
     {
-      "uid": "2d33a151-418e-441a-8614-d3e4281d5b63",
-      "status": "generated",
-      "atlasSrc": "./assets/chibi-review/2d33a151-418e-441a-8614-d3e4281d5b63/atlas.png",
-      "atlasSha256": "3521d943bd21513cbca06725b2978ef0bb6168100c43d880cf664cf35cdc510a",
-      "frameCount": 9,
-      "layout": {
-        "schemaVersion": 1,
-        "sourceWidth": 1254,
-        "sourceHeight": 1254,
-        "columns": 3,
-        "rows": 3,
-        "nominalCellWidth": 418.0,
-        "nominalCellHeight": 418.0,
-        "frames": [
-          {
-            "rect": {
-              "x": 0,
-              "y": 836,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5633971,
-              "y": 0.0789474
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 836,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5394737,
-              "y": 0.0861244
-            }
-          },
-          {
-            "rect": {
-              "x": 836,
-              "y": 836,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5490431,
-              "y": 0.0789474
-            }
-          },
-          {
-            "rect": {
-              "x": 0,
-              "y": 418,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.6279904,
-              "y": 0.0885167
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 418,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.534689,
-              "y": 0.0861244
-            }
-          },
-          {
-            "rect": {
-              "x": 836,
-              "y": 418,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4629187,
-              "y": 0.0789474
-            }
-          },
-          {
-            "rect": {
-              "x": 0,
-              "y": 0,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.562201,
-              "y": 0.0885167
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 0,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4569378,
-              "y": 0.0933014
-            }
-          },
-          {
-            "rect": {
-              "x": 836,
-              "y": 0,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5059809,
-              "y": 0.0861244
-            }
-          }
-        ],
-        "clips": {
-          "idle": {
-            "frames": [
-              0,
-              1,
-              2
-            ],
-            "fps": 3,
-            "loop": true
-          },
-          "move": {
-            "frames": [
-              3,
-              4,
-              5
-            ],
-            "fps": 6,
-            "loop": true
-          },
-          "hit": {
-            "frames": [
-              6
-            ],
-            "fps": 6,
-            "loop": false
-          },
-          "attack": {
-            "frames": [
-              7
-            ],
-            "fps": 6,
-            "loop": false
-          },
-          "effect": {
-            "frames": [
-              8
-            ],
-            "fps": 6,
-            "loop": false
-          }
-        }
-      },
-      "analysis": {
-        "xCuts": [
-          0,
-          418,
-          836,
-          1254
-        ],
-        "rowXCuts": [
-          [
-            0,
-            418,
-            836,
-            1254
-          ],
-          [
-            0,
-            418,
-            836,
-            1254
-          ],
-          [
-            0,
-            418,
-            836,
-            1254
-          ]
-        ],
-        "yCutsTopOrigin": [
-          0,
-          418,
-          836,
-          1254
-        ],
-        "columnYCutsTopOrigin": null,
-        "partitionStrategy": "row-first",
-        "warnings": [],
-        "outerEdgeContacts": {
-          "top": 0,
-          "bottom": 0,
-          "left": 0,
-          "right": 0
-        },
-        "frameMetrics": [
-          {
-            "index": 0,
-            "opaqueBoundsTopOrigin": [
-              72,
-              32,
-              366,
-              385
-            ],
-            "visibleWidthInTiles": 0.774,
-            "visibleHeightInTiles": 0.929
-          },
-          {
-            "index": 1,
-            "opaqueBoundsTopOrigin": [
-              67,
-              47,
-              359,
-              382
-            ],
-            "visibleWidthInTiles": 0.768,
-            "visibleHeightInTiles": 0.882
-          },
-          {
-            "index": 2,
-            "opaqueBoundsTopOrigin": [
-              68,
-              32,
-              358,
-              385
-            ],
-            "visibleWidthInTiles": 0.763,
-            "visibleHeightInTiles": 0.929
-          },
-          {
-            "index": 3,
-            "opaqueBoundsTopOrigin": [
-              83,
-              30,
-              362,
-              381
-            ],
-            "visibleWidthInTiles": 0.734,
-            "visibleHeightInTiles": 0.924
-          },
-          {
-            "index": 4,
-            "opaqueBoundsTopOrigin": [
-              64,
-              32,
-              358,
-              382
-            ],
-            "visibleWidthInTiles": 0.774,
-            "visibleHeightInTiles": 0.921
-          },
-          {
-            "index": 5,
-            "opaqueBoundsTopOrigin": [
-              76,
-              28,
-              377,
-              385
-            ],
-            "visibleWidthInTiles": 0.792,
-            "visibleHeightInTiles": 0.939
-          },
-          {
-            "index": 6,
-            "opaqueBoundsTopOrigin": [
-              61,
-              35,
-              378,
-              381
-            ],
-            "visibleWidthInTiles": 0.834,
-            "visibleHeightInTiles": 0.911
-          },
-          {
-            "index": 7,
-            "opaqueBoundsTopOrigin": [
-              59,
-              35,
-              369,
-              379
-            ],
-            "visibleWidthInTiles": 0.816,
-            "visibleHeightInTiles": 0.905
-          },
-          {
-            "index": 8,
-            "opaqueBoundsTopOrigin": [
-              40,
-              31,
-              378,
-              382
-            ],
-            "visibleWidthInTiles": 0.889,
-            "visibleHeightInTiles": 0.924
-          }
-        ],
-        "pivotMethod": "opaque bottom contact; inspect/override pivots for airborne poses"
-      },
-      "qaNotes": [],
-      "provenance": {
-        "sourceCardId": "MCC-025-01",
-        "sourceArtId": "celestial-sprite-bulwark-form-01",
-        "styleReferenceSha256": "2e75c2188a734691bd43a27a776baad9b0ba8bdac93bbb335c6ca90ed3d1660e",
-        "note": "本轮按洛岚黄金参考重绘；原生透明图集，尚未完成美术审阅"
-      }
-    },
-    {
       "uid": "2d4d2da4-9358-485f-a2f5-be712ae86c9e",
       "status": "generated",
       "atlasSrc": "./assets/chibi-review/2d4d2da4-9358-485f-a2f5-be712ae86c9e/atlas.png",
@@ -15515,325 +14877,6 @@
       }
     },
     {
-      "uid": "634ce9a4-898f-4fee-9149-0b36cd2cef2c",
-      "status": "generated",
-      "atlasSrc": "./assets/chibi-review/634ce9a4-898f-4fee-9149-0b36cd2cef2c/atlas.png",
-      "atlasSha256": "2932d33973ef37e37095e2972e4bb51df390dcb8f606fc2b3fc462cb432d15c4",
-      "frameCount": 9,
-      "layout": {
-        "schemaVersion": 1,
-        "sourceWidth": 1254,
-        "sourceHeight": 1254,
-        "columns": 3,
-        "rows": 3,
-        "nominalCellWidth": 418.0,
-        "nominalCellHeight": 418.0,
-        "frames": [
-          {
-            "rect": {
-              "x": 0,
-              "y": 836,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.569378,
-              "y": 0.0717703
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 836,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5454545,
-              "y": 0.0717703
-            }
-          },
-          {
-            "rect": {
-              "x": 836,
-              "y": 836,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5215311,
-              "y": 0.0717703
-            }
-          },
-          {
-            "rect": {
-              "x": 0,
-              "y": 418,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.6578947,
-              "y": 0.069378
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 418,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5167464,
-              "y": 0.0789474
-            }
-          },
-          {
-            "rect": {
-              "x": 836,
-              "y": 418,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.6770335,
-              "y": 0.076555
-            }
-          },
-          {
-            "rect": {
-              "x": 0,
-              "y": 0,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5610048,
-              "y": 0.1028708
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 0,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4354067,
-              "y": 0.1004785
-            }
-          },
-          {
-            "rect": {
-              "x": 836,
-              "y": 0,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5322967,
-              "y": 0.1028708
-            }
-          }
-        ],
-        "clips": {
-          "idle": {
-            "frames": [
-              0,
-              1,
-              2
-            ],
-            "fps": 3,
-            "loop": true
-          },
-          "move": {
-            "frames": [
-              3,
-              4,
-              5
-            ],
-            "fps": 6,
-            "loop": true
-          },
-          "hit": {
-            "frames": [
-              6
-            ],
-            "fps": 6,
-            "loop": false
-          },
-          "attack": {
-            "frames": [
-              7
-            ],
-            "fps": 6,
-            "loop": false
-          },
-          "effect": {
-            "frames": [
-              8
-            ],
-            "fps": 6,
-            "loop": false
-          }
-        }
-      },
-      "analysis": {
-        "xCuts": [
-          0,
-          418,
-          836,
-          1254
-        ],
-        "rowXCuts": [
-          [
-            0,
-            418,
-            836,
-            1254
-          ],
-          [
-            0,
-            418,
-            836,
-            1254
-          ],
-          [
-            0,
-            418,
-            836,
-            1254
-          ]
-        ],
-        "yCutsTopOrigin": [
-          0,
-          418,
-          836,
-          1254
-        ],
-        "columnYCutsTopOrigin": null,
-        "partitionStrategy": "row-first",
-        "warnings": [],
-        "outerEdgeContacts": {
-          "top": 0,
-          "bottom": 0,
-          "left": 0,
-          "right": 0
-        },
-        "frameMetrics": [
-          {
-            "index": 0,
-            "opaqueBoundsTopOrigin": [
-              95,
-              52,
-              346,
-              388
-            ],
-            "visibleWidthInTiles": 0.661,
-            "visibleHeightInTiles": 0.884
-          },
-          {
-            "index": 1,
-            "opaqueBoundsTopOrigin": [
-              90,
-              64,
-              339,
-              388
-            ],
-            "visibleWidthInTiles": 0.655,
-            "visibleHeightInTiles": 0.853
-          },
-          {
-            "index": 2,
-            "opaqueBoundsTopOrigin": [
-              82,
-              58,
-              320,
-              388
-            ],
-            "visibleWidthInTiles": 0.626,
-            "visibleHeightInTiles": 0.868
-          },
-          {
-            "index": 3,
-            "opaqueBoundsTopOrigin": [
-              65,
-              44,
-              352,
-              389
-            ],
-            "visibleWidthInTiles": 0.755,
-            "visibleHeightInTiles": 0.908
-          },
-          {
-            "index": 4,
-            "opaqueBoundsTopOrigin": [
-              85,
-              43,
-              333,
-              385
-            ],
-            "visibleWidthInTiles": 0.653,
-            "visibleHeightInTiles": 0.9
-          },
-          {
-            "index": 5,
-            "opaqueBoundsTopOrigin": [
-              70,
-              45,
-              335,
-              386
-            ],
-            "visibleWidthInTiles": 0.697,
-            "visibleHeightInTiles": 0.897
-          },
-          {
-            "index": 6,
-            "opaqueBoundsTopOrigin": [
-              65,
-              44,
-              327,
-              375
-            ],
-            "visibleWidthInTiles": 0.689,
-            "visibleHeightInTiles": 0.871
-          },
-          {
-            "index": 7,
-            "opaqueBoundsTopOrigin": [
-              50,
-              51,
-              391,
-              376
-            ],
-            "visibleWidthInTiles": 0.897,
-            "visibleHeightInTiles": 0.855
-          },
-          {
-            "index": 8,
-            "opaqueBoundsTopOrigin": [
-              74,
-              37,
-              343,
-              375
-            ],
-            "visibleWidthInTiles": 0.708,
-            "visibleHeightInTiles": 0.889
-          }
-        ],
-        "pivotMethod": "opaque bottom contact; inspect/override pivots for airborne poses"
-      },
-      "qaNotes": [],
-      "provenance": {
-        "sourceCardId": "MCC-026-01",
-        "sourceArtId": "celestial-sprite-command-form-01",
-        "styleReferenceSha256": "2e75c2188a734691bd43a27a776baad9b0ba8bdac93bbb335c6ca90ed3d1660e",
-        "note": "本轮按洛岚黄金参考重绘；原生透明图集，尚未完成美术审阅"
-      }
-    },
-    {
       "uid": "63699e58-6aa0-4012-b096-364a7cff20e7",
       "status": "generated",
       "atlasSrc": "./assets/chibi-review/63699e58-6aa0-4012-b096-364a7cff20e7/atlas.png",
@@ -19743,644 +18786,6 @@
         "referenceFrame": 0,
         "targetVisibleHeightInTiles": 1.036842,
         "method": "first-idle body; one shared scale for all nine frames"
-      }
-    },
-    {
-      "uid": "93edf25f-e7a5-4630-b9f3-b8d12ff853bc",
-      "status": "generated",
-      "atlasSrc": "./assets/chibi-review/93edf25f-e7a5-4630-b9f3-b8d12ff853bc/atlas.png",
-      "atlasSha256": "1294e7465139ff609abdd38780a31a96bcc863bb1393d5fda818904e23627baa",
-      "frameCount": 9,
-      "layout": {
-        "schemaVersion": 1,
-        "sourceWidth": 1254,
-        "sourceHeight": 1254,
-        "columns": 3,
-        "rows": 3,
-        "nominalCellWidth": 418.0,
-        "nominalCellHeight": 418.0,
-        "frames": [
-          {
-            "rect": {
-              "x": 0,
-              "y": 836,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5909091,
-              "y": 0.0430622
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 836,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.527512,
-              "y": 0.0430622
-            }
-          },
-          {
-            "rect": {
-              "x": 836,
-              "y": 836,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4677033,
-              "y": 0.0430622
-            }
-          },
-          {
-            "rect": {
-              "x": 0,
-              "y": 418,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.7165072,
-              "y": 0.0526316
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 418,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4868421,
-              "y": 0.0478469
-            }
-          },
-          {
-            "rect": {
-              "x": 836,
-              "y": 418,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4736842,
-              "y": 0.0502392
-            }
-          },
-          {
-            "rect": {
-              "x": 0,
-              "y": 0,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.527512,
-              "y": 0.0526316
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 0,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4820574,
-              "y": 0.0502392
-            }
-          },
-          {
-            "rect": {
-              "x": 836,
-              "y": 0,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5023923,
-              "y": 0.0478469
-            }
-          }
-        ],
-        "clips": {
-          "idle": {
-            "frames": [
-              0,
-              1,
-              2
-            ],
-            "fps": 3,
-            "loop": true
-          },
-          "move": {
-            "frames": [
-              3,
-              4,
-              5
-            ],
-            "fps": 6,
-            "loop": true
-          },
-          "hit": {
-            "frames": [
-              6
-            ],
-            "fps": 6,
-            "loop": false
-          },
-          "attack": {
-            "frames": [
-              7
-            ],
-            "fps": 6,
-            "loop": false
-          },
-          "effect": {
-            "frames": [
-              8
-            ],
-            "fps": 6,
-            "loop": false
-          }
-        }
-      },
-      "analysis": {
-        "xCuts": [
-          0,
-          418,
-          836,
-          1254
-        ],
-        "rowXCuts": [
-          [
-            0,
-            418,
-            836,
-            1254
-          ],
-          [
-            0,
-            418,
-            836,
-            1254
-          ],
-          [
-            0,
-            418,
-            836,
-            1254
-          ]
-        ],
-        "yCutsTopOrigin": [
-          0,
-          418,
-          836,
-          1254
-        ],
-        "columnYCutsTopOrigin": null,
-        "partitionStrategy": "row-first",
-        "warnings": [],
-        "outerEdgeContacts": {
-          "top": 0,
-          "bottom": 0,
-          "left": 0,
-          "right": 0
-        },
-        "frameMetrics": [
-          {
-            "index": 0,
-            "opaqueBoundsTopOrigin": [
-              137,
-              11,
-              347,
-              400
-            ],
-            "visibleWidthInTiles": 0.553,
-            "visibleHeightInTiles": 1.024
-          },
-          {
-            "index": 1,
-            "opaqueBoundsTopOrigin": [
-              107,
-              18,
-              320,
-              400
-            ],
-            "visibleWidthInTiles": 0.561,
-            "visibleHeightInTiles": 1.005
-          },
-          {
-            "index": 2,
-            "opaqueBoundsTopOrigin": [
-              84,
-              10,
-              295,
-              400
-            ],
-            "visibleWidthInTiles": 0.555,
-            "visibleHeightInTiles": 1.026
-          },
-          {
-            "index": 3,
-            "opaqueBoundsTopOrigin": [
-              106,
-              10,
-              351,
-              396
-            ],
-            "visibleWidthInTiles": 0.645,
-            "visibleHeightInTiles": 1.016
-          },
-          {
-            "index": 4,
-            "opaqueBoundsTopOrigin": [
-              89,
-              11,
-              329,
-              398
-            ],
-            "visibleWidthInTiles": 0.632,
-            "visibleHeightInTiles": 1.018
-          },
-          {
-            "index": 5,
-            "opaqueBoundsTopOrigin": [
-              77,
-              12,
-              322,
-              397
-            ],
-            "visibleWidthInTiles": 0.645,
-            "visibleHeightInTiles": 1.013
-          },
-          {
-            "index": 6,
-            "opaqueBoundsTopOrigin": [
-              92,
-              22,
-              342,
-              396
-            ],
-            "visibleWidthInTiles": 0.658,
-            "visibleHeightInTiles": 0.984
-          },
-          {
-            "index": 7,
-            "opaqueBoundsTopOrigin": [
-              56,
-              14,
-              394,
-              397
-            ],
-            "visibleWidthInTiles": 0.889,
-            "visibleHeightInTiles": 1.008
-          },
-          {
-            "index": 8,
-            "opaqueBoundsTopOrigin": [
-              84,
-              12,
-              327,
-              398
-            ],
-            "visibleWidthInTiles": 0.639,
-            "visibleHeightInTiles": 1.016
-          }
-        ],
-        "pivotMethod": "opaque bottom contact; inspect/override pivots for airborne poses"
-      },
-      "qaNotes": [],
-      "provenance": {
-        "sourceCardId": "MCC-030",
-        "sourceArtId": "the-mentor-02",
-        "styleReferenceSha256": "2e75c2188a734691bd43a27a776baad9b0ba8bdac93bbb335c6ca90ed3d1660e",
-        "note": "本轮按洛岚黄金参考重绘；原生透明图集，尚未完成美术审阅"
-      }
-    },
-    {
-      "uid": "95cafaa8-76d6-44a7-a054-bc7f7547de55",
-      "status": "generated",
-      "atlasSrc": "./assets/chibi-review/95cafaa8-76d6-44a7-a054-bc7f7547de55/atlas.png",
-      "atlasSha256": "6b571a937ec1a0b9d27d076d0218302143278d130213b8c5f83ce4e704abe4f0",
-      "frameCount": 9,
-      "layout": {
-        "schemaVersion": 1,
-        "sourceWidth": 1254,
-        "sourceHeight": 1254,
-        "columns": 3,
-        "rows": 3,
-        "nominalCellWidth": 418.0,
-        "nominalCellHeight": 418.0,
-        "frames": [
-          {
-            "rect": {
-              "x": 0,
-              "y": 836,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5322967,
-              "y": 0.0191388
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 836,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4700957,
-              "y": 0.0191388
-            }
-          },
-          {
-            "rect": {
-              "x": 836,
-              "y": 836,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4078947,
-              "y": 0.0191388
-            }
-          },
-          {
-            "rect": {
-              "x": 0,
-              "y": 418,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.7272727,
-              "y": 0.0430622
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 418,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4521531,
-              "y": 0.0311005
-            }
-          },
-          {
-            "rect": {
-              "x": 836,
-              "y": 418,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.6160287,
-              "y": 0.0287081
-            }
-          },
-          {
-            "rect": {
-              "x": 0,
-              "y": 0,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5119617,
-              "y": 0.0406699
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 0,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.3971292,
-              "y": 0.0478469
-            }
-          },
-          {
-            "rect": {
-              "x": 836,
-              "y": 0,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4832536,
-              "y": 0.0382775
-            }
-          }
-        ],
-        "clips": {
-          "idle": {
-            "frames": [
-              0,
-              1,
-              2
-            ],
-            "fps": 3,
-            "loop": true
-          },
-          "move": {
-            "frames": [
-              3,
-              4,
-              5
-            ],
-            "fps": 6,
-            "loop": true
-          },
-          "hit": {
-            "frames": [
-              6
-            ],
-            "fps": 6,
-            "loop": false
-          },
-          "attack": {
-            "frames": [
-              7
-            ],
-            "fps": 6,
-            "loop": false
-          },
-          "effect": {
-            "frames": [
-              8
-            ],
-            "fps": 6,
-            "loop": false
-          }
-        }
-      },
-      "analysis": {
-        "xCuts": [
-          0,
-          418,
-          836,
-          1254
-        ],
-        "rowXCuts": [
-          [
-            0,
-            418,
-            836,
-            1254
-          ],
-          [
-            0,
-            418,
-            836,
-            1254
-          ],
-          [
-            0,
-            418,
-            836,
-            1254
-          ]
-        ],
-        "yCutsTopOrigin": [
-          0,
-          418,
-          836,
-          1254
-        ],
-        "columnYCutsTopOrigin": null,
-        "partitionStrategy": "row-first",
-        "warnings": [],
-        "outerEdgeContacts": {
-          "top": 0,
-          "bottom": 0,
-          "left": 0,
-          "right": 0
-        },
-        "frameMetrics": [
-          {
-            "index": 0,
-            "opaqueBoundsTopOrigin": [
-              110,
-              14,
-              353,
-              410
-            ],
-            "visibleWidthInTiles": 0.639,
-            "visibleHeightInTiles": 1.042
-          },
-          {
-            "index": 1,
-            "opaqueBoundsTopOrigin": [
-              84,
-              14,
-              327,
-              410
-            ],
-            "visibleWidthInTiles": 0.639,
-            "visibleHeightInTiles": 1.042
-          },
-          {
-            "index": 2,
-            "opaqueBoundsTopOrigin": [
-              58,
-              14,
-              302,
-              410
-            ],
-            "visibleWidthInTiles": 0.642,
-            "visibleHeightInTiles": 1.042
-          },
-          {
-            "index": 3,
-            "opaqueBoundsTopOrigin": [
-              58,
-              13,
-              358,
-              400
-            ],
-            "visibleWidthInTiles": 0.789,
-            "visibleHeightInTiles": 1.018
-          },
-          {
-            "index": 4,
-            "opaqueBoundsTopOrigin": [
-              59,
-              9,
-              332,
-              405
-            ],
-            "visibleWidthInTiles": 0.718,
-            "visibleHeightInTiles": 1.042
-          },
-          {
-            "index": 5,
-            "opaqueBoundsTopOrigin": [
-              28,
-              14,
-              310,
-              406
-            ],
-            "visibleWidthInTiles": 0.742,
-            "visibleHeightInTiles": 1.032
-          },
-          {
-            "index": 6,
-            "opaqueBoundsTopOrigin": [
-              56,
-              17,
-              356,
-              401
-            ],
-            "visibleWidthInTiles": 0.789,
-            "visibleHeightInTiles": 1.011
-          },
-          {
-            "index": 7,
-            "opaqueBoundsTopOrigin": [
-              27,
-              17,
-              390,
-              398
-            ],
-            "visibleWidthInTiles": 0.955,
-            "visibleHeightInTiles": 1.003
-          },
-          {
-            "index": 8,
-            "opaqueBoundsTopOrigin": [
-              69,
-              4,
-              345,
-              402
-            ],
-            "visibleWidthInTiles": 0.726,
-            "visibleHeightInTiles": 1.047
-          }
-        ],
-        "pivotMethod": "opaque bottom contact; inspect/override pivots for airborne poses"
-      },
-      "qaNotes": [],
-      "provenance": {
-        "sourceCardId": "SA-021",
-        "sourceArtId": "vivian-the-phantom-02",
-        "styleReferenceSha256": "2e75c2188a734691bd43a27a776baad9b0ba8bdac93bbb335c6ca90ed3d1660e",
-        "note": "本轮按洛岚黄金参考重绘；原生透明图集，尚未完成美术审阅"
       }
     },
     {
@@ -25267,325 +23672,6 @@
       }
     },
     {
-      "uid": "bdf7df39-7bd9-4b07-843a-e77ff04928ce",
-      "status": "generated",
-      "atlasSrc": "./assets/chibi-review/bdf7df39-7bd9-4b07-843a-e77ff04928ce/atlas.png",
-      "atlasSha256": "15a18c332d429221c4c8f3e79a1d584aa930616de48e8131fc7630dc503b6949",
-      "frameCount": 9,
-      "layout": {
-        "schemaVersion": 1,
-        "sourceWidth": 1254,
-        "sourceHeight": 1254,
-        "columns": 3,
-        "rows": 3,
-        "nominalCellWidth": 418.0,
-        "nominalCellHeight": 418.0,
-        "frames": [
-          {
-            "rect": {
-              "x": 0,
-              "y": 836,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5825359,
-              "y": 0.069378
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 836,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5095694,
-              "y": 0.069378
-            }
-          },
-          {
-            "rect": {
-              "x": 836,
-              "y": 836,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4569378,
-              "y": 0.069378
-            }
-          },
-          {
-            "rect": {
-              "x": 0,
-              "y": 418,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.687799,
-              "y": 0.0741627
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 418,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5035885,
-              "y": 0.0741627
-            }
-          },
-          {
-            "rect": {
-              "x": 836,
-              "y": 418,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.6471292,
-              "y": 0.0741627
-            }
-          },
-          {
-            "rect": {
-              "x": 0,
-              "y": 0,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5155502,
-              "y": 0.0909091
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 0,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4162679,
-              "y": 0.0813397
-            }
-          },
-          {
-            "rect": {
-              "x": 836,
-              "y": 0,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4485646,
-              "y": 0.0861244
-            }
-          }
-        ],
-        "clips": {
-          "idle": {
-            "frames": [
-              0,
-              1,
-              2
-            ],
-            "fps": 3,
-            "loop": true
-          },
-          "move": {
-            "frames": [
-              3,
-              4,
-              5
-            ],
-            "fps": 6,
-            "loop": true
-          },
-          "hit": {
-            "frames": [
-              6
-            ],
-            "fps": 6,
-            "loop": false
-          },
-          "attack": {
-            "frames": [
-              7
-            ],
-            "fps": 6,
-            "loop": false
-          },
-          "effect": {
-            "frames": [
-              8
-            ],
-            "fps": 6,
-            "loop": false
-          }
-        }
-      },
-      "analysis": {
-        "xCuts": [
-          0,
-          418,
-          836,
-          1254
-        ],
-        "rowXCuts": [
-          [
-            0,
-            418,
-            836,
-            1254
-          ],
-          [
-            0,
-            418,
-            836,
-            1254
-          ],
-          [
-            0,
-            418,
-            836,
-            1254
-          ]
-        ],
-        "yCutsTopOrigin": [
-          0,
-          418,
-          836,
-          1254
-        ],
-        "columnYCutsTopOrigin": null,
-        "partitionStrategy": "row-first",
-        "warnings": [],
-        "outerEdgeContacts": {
-          "top": 0,
-          "bottom": 0,
-          "left": 0,
-          "right": 0
-        },
-        "frameMetrics": [
-          {
-            "index": 0,
-            "opaqueBoundsTopOrigin": [
-              117,
-              31,
-              346,
-              389
-            ],
-            "visibleWidthInTiles": 0.603,
-            "visibleHeightInTiles": 0.942
-          },
-          {
-            "index": 1,
-            "opaqueBoundsTopOrigin": [
-              90,
-              48,
-              322,
-              389
-            ],
-            "visibleWidthInTiles": 0.611,
-            "visibleHeightInTiles": 0.897
-          },
-          {
-            "index": 2,
-            "opaqueBoundsTopOrigin": [
-              65,
-              31,
-              294,
-              389
-            ],
-            "visibleWidthInTiles": 0.603,
-            "visibleHeightInTiles": 0.942
-          },
-          {
-            "index": 3,
-            "opaqueBoundsTopOrigin": [
-              108,
-              24,
-              346,
-              387
-            ],
-            "visibleWidthInTiles": 0.626,
-            "visibleHeightInTiles": 0.955
-          },
-          {
-            "index": 4,
-            "opaqueBoundsTopOrigin": [
-              105,
-              23,
-              321,
-              387
-            ],
-            "visibleWidthInTiles": 0.568,
-            "visibleHeightInTiles": 0.958
-          },
-          {
-            "index": 5,
-            "opaqueBoundsTopOrigin": [
-              62,
-              24,
-              319,
-              387
-            ],
-            "visibleWidthInTiles": 0.676,
-            "visibleHeightInTiles": 0.955
-          },
-          {
-            "index": 6,
-            "opaqueBoundsTopOrigin": [
-              98,
-              52,
-              343,
-              380
-            ],
-            "visibleWidthInTiles": 0.645,
-            "visibleHeightInTiles": 0.863
-          },
-          {
-            "index": 7,
-            "opaqueBoundsTopOrigin": [
-              31,
-              30,
-              382,
-              384
-            ],
-            "visibleWidthInTiles": 0.924,
-            "visibleHeightInTiles": 0.932
-          },
-          {
-            "index": 8,
-            "opaqueBoundsTopOrigin": [
-              41,
-              49,
-              373,
-              382
-            ],
-            "visibleWidthInTiles": 0.874,
-            "visibleHeightInTiles": 0.876
-          }
-        ],
-        "pivotMethod": "opaque bottom contact; inspect/override pivots for airborne poses"
-      },
-      "qaNotes": [],
-      "provenance": {
-        "sourceCardId": "MCC-024-01",
-        "sourceArtId": "celestial-sprite-assault-form-01",
-        "styleReferenceSha256": "2e75c2188a734691bd43a27a776baad9b0ba8bdac93bbb335c6ca90ed3d1660e",
-        "note": "本轮按洛岚黄金参考重绘；原生透明图集，尚未完成美术审阅"
-      }
-    },
-    {
       "uid": "bf071411-bdf6-41bb-847f-0e836ffffa17",
       "status": "generated",
       "atlasSrc": "./assets/chibi-review/bf071411-bdf6-41bb-847f-0e836ffffa17/atlas.png",
@@ -27865,325 +25951,6 @@
         "referenceFrame": 0,
         "targetVisibleHeightInTiles": 1.036842,
         "method": "first-idle body; one shared scale for all nine frames"
-      }
-    },
-    {
-      "uid": "ca89907e-39d3-4a97-99e8-f79c2d2a68b6",
-      "status": "generated",
-      "atlasSrc": "./assets/chibi-review/ca89907e-39d3-4a97-99e8-f79c2d2a68b6/atlas.png",
-      "atlasSha256": "dc6c574c95f9a744fc4ced528cdeee9e8b5c2e1e740b9be513b8d611c94c5bf9",
-      "frameCount": 9,
-      "layout": {
-        "schemaVersion": 1,
-        "sourceWidth": 1254,
-        "sourceHeight": 1254,
-        "columns": 3,
-        "rows": 3,
-        "nominalCellWidth": 418.0,
-        "nominalCellHeight": 418.0,
-        "frames": [
-          {
-            "rect": {
-              "x": 0,
-              "y": 836,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5633971,
-              "y": 0.0287081
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 836,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5011962,
-              "y": 0.0287081
-            }
-          },
-          {
-            "rect": {
-              "x": 836,
-              "y": 836,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.437799,
-              "y": 0.0287081
-            }
-          },
-          {
-            "rect": {
-              "x": 0,
-              "y": 418,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5777512,
-              "y": 0.0502392
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 418,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4736842,
-              "y": 0.0550239
-            }
-          },
-          {
-            "rect": {
-              "x": 836,
-              "y": 418,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4712919,
-              "y": 0.069378
-            }
-          },
-          {
-            "rect": {
-              "x": 0,
-              "y": 0,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5382775,
-              "y": 0.0885167
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 0,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.3971292,
-              "y": 0.0861244
-            }
-          },
-          {
-            "rect": {
-              "x": 836,
-              "y": 0,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4976077,
-              "y": 0.0741627
-            }
-          }
-        ],
-        "clips": {
-          "idle": {
-            "frames": [
-              0,
-              1,
-              2
-            ],
-            "fps": 3,
-            "loop": true
-          },
-          "move": {
-            "frames": [
-              3,
-              4,
-              5
-            ],
-            "fps": 6,
-            "loop": true
-          },
-          "hit": {
-            "frames": [
-              6
-            ],
-            "fps": 6,
-            "loop": false
-          },
-          "attack": {
-            "frames": [
-              7
-            ],
-            "fps": 6,
-            "loop": false
-          },
-          "effect": {
-            "frames": [
-              8
-            ],
-            "fps": 6,
-            "loop": false
-          }
-        }
-      },
-      "analysis": {
-        "xCuts": [
-          0,
-          418,
-          836,
-          1254
-        ],
-        "rowXCuts": [
-          [
-            0,
-            418,
-            836,
-            1254
-          ],
-          [
-            0,
-            418,
-            836,
-            1254
-          ],
-          [
-            0,
-            418,
-            836,
-            1254
-          ]
-        ],
-        "yCutsTopOrigin": [
-          0,
-          418,
-          836,
-          1254
-        ],
-        "columnYCutsTopOrigin": null,
-        "partitionStrategy": "row-first",
-        "warnings": [],
-        "outerEdgeContacts": {
-          "top": 0,
-          "bottom": 0,
-          "left": 0,
-          "right": 0
-        },
-        "frameMetrics": [
-          {
-            "index": 0,
-            "opaqueBoundsTopOrigin": [
-              99,
-              27,
-              345,
-              406
-            ],
-            "visibleWidthInTiles": 0.647,
-            "visibleHeightInTiles": 0.997
-          },
-          {
-            "index": 1,
-            "opaqueBoundsTopOrigin": [
-              72,
-              27,
-              318,
-              406
-            ],
-            "visibleWidthInTiles": 0.647,
-            "visibleHeightInTiles": 0.997
-          },
-          {
-            "index": 2,
-            "opaqueBoundsTopOrigin": [
-              47,
-              27,
-              293,
-              406
-            ],
-            "visibleWidthInTiles": 0.647,
-            "visibleHeightInTiles": 0.997
-          },
-          {
-            "index": 3,
-            "opaqueBoundsTopOrigin": [
-              63,
-              27,
-              353,
-              397
-            ],
-            "visibleWidthInTiles": 0.763,
-            "visibleHeightInTiles": 0.974
-          },
-          {
-            "index": 4,
-            "opaqueBoundsTopOrigin": [
-              53,
-              26,
-              328,
-              395
-            ],
-            "visibleWidthInTiles": 0.724,
-            "visibleHeightInTiles": 0.971
-          },
-          {
-            "index": 5,
-            "opaqueBoundsTopOrigin": [
-              32,
-              25,
-              320,
-              389
-            ],
-            "visibleWidthInTiles": 0.758,
-            "visibleHeightInTiles": 0.958
-          },
-          {
-            "index": 6,
-            "opaqueBoundsTopOrigin": [
-              52,
-              17,
-              353,
-              381
-            ],
-            "visibleWidthInTiles": 0.792,
-            "visibleHeightInTiles": 0.958
-          },
-          {
-            "index": 7,
-            "opaqueBoundsTopOrigin": [
-              12,
-              14,
-              354,
-              382
-            ],
-            "visibleWidthInTiles": 0.9,
-            "visibleHeightInTiles": 0.968
-          },
-          {
-            "index": 8,
-            "opaqueBoundsTopOrigin": [
-              55,
-              9,
-              347,
-              387
-            ],
-            "visibleWidthInTiles": 0.768,
-            "visibleHeightInTiles": 0.995
-          }
-        ],
-        "pivotMethod": "opaque bottom contact; inspect/override pivots for airborne poses"
-      },
-      "qaNotes": [],
-      "provenance": {
-        "sourceCardId": "MCC-029",
-        "sourceArtId": "albi-zero-data-angel-02",
-        "styleReferenceSha256": "2e75c2188a734691bd43a27a776baad9b0ba8bdac93bbb335c6ca90ed3d1660e",
-        "note": "本轮按洛岚黄金参考重绘；原生透明图集，尚未完成美术审阅"
       }
     },
     {
@@ -30797,325 +28564,6 @@
       }
     },
     {
-      "uid": "dfdf7085-bfcd-4c9e-bddf-fef4f8cbde40",
-      "status": "generated",
-      "atlasSrc": "./assets/chibi-review/dfdf7085-bfcd-4c9e-bddf-fef4f8cbde40/atlas.png",
-      "atlasSha256": "6ee742654ad4ca2b0afaba52a77dc37fc1b57e673c8bc22fbdcb61c9bf90eca3",
-      "frameCount": 9,
-      "layout": {
-        "schemaVersion": 1,
-        "sourceWidth": 1254,
-        "sourceHeight": 1254,
-        "columns": 3,
-        "rows": 3,
-        "nominalCellWidth": 418.0,
-        "nominalCellHeight": 418.0,
-        "frames": [
-          {
-            "rect": {
-              "x": 0,
-              "y": 836,
-              "width": 414,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5676329,
-              "y": 0.069378
-            }
-          },
-          {
-            "rect": {
-              "x": 414,
-              "y": 836,
-              "width": 422,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.2488152,
-              "y": 0.062201
-            }
-          },
-          {
-            "rect": {
-              "x": 836,
-              "y": 836,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4066986,
-              "y": 0.0574163
-            }
-          },
-          {
-            "rect": {
-              "x": 0,
-              "y": 418,
-              "width": 414,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.2874396,
-              "y": 0.0885167
-            }
-          },
-          {
-            "rect": {
-              "x": 414,
-              "y": 418,
-              "width": 422,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.478673,
-              "y": 0.1363636
-            }
-          },
-          {
-            "rect": {
-              "x": 836,
-              "y": 418,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.3875598,
-              "y": 0.1507177
-            }
-          },
-          {
-            "rect": {
-              "x": 0,
-              "y": 0,
-              "width": 414,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.576087,
-              "y": 0.0980861
-            }
-          },
-          {
-            "rect": {
-              "x": 414,
-              "y": 0,
-              "width": 422,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.271327,
-              "y": 0.1148325
-            }
-          },
-          {
-            "rect": {
-              "x": 836,
-              "y": 0,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4485646,
-              "y": 0.0956938
-            }
-          }
-        ],
-        "clips": {
-          "idle": {
-            "frames": [
-              0,
-              1,
-              2
-            ],
-            "fps": 3,
-            "loop": true
-          },
-          "move": {
-            "frames": [
-              3,
-              4,
-              5
-            ],
-            "fps": 6,
-            "loop": true
-          },
-          "hit": {
-            "frames": [
-              6
-            ],
-            "fps": 6,
-            "loop": false
-          },
-          "attack": {
-            "frames": [
-              7
-            ],
-            "fps": 6,
-            "loop": false
-          },
-          "effect": {
-            "frames": [
-              8
-            ],
-            "fps": 6,
-            "loop": false
-          }
-        }
-      },
-      "analysis": {
-        "xCuts": [
-          0,
-          414,
-          836,
-          1254
-        ],
-        "rowXCuts": [
-          [
-            0,
-            414,
-            836,
-            1254
-          ],
-          [
-            0,
-            414,
-            836,
-            1254
-          ],
-          [
-            0,
-            414,
-            836,
-            1254
-          ]
-        ],
-        "yCutsTopOrigin": [
-          0,
-          418,
-          836,
-          1254
-        ],
-        "columnYCutsTopOrigin": null,
-        "partitionStrategy": "row-first",
-        "warnings": [],
-        "outerEdgeContacts": {
-          "top": 0,
-          "bottom": 0,
-          "left": 0,
-          "right": 0
-        },
-        "frameMetrics": [
-          {
-            "index": 0,
-            "opaqueBoundsTopOrigin": [
-              87,
-              27,
-              350,
-              389
-            ],
-            "visibleWidthInTiles": 0.692,
-            "visibleHeightInTiles": 0.953
-          },
-          {
-            "index": 1,
-            "opaqueBoundsTopOrigin": [
-              44,
-              15,
-              341,
-              392
-            ],
-            "visibleWidthInTiles": 0.782,
-            "visibleHeightInTiles": 0.992
-          },
-          {
-            "index": 2,
-            "opaqueBoundsTopOrigin": [
-              35,
-              30,
-              364,
-              394
-            ],
-            "visibleWidthInTiles": 0.866,
-            "visibleHeightInTiles": 0.958
-          },
-          {
-            "index": 3,
-            "opaqueBoundsTopOrigin": [
-              19,
-              26,
-              404,
-              381
-            ],
-            "visibleWidthInTiles": 1.013,
-            "visibleHeightInTiles": 0.934
-          },
-          {
-            "index": 4,
-            "opaqueBoundsTopOrigin": [
-              25,
-              26,
-              375,
-              361
-            ],
-            "visibleWidthInTiles": 0.921,
-            "visibleHeightInTiles": 0.882
-          },
-          {
-            "index": 5,
-            "opaqueBoundsTopOrigin": [
-              19,
-              22,
-              403,
-              355
-            ],
-            "visibleWidthInTiles": 1.011,
-            "visibleHeightInTiles": 0.876
-          },
-          {
-            "index": 6,
-            "opaqueBoundsTopOrigin": [
-              65,
-              21,
-              341,
-              377
-            ],
-            "visibleWidthInTiles": 0.726,
-            "visibleHeightInTiles": 0.937
-          },
-          {
-            "index": 7,
-            "opaqueBoundsTopOrigin": [
-              2,
-              16,
-              417,
-              370
-            ],
-            "visibleWidthInTiles": 1.092,
-            "visibleHeightInTiles": 0.932
-          },
-          {
-            "index": 8,
-            "opaqueBoundsTopOrigin": [
-              54,
-              13,
-              327,
-              378
-            ],
-            "visibleWidthInTiles": 0.718,
-            "visibleHeightInTiles": 0.961
-          }
-        ],
-        "pivotMethod": "opaque bottom contact; inspect/override pivots for airborne poses"
-      },
-      "qaNotes": [],
-      "provenance": {
-        "sourceCardId": "SA-022",
-        "sourceArtId": "aggregate-of-longing-01",
-        "styleReferenceSha256": "2e75c2188a734691bd43a27a776baad9b0ba8bdac93bbb335c6ca90ed3d1660e",
-        "note": "本轮按洛岚黄金参考重绘；原生透明图集，尚未完成美术审阅"
-      }
-    },
-    {
       "uid": "e1362804-dea0-49b5-9513-8c1317369f9e",
       "status": "generated",
       "atlasSrc": "./assets/chibi-review/e1362804-dea0-49b5-9513-8c1317369f9e/atlas.png",
@@ -31439,325 +28887,6 @@
         "referenceFrame": 0,
         "targetVisibleHeightInTiles": 1.036842,
         "method": "first-idle body; one shared scale for all nine frames"
-      }
-    },
-    {
-      "uid": "e5e037be-5663-42c6-8eca-bc1df6ce1793",
-      "status": "generated",
-      "atlasSrc": "./assets/chibi-review/e5e037be-5663-42c6-8eca-bc1df6ce1793/atlas.png",
-      "atlasSha256": "1e163527f268d2f148b9341f13fc4830ec8f287ddf5c6c8a5e1bf712a7f31f71",
-      "frameCount": 9,
-      "layout": {
-        "schemaVersion": 1,
-        "sourceWidth": 1254,
-        "sourceHeight": 1254,
-        "columns": 3,
-        "rows": 3,
-        "nominalCellWidth": 418.0,
-        "nominalCellHeight": 418.0,
-        "frames": [
-          {
-            "rect": {
-              "x": 0,
-              "y": 836,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5681818,
-              "y": 0.0239234
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 836,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5047847,
-              "y": 0.0239234
-            }
-          },
-          {
-            "rect": {
-              "x": 836,
-              "y": 836,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4425837,
-              "y": 0.0239234
-            }
-          },
-          {
-            "rect": {
-              "x": 0,
-              "y": 418,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5442584,
-              "y": 0.0454545
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 418,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4389952,
-              "y": 0.0263158
-            }
-          },
-          {
-            "rect": {
-              "x": 836,
-              "y": 418,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.6782297,
-              "y": 0.0358852
-            }
-          },
-          {
-            "rect": {
-              "x": 0,
-              "y": 0,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4964115,
-              "y": 0.0358852
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 0,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4413876,
-              "y": 0.0358852
-            }
-          },
-          {
-            "rect": {
-              "x": 836,
-              "y": 0,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4976077,
-              "y": 0.0263158
-            }
-          }
-        ],
-        "clips": {
-          "idle": {
-            "frames": [
-              0,
-              1,
-              2
-            ],
-            "fps": 3,
-            "loop": true
-          },
-          "move": {
-            "frames": [
-              3,
-              4,
-              5
-            ],
-            "fps": 6,
-            "loop": true
-          },
-          "hit": {
-            "frames": [
-              6
-            ],
-            "fps": 6,
-            "loop": false
-          },
-          "attack": {
-            "frames": [
-              7
-            ],
-            "fps": 6,
-            "loop": false
-          },
-          "effect": {
-            "frames": [
-              8
-            ],
-            "fps": 6,
-            "loop": false
-          }
-        }
-      },
-      "analysis": {
-        "xCuts": [
-          0,
-          418,
-          836,
-          1254
-        ],
-        "rowXCuts": [
-          [
-            0,
-            418,
-            836,
-            1254
-          ],
-          [
-            0,
-            418,
-            836,
-            1254
-          ],
-          [
-            0,
-            418,
-            836,
-            1254
-          ]
-        ],
-        "yCutsTopOrigin": [
-          0,
-          418,
-          836,
-          1254
-        ],
-        "columnYCutsTopOrigin": null,
-        "partitionStrategy": "row-first",
-        "warnings": [],
-        "outerEdgeContacts": {
-          "top": 0,
-          "bottom": 0,
-          "left": 0,
-          "right": 0
-        },
-        "frameMetrics": [
-          {
-            "index": 0,
-            "opaqueBoundsTopOrigin": [
-              117,
-              11,
-              345,
-              408
-            ],
-            "visibleWidthInTiles": 0.6,
-            "visibleHeightInTiles": 1.045
-          },
-          {
-            "index": 1,
-            "opaqueBoundsTopOrigin": [
-              91,
-              11,
-              319,
-              408
-            ],
-            "visibleWidthInTiles": 0.6,
-            "visibleHeightInTiles": 1.045
-          },
-          {
-            "index": 2,
-            "opaqueBoundsTopOrigin": [
-              65,
-              11,
-              293,
-              408
-            ],
-            "visibleWidthInTiles": 0.6,
-            "visibleHeightInTiles": 1.045
-          },
-          {
-            "index": 3,
-            "opaqueBoundsTopOrigin": [
-              84,
-              11,
-              372,
-              399
-            ],
-            "visibleWidthInTiles": 0.758,
-            "visibleHeightInTiles": 1.021
-          },
-          {
-            "index": 4,
-            "opaqueBoundsTopOrigin": [
-              65,
-              12,
-              347,
-              407
-            ],
-            "visibleWidthInTiles": 0.742,
-            "visibleHeightInTiles": 1.039
-          },
-          {
-            "index": 5,
-            "opaqueBoundsTopOrigin": [
-              44,
-              12,
-              336,
-              403
-            ],
-            "visibleWidthInTiles": 0.768,
-            "visibleHeightInTiles": 1.029
-          },
-          {
-            "index": 6,
-            "opaqueBoundsTopOrigin": [
-              47,
-              20,
-              354,
-              403
-            ],
-            "visibleWidthInTiles": 0.808,
-            "visibleHeightInTiles": 1.008
-          },
-          {
-            "index": 7,
-            "opaqueBoundsTopOrigin": [
-              40,
-              14,
-              387,
-              403
-            ],
-            "visibleWidthInTiles": 0.913,
-            "visibleHeightInTiles": 1.024
-          },
-          {
-            "index": 8,
-            "opaqueBoundsTopOrigin": [
-              79,
-              8,
-              367,
-              407
-            ],
-            "visibleWidthInTiles": 0.758,
-            "visibleHeightInTiles": 1.05
-          }
-        ],
-        "pivotMethod": "opaque bottom contact; inspect/override pivots for airborne poses"
-      },
-      "qaNotes": [],
-      "provenance": {
-        "sourceCardId": "MCC-018",
-        "sourceArtId": "multi-agent-warlock-01",
-        "styleReferenceSha256": "2e75c2188a734691bd43a27a776baad9b0ba8bdac93bbb335c6ca90ed3d1660e",
-        "note": "本轮按洛岚黄金参考重绘；原生透明图集，尚未完成美术审阅"
       }
     },
     {
@@ -35339,6 +32468,2877 @@
         "sourceArtId": "titan-z-prototype-01",
         "styleReferenceSha256": "2e75c2188a734691bd43a27a776baad9b0ba8bdac93bbb335c6ca90ed3d1660e",
         "note": "本轮授权新制；agent已检查九帧身份、动作、透明间隔及边缘，用户美术验收待进行。"
+      }
+    },
+    {
+      "uid": "0866ae89-88bb-48df-8a07-950fd6e1cfb5",
+      "status": "generated",
+      "atlasSrc": "./assets/chibi-review/0866ae89-88bb-48df-8a07-950fd6e1cfb5/atlas.png",
+      "atlasSha256": "58e7e0930584768e5d05993b607618624358439aba392c4896517e450502ea21",
+      "frameCount": 9,
+      "layout": {
+        "schemaVersion": 1,
+        "sourceWidth": 1254,
+        "sourceHeight": 1254,
+        "columns": 3,
+        "rows": 3,
+        "nominalCellWidth": 418.0,
+        "nominalCellHeight": 418.0,
+        "frames": [
+          {
+            "rect": {
+              "x": 0,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5933014,
+              "y": 0.0813397
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5370813,
+              "y": 0.0813397
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4808612,
+              "y": 0.0813397
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.6925837,
+              "y": 0.076555
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4952153,
+              "y": 0.0741627
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5035885,
+              "y": 0.0645933
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5143541,
+              "y": 0.0909091
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4473684,
+              "y": 0.0909091
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4856459,
+              "y": 0.0980861
+            }
+          }
+        ],
+        "clips": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 3,
+            "loop": true
+          },
+          "move": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 6,
+            "loop": true
+          },
+          "hit": {
+            "frames": [
+              6
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "attack": {
+            "frames": [
+              7
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "effect": {
+            "frames": [
+              8
+            ],
+            "fps": 6,
+            "loop": false
+          }
+        }
+      },
+      "analysis": {
+        "xCuts": [
+          0,
+          418,
+          836,
+          1254
+        ],
+        "rowXCuts": [
+          [
+            0,
+            418,
+            836,
+            1254
+          ],
+          [
+            0,
+            418,
+            836,
+            1254
+          ],
+          [
+            0,
+            418,
+            836,
+            1254
+          ]
+        ],
+        "yCutsTopOrigin": [
+          0,
+          418,
+          836,
+          1254
+        ],
+        "columnYCutsTopOrigin": null,
+        "partitionStrategy": "row-first",
+        "warnings": [],
+        "outerEdgeContacts": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "frameMetrics": [
+          {
+            "index": 0,
+            "opaqueBoundsTopOrigin": [
+              135,
+              28,
+              349,
+              384
+            ],
+            "visibleWidthInTiles": 0.563,
+            "visibleHeightInTiles": 0.937
+          },
+          {
+            "index": 1,
+            "opaqueBoundsTopOrigin": [
+              113,
+              42,
+              324,
+              384
+            ],
+            "visibleWidthInTiles": 0.555,
+            "visibleHeightInTiles": 0.9
+          },
+          {
+            "index": 2,
+            "opaqueBoundsTopOrigin": [
+              89,
+              29,
+              301,
+              384
+            ],
+            "visibleWidthInTiles": 0.558,
+            "visibleHeightInTiles": 0.934
+          },
+          {
+            "index": 3,
+            "opaqueBoundsTopOrigin": [
+              109,
+              17,
+              341,
+              386
+            ],
+            "visibleWidthInTiles": 0.611,
+            "visibleHeightInTiles": 0.971
+          },
+          {
+            "index": 4,
+            "opaqueBoundsTopOrigin": [
+              109,
+              20,
+              313,
+              387
+            ],
+            "visibleWidthInTiles": 0.537,
+            "visibleHeightInTiles": 0.966
+          },
+          {
+            "index": 5,
+            "opaqueBoundsTopOrigin": [
+              75,
+              21,
+              331,
+              391
+            ],
+            "visibleWidthInTiles": 0.674,
+            "visibleHeightInTiles": 0.974
+          },
+          {
+            "index": 6,
+            "opaqueBoundsTopOrigin": [
+              123,
+              44,
+              333,
+              380
+            ],
+            "visibleWidthInTiles": 0.553,
+            "visibleHeightInTiles": 0.884
+          },
+          {
+            "index": 7,
+            "opaqueBoundsTopOrigin": [
+              76,
+              28,
+              381,
+              380
+            ],
+            "visibleWidthInTiles": 0.803,
+            "visibleHeightInTiles": 0.926
+          },
+          {
+            "index": 8,
+            "opaqueBoundsTopOrigin": [
+              89,
+              19,
+              310,
+              377
+            ],
+            "visibleWidthInTiles": 0.582,
+            "visibleHeightInTiles": 0.942
+          }
+        ],
+        "pivotMethod": "opaque bottom contact; inspect/override pivots for airborne poses"
+      },
+      "qaNotes": [],
+      "provenance": {
+        "sourceCardId": "MCC-UN-001",
+        "sourceArtId": "celestial-sprite-02",
+        "styleReferenceSha256": "2e75c2188a734691bd43a27a776baad9b0ba8bdac93bbb335c6ca90ed3d1660e",
+        "note": "本轮按洛岚黄金参考重绘；原生透明图集，尚未完成美术审阅"
+      }
+    },
+    {
+      "uid": "2d33a151-418e-441a-8614-d3e4281d5b63",
+      "status": "generated",
+      "atlasSrc": "./assets/chibi-review/2d33a151-418e-441a-8614-d3e4281d5b63/atlas.png",
+      "atlasSha256": "3521d943bd21513cbca06725b2978ef0bb6168100c43d880cf664cf35cdc510a",
+      "frameCount": 9,
+      "layout": {
+        "schemaVersion": 1,
+        "sourceWidth": 1254,
+        "sourceHeight": 1254,
+        "columns": 3,
+        "rows": 3,
+        "nominalCellWidth": 418.0,
+        "nominalCellHeight": 418.0,
+        "frames": [
+          {
+            "rect": {
+              "x": 0,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5633971,
+              "y": 0.0789474
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5394737,
+              "y": 0.0861244
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5490431,
+              "y": 0.0789474
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.6279904,
+              "y": 0.0885167
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.534689,
+              "y": 0.0861244
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4629187,
+              "y": 0.0789474
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.562201,
+              "y": 0.0885167
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4569378,
+              "y": 0.0933014
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5059809,
+              "y": 0.0861244
+            }
+          }
+        ],
+        "clips": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 3,
+            "loop": true
+          },
+          "move": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 6,
+            "loop": true
+          },
+          "hit": {
+            "frames": [
+              6
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "attack": {
+            "frames": [
+              7
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "effect": {
+            "frames": [
+              8
+            ],
+            "fps": 6,
+            "loop": false
+          }
+        }
+      },
+      "analysis": {
+        "xCuts": [
+          0,
+          418,
+          836,
+          1254
+        ],
+        "rowXCuts": [
+          [
+            0,
+            418,
+            836,
+            1254
+          ],
+          [
+            0,
+            418,
+            836,
+            1254
+          ],
+          [
+            0,
+            418,
+            836,
+            1254
+          ]
+        ],
+        "yCutsTopOrigin": [
+          0,
+          418,
+          836,
+          1254
+        ],
+        "columnYCutsTopOrigin": null,
+        "partitionStrategy": "row-first",
+        "warnings": [],
+        "outerEdgeContacts": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "frameMetrics": [
+          {
+            "index": 0,
+            "opaqueBoundsTopOrigin": [
+              72,
+              32,
+              366,
+              385
+            ],
+            "visibleWidthInTiles": 0.774,
+            "visibleHeightInTiles": 0.929
+          },
+          {
+            "index": 1,
+            "opaqueBoundsTopOrigin": [
+              67,
+              47,
+              359,
+              382
+            ],
+            "visibleWidthInTiles": 0.768,
+            "visibleHeightInTiles": 0.882
+          },
+          {
+            "index": 2,
+            "opaqueBoundsTopOrigin": [
+              68,
+              32,
+              358,
+              385
+            ],
+            "visibleWidthInTiles": 0.763,
+            "visibleHeightInTiles": 0.929
+          },
+          {
+            "index": 3,
+            "opaqueBoundsTopOrigin": [
+              83,
+              30,
+              362,
+              381
+            ],
+            "visibleWidthInTiles": 0.734,
+            "visibleHeightInTiles": 0.924
+          },
+          {
+            "index": 4,
+            "opaqueBoundsTopOrigin": [
+              64,
+              32,
+              358,
+              382
+            ],
+            "visibleWidthInTiles": 0.774,
+            "visibleHeightInTiles": 0.921
+          },
+          {
+            "index": 5,
+            "opaqueBoundsTopOrigin": [
+              76,
+              28,
+              377,
+              385
+            ],
+            "visibleWidthInTiles": 0.792,
+            "visibleHeightInTiles": 0.939
+          },
+          {
+            "index": 6,
+            "opaqueBoundsTopOrigin": [
+              61,
+              35,
+              378,
+              381
+            ],
+            "visibleWidthInTiles": 0.834,
+            "visibleHeightInTiles": 0.911
+          },
+          {
+            "index": 7,
+            "opaqueBoundsTopOrigin": [
+              59,
+              35,
+              369,
+              379
+            ],
+            "visibleWidthInTiles": 0.816,
+            "visibleHeightInTiles": 0.905
+          },
+          {
+            "index": 8,
+            "opaqueBoundsTopOrigin": [
+              40,
+              31,
+              378,
+              382
+            ],
+            "visibleWidthInTiles": 0.889,
+            "visibleHeightInTiles": 0.924
+          }
+        ],
+        "pivotMethod": "opaque bottom contact; inspect/override pivots for airborne poses"
+      },
+      "qaNotes": [],
+      "provenance": {
+        "sourceCardId": "MCC-025-01",
+        "sourceArtId": "celestial-sprite-bulwark-form-01",
+        "styleReferenceSha256": "2e75c2188a734691bd43a27a776baad9b0ba8bdac93bbb335c6ca90ed3d1660e",
+        "note": "本轮按洛岚黄金参考重绘；原生透明图集，尚未完成美术审阅"
+      }
+    },
+    {
+      "uid": "634ce9a4-898f-4fee-9149-0b36cd2cef2c",
+      "status": "generated",
+      "atlasSrc": "./assets/chibi-review/634ce9a4-898f-4fee-9149-0b36cd2cef2c/atlas.png",
+      "atlasSha256": "2932d33973ef37e37095e2972e4bb51df390dcb8f606fc2b3fc462cb432d15c4",
+      "frameCount": 9,
+      "layout": {
+        "schemaVersion": 1,
+        "sourceWidth": 1254,
+        "sourceHeight": 1254,
+        "columns": 3,
+        "rows": 3,
+        "nominalCellWidth": 418.0,
+        "nominalCellHeight": 418.0,
+        "frames": [
+          {
+            "rect": {
+              "x": 0,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.569378,
+              "y": 0.0717703
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5454545,
+              "y": 0.0717703
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5215311,
+              "y": 0.0717703
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.6578947,
+              "y": 0.069378
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5167464,
+              "y": 0.0789474
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.6770335,
+              "y": 0.076555
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5610048,
+              "y": 0.1028708
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4354067,
+              "y": 0.1004785
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5322967,
+              "y": 0.1028708
+            }
+          }
+        ],
+        "clips": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 3,
+            "loop": true
+          },
+          "move": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 6,
+            "loop": true
+          },
+          "hit": {
+            "frames": [
+              6
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "attack": {
+            "frames": [
+              7
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "effect": {
+            "frames": [
+              8
+            ],
+            "fps": 6,
+            "loop": false
+          }
+        }
+      },
+      "analysis": {
+        "xCuts": [
+          0,
+          418,
+          836,
+          1254
+        ],
+        "rowXCuts": [
+          [
+            0,
+            418,
+            836,
+            1254
+          ],
+          [
+            0,
+            418,
+            836,
+            1254
+          ],
+          [
+            0,
+            418,
+            836,
+            1254
+          ]
+        ],
+        "yCutsTopOrigin": [
+          0,
+          418,
+          836,
+          1254
+        ],
+        "columnYCutsTopOrigin": null,
+        "partitionStrategy": "row-first",
+        "warnings": [],
+        "outerEdgeContacts": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "frameMetrics": [
+          {
+            "index": 0,
+            "opaqueBoundsTopOrigin": [
+              95,
+              52,
+              346,
+              388
+            ],
+            "visibleWidthInTiles": 0.661,
+            "visibleHeightInTiles": 0.884
+          },
+          {
+            "index": 1,
+            "opaqueBoundsTopOrigin": [
+              90,
+              64,
+              339,
+              388
+            ],
+            "visibleWidthInTiles": 0.655,
+            "visibleHeightInTiles": 0.853
+          },
+          {
+            "index": 2,
+            "opaqueBoundsTopOrigin": [
+              82,
+              58,
+              320,
+              388
+            ],
+            "visibleWidthInTiles": 0.626,
+            "visibleHeightInTiles": 0.868
+          },
+          {
+            "index": 3,
+            "opaqueBoundsTopOrigin": [
+              65,
+              44,
+              352,
+              389
+            ],
+            "visibleWidthInTiles": 0.755,
+            "visibleHeightInTiles": 0.908
+          },
+          {
+            "index": 4,
+            "opaqueBoundsTopOrigin": [
+              85,
+              43,
+              333,
+              385
+            ],
+            "visibleWidthInTiles": 0.653,
+            "visibleHeightInTiles": 0.9
+          },
+          {
+            "index": 5,
+            "opaqueBoundsTopOrigin": [
+              70,
+              45,
+              335,
+              386
+            ],
+            "visibleWidthInTiles": 0.697,
+            "visibleHeightInTiles": 0.897
+          },
+          {
+            "index": 6,
+            "opaqueBoundsTopOrigin": [
+              65,
+              44,
+              327,
+              375
+            ],
+            "visibleWidthInTiles": 0.689,
+            "visibleHeightInTiles": 0.871
+          },
+          {
+            "index": 7,
+            "opaqueBoundsTopOrigin": [
+              50,
+              51,
+              391,
+              376
+            ],
+            "visibleWidthInTiles": 0.897,
+            "visibleHeightInTiles": 0.855
+          },
+          {
+            "index": 8,
+            "opaqueBoundsTopOrigin": [
+              74,
+              37,
+              343,
+              375
+            ],
+            "visibleWidthInTiles": 0.708,
+            "visibleHeightInTiles": 0.889
+          }
+        ],
+        "pivotMethod": "opaque bottom contact; inspect/override pivots for airborne poses"
+      },
+      "qaNotes": [],
+      "provenance": {
+        "sourceCardId": "MCC-026-01",
+        "sourceArtId": "celestial-sprite-command-form-01",
+        "styleReferenceSha256": "2e75c2188a734691bd43a27a776baad9b0ba8bdac93bbb335c6ca90ed3d1660e",
+        "note": "本轮按洛岚黄金参考重绘；原生透明图集，尚未完成美术审阅"
+      }
+    },
+    {
+      "uid": "93edf25f-e7a5-4630-b9f3-b8d12ff853bc",
+      "status": "generated",
+      "atlasSrc": "./assets/chibi-review/93edf25f-e7a5-4630-b9f3-b8d12ff853bc/atlas.png",
+      "atlasSha256": "1294e7465139ff609abdd38780a31a96bcc863bb1393d5fda818904e23627baa",
+      "frameCount": 9,
+      "layout": {
+        "schemaVersion": 1,
+        "sourceWidth": 1254,
+        "sourceHeight": 1254,
+        "columns": 3,
+        "rows": 3,
+        "nominalCellWidth": 418.0,
+        "nominalCellHeight": 418.0,
+        "frames": [
+          {
+            "rect": {
+              "x": 0,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5909091,
+              "y": 0.0430622
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.527512,
+              "y": 0.0430622
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4677033,
+              "y": 0.0430622
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.7165072,
+              "y": 0.0526316
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4868421,
+              "y": 0.0478469
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4736842,
+              "y": 0.0502392
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.527512,
+              "y": 0.0526316
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4820574,
+              "y": 0.0502392
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5023923,
+              "y": 0.0478469
+            }
+          }
+        ],
+        "clips": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 3,
+            "loop": true
+          },
+          "move": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 6,
+            "loop": true
+          },
+          "hit": {
+            "frames": [
+              6
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "attack": {
+            "frames": [
+              7
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "effect": {
+            "frames": [
+              8
+            ],
+            "fps": 6,
+            "loop": false
+          }
+        }
+      },
+      "analysis": {
+        "xCuts": [
+          0,
+          418,
+          836,
+          1254
+        ],
+        "rowXCuts": [
+          [
+            0,
+            418,
+            836,
+            1254
+          ],
+          [
+            0,
+            418,
+            836,
+            1254
+          ],
+          [
+            0,
+            418,
+            836,
+            1254
+          ]
+        ],
+        "yCutsTopOrigin": [
+          0,
+          418,
+          836,
+          1254
+        ],
+        "columnYCutsTopOrigin": null,
+        "partitionStrategy": "row-first",
+        "warnings": [],
+        "outerEdgeContacts": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "frameMetrics": [
+          {
+            "index": 0,
+            "opaqueBoundsTopOrigin": [
+              137,
+              11,
+              347,
+              400
+            ],
+            "visibleWidthInTiles": 0.553,
+            "visibleHeightInTiles": 1.024
+          },
+          {
+            "index": 1,
+            "opaqueBoundsTopOrigin": [
+              107,
+              18,
+              320,
+              400
+            ],
+            "visibleWidthInTiles": 0.561,
+            "visibleHeightInTiles": 1.005
+          },
+          {
+            "index": 2,
+            "opaqueBoundsTopOrigin": [
+              84,
+              10,
+              295,
+              400
+            ],
+            "visibleWidthInTiles": 0.555,
+            "visibleHeightInTiles": 1.026
+          },
+          {
+            "index": 3,
+            "opaqueBoundsTopOrigin": [
+              106,
+              10,
+              351,
+              396
+            ],
+            "visibleWidthInTiles": 0.645,
+            "visibleHeightInTiles": 1.016
+          },
+          {
+            "index": 4,
+            "opaqueBoundsTopOrigin": [
+              89,
+              11,
+              329,
+              398
+            ],
+            "visibleWidthInTiles": 0.632,
+            "visibleHeightInTiles": 1.018
+          },
+          {
+            "index": 5,
+            "opaqueBoundsTopOrigin": [
+              77,
+              12,
+              322,
+              397
+            ],
+            "visibleWidthInTiles": 0.645,
+            "visibleHeightInTiles": 1.013
+          },
+          {
+            "index": 6,
+            "opaqueBoundsTopOrigin": [
+              92,
+              22,
+              342,
+              396
+            ],
+            "visibleWidthInTiles": 0.658,
+            "visibleHeightInTiles": 0.984
+          },
+          {
+            "index": 7,
+            "opaqueBoundsTopOrigin": [
+              56,
+              14,
+              394,
+              397
+            ],
+            "visibleWidthInTiles": 0.889,
+            "visibleHeightInTiles": 1.008
+          },
+          {
+            "index": 8,
+            "opaqueBoundsTopOrigin": [
+              84,
+              12,
+              327,
+              398
+            ],
+            "visibleWidthInTiles": 0.639,
+            "visibleHeightInTiles": 1.016
+          }
+        ],
+        "pivotMethod": "opaque bottom contact; inspect/override pivots for airborne poses"
+      },
+      "qaNotes": [],
+      "provenance": {
+        "sourceCardId": "MCC-030",
+        "sourceArtId": "the-mentor-02",
+        "styleReferenceSha256": "2e75c2188a734691bd43a27a776baad9b0ba8bdac93bbb335c6ca90ed3d1660e",
+        "note": "本轮按洛岚黄金参考重绘；原生透明图集，尚未完成美术审阅"
+      }
+    },
+    {
+      "uid": "95cafaa8-76d6-44a7-a054-bc7f7547de55",
+      "status": "generated",
+      "atlasSrc": "./assets/chibi-review/95cafaa8-76d6-44a7-a054-bc7f7547de55/atlas.png",
+      "atlasSha256": "6b571a937ec1a0b9d27d076d0218302143278d130213b8c5f83ce4e704abe4f0",
+      "frameCount": 9,
+      "layout": {
+        "schemaVersion": 1,
+        "sourceWidth": 1254,
+        "sourceHeight": 1254,
+        "columns": 3,
+        "rows": 3,
+        "nominalCellWidth": 418.0,
+        "nominalCellHeight": 418.0,
+        "frames": [
+          {
+            "rect": {
+              "x": 0,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5322967,
+              "y": 0.0191388
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4700957,
+              "y": 0.0191388
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4078947,
+              "y": 0.0191388
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.7272727,
+              "y": 0.0430622
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4521531,
+              "y": 0.0311005
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.6160287,
+              "y": 0.0287081
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5119617,
+              "y": 0.0406699
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.3971292,
+              "y": 0.0478469
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4832536,
+              "y": 0.0382775
+            }
+          }
+        ],
+        "clips": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 3,
+            "loop": true
+          },
+          "move": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 6,
+            "loop": true
+          },
+          "hit": {
+            "frames": [
+              6
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "attack": {
+            "frames": [
+              7
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "effect": {
+            "frames": [
+              8
+            ],
+            "fps": 6,
+            "loop": false
+          }
+        }
+      },
+      "analysis": {
+        "xCuts": [
+          0,
+          418,
+          836,
+          1254
+        ],
+        "rowXCuts": [
+          [
+            0,
+            418,
+            836,
+            1254
+          ],
+          [
+            0,
+            418,
+            836,
+            1254
+          ],
+          [
+            0,
+            418,
+            836,
+            1254
+          ]
+        ],
+        "yCutsTopOrigin": [
+          0,
+          418,
+          836,
+          1254
+        ],
+        "columnYCutsTopOrigin": null,
+        "partitionStrategy": "row-first",
+        "warnings": [],
+        "outerEdgeContacts": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "frameMetrics": [
+          {
+            "index": 0,
+            "opaqueBoundsTopOrigin": [
+              110,
+              14,
+              353,
+              410
+            ],
+            "visibleWidthInTiles": 0.639,
+            "visibleHeightInTiles": 1.042
+          },
+          {
+            "index": 1,
+            "opaqueBoundsTopOrigin": [
+              84,
+              14,
+              327,
+              410
+            ],
+            "visibleWidthInTiles": 0.639,
+            "visibleHeightInTiles": 1.042
+          },
+          {
+            "index": 2,
+            "opaqueBoundsTopOrigin": [
+              58,
+              14,
+              302,
+              410
+            ],
+            "visibleWidthInTiles": 0.642,
+            "visibleHeightInTiles": 1.042
+          },
+          {
+            "index": 3,
+            "opaqueBoundsTopOrigin": [
+              58,
+              13,
+              358,
+              400
+            ],
+            "visibleWidthInTiles": 0.789,
+            "visibleHeightInTiles": 1.018
+          },
+          {
+            "index": 4,
+            "opaqueBoundsTopOrigin": [
+              59,
+              9,
+              332,
+              405
+            ],
+            "visibleWidthInTiles": 0.718,
+            "visibleHeightInTiles": 1.042
+          },
+          {
+            "index": 5,
+            "opaqueBoundsTopOrigin": [
+              28,
+              14,
+              310,
+              406
+            ],
+            "visibleWidthInTiles": 0.742,
+            "visibleHeightInTiles": 1.032
+          },
+          {
+            "index": 6,
+            "opaqueBoundsTopOrigin": [
+              56,
+              17,
+              356,
+              401
+            ],
+            "visibleWidthInTiles": 0.789,
+            "visibleHeightInTiles": 1.011
+          },
+          {
+            "index": 7,
+            "opaqueBoundsTopOrigin": [
+              27,
+              17,
+              390,
+              398
+            ],
+            "visibleWidthInTiles": 0.955,
+            "visibleHeightInTiles": 1.003
+          },
+          {
+            "index": 8,
+            "opaqueBoundsTopOrigin": [
+              69,
+              4,
+              345,
+              402
+            ],
+            "visibleWidthInTiles": 0.726,
+            "visibleHeightInTiles": 1.047
+          }
+        ],
+        "pivotMethod": "opaque bottom contact; inspect/override pivots for airborne poses"
+      },
+      "qaNotes": [],
+      "provenance": {
+        "sourceCardId": "SA-021",
+        "sourceArtId": "vivian-the-phantom-02",
+        "styleReferenceSha256": "2e75c2188a734691bd43a27a776baad9b0ba8bdac93bbb335c6ca90ed3d1660e",
+        "note": "本轮按洛岚黄金参考重绘；原生透明图集，尚未完成美术审阅"
+      }
+    },
+    {
+      "uid": "bdf7df39-7bd9-4b07-843a-e77ff04928ce",
+      "status": "generated",
+      "atlasSrc": "./assets/chibi-review/bdf7df39-7bd9-4b07-843a-e77ff04928ce/atlas.png",
+      "atlasSha256": "15a18c332d429221c4c8f3e79a1d584aa930616de48e8131fc7630dc503b6949",
+      "frameCount": 9,
+      "layout": {
+        "schemaVersion": 1,
+        "sourceWidth": 1254,
+        "sourceHeight": 1254,
+        "columns": 3,
+        "rows": 3,
+        "nominalCellWidth": 418.0,
+        "nominalCellHeight": 418.0,
+        "frames": [
+          {
+            "rect": {
+              "x": 0,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5825359,
+              "y": 0.069378
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5095694,
+              "y": 0.069378
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4569378,
+              "y": 0.069378
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.687799,
+              "y": 0.0741627
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5035885,
+              "y": 0.0741627
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.6471292,
+              "y": 0.0741627
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5155502,
+              "y": 0.0909091
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4162679,
+              "y": 0.0813397
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4485646,
+              "y": 0.0861244
+            }
+          }
+        ],
+        "clips": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 3,
+            "loop": true
+          },
+          "move": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 6,
+            "loop": true
+          },
+          "hit": {
+            "frames": [
+              6
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "attack": {
+            "frames": [
+              7
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "effect": {
+            "frames": [
+              8
+            ],
+            "fps": 6,
+            "loop": false
+          }
+        }
+      },
+      "analysis": {
+        "xCuts": [
+          0,
+          418,
+          836,
+          1254
+        ],
+        "rowXCuts": [
+          [
+            0,
+            418,
+            836,
+            1254
+          ],
+          [
+            0,
+            418,
+            836,
+            1254
+          ],
+          [
+            0,
+            418,
+            836,
+            1254
+          ]
+        ],
+        "yCutsTopOrigin": [
+          0,
+          418,
+          836,
+          1254
+        ],
+        "columnYCutsTopOrigin": null,
+        "partitionStrategy": "row-first",
+        "warnings": [],
+        "outerEdgeContacts": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "frameMetrics": [
+          {
+            "index": 0,
+            "opaqueBoundsTopOrigin": [
+              117,
+              31,
+              346,
+              389
+            ],
+            "visibleWidthInTiles": 0.603,
+            "visibleHeightInTiles": 0.942
+          },
+          {
+            "index": 1,
+            "opaqueBoundsTopOrigin": [
+              90,
+              48,
+              322,
+              389
+            ],
+            "visibleWidthInTiles": 0.611,
+            "visibleHeightInTiles": 0.897
+          },
+          {
+            "index": 2,
+            "opaqueBoundsTopOrigin": [
+              65,
+              31,
+              294,
+              389
+            ],
+            "visibleWidthInTiles": 0.603,
+            "visibleHeightInTiles": 0.942
+          },
+          {
+            "index": 3,
+            "opaqueBoundsTopOrigin": [
+              108,
+              24,
+              346,
+              387
+            ],
+            "visibleWidthInTiles": 0.626,
+            "visibleHeightInTiles": 0.955
+          },
+          {
+            "index": 4,
+            "opaqueBoundsTopOrigin": [
+              105,
+              23,
+              321,
+              387
+            ],
+            "visibleWidthInTiles": 0.568,
+            "visibleHeightInTiles": 0.958
+          },
+          {
+            "index": 5,
+            "opaqueBoundsTopOrigin": [
+              62,
+              24,
+              319,
+              387
+            ],
+            "visibleWidthInTiles": 0.676,
+            "visibleHeightInTiles": 0.955
+          },
+          {
+            "index": 6,
+            "opaqueBoundsTopOrigin": [
+              98,
+              52,
+              343,
+              380
+            ],
+            "visibleWidthInTiles": 0.645,
+            "visibleHeightInTiles": 0.863
+          },
+          {
+            "index": 7,
+            "opaqueBoundsTopOrigin": [
+              31,
+              30,
+              382,
+              384
+            ],
+            "visibleWidthInTiles": 0.924,
+            "visibleHeightInTiles": 0.932
+          },
+          {
+            "index": 8,
+            "opaqueBoundsTopOrigin": [
+              41,
+              49,
+              373,
+              382
+            ],
+            "visibleWidthInTiles": 0.874,
+            "visibleHeightInTiles": 0.876
+          }
+        ],
+        "pivotMethod": "opaque bottom contact; inspect/override pivots for airborne poses"
+      },
+      "qaNotes": [],
+      "provenance": {
+        "sourceCardId": "MCC-024-01",
+        "sourceArtId": "celestial-sprite-assault-form-01",
+        "styleReferenceSha256": "2e75c2188a734691bd43a27a776baad9b0ba8bdac93bbb335c6ca90ed3d1660e",
+        "note": "本轮按洛岚黄金参考重绘；原生透明图集，尚未完成美术审阅"
+      }
+    },
+    {
+      "uid": "ca89907e-39d3-4a97-99e8-f79c2d2a68b6",
+      "status": "generated",
+      "atlasSrc": "./assets/chibi-review/ca89907e-39d3-4a97-99e8-f79c2d2a68b6/atlas.png",
+      "atlasSha256": "dc6c574c95f9a744fc4ced528cdeee9e8b5c2e1e740b9be513b8d611c94c5bf9",
+      "frameCount": 9,
+      "layout": {
+        "schemaVersion": 1,
+        "sourceWidth": 1254,
+        "sourceHeight": 1254,
+        "columns": 3,
+        "rows": 3,
+        "nominalCellWidth": 418.0,
+        "nominalCellHeight": 418.0,
+        "frames": [
+          {
+            "rect": {
+              "x": 0,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5633971,
+              "y": 0.0287081
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5011962,
+              "y": 0.0287081
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.437799,
+              "y": 0.0287081
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5777512,
+              "y": 0.0502392
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4736842,
+              "y": 0.0550239
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4712919,
+              "y": 0.069378
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5382775,
+              "y": 0.0885167
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.3971292,
+              "y": 0.0861244
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4976077,
+              "y": 0.0741627
+            }
+          }
+        ],
+        "clips": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 3,
+            "loop": true
+          },
+          "move": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 6,
+            "loop": true
+          },
+          "hit": {
+            "frames": [
+              6
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "attack": {
+            "frames": [
+              7
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "effect": {
+            "frames": [
+              8
+            ],
+            "fps": 6,
+            "loop": false
+          }
+        }
+      },
+      "analysis": {
+        "xCuts": [
+          0,
+          418,
+          836,
+          1254
+        ],
+        "rowXCuts": [
+          [
+            0,
+            418,
+            836,
+            1254
+          ],
+          [
+            0,
+            418,
+            836,
+            1254
+          ],
+          [
+            0,
+            418,
+            836,
+            1254
+          ]
+        ],
+        "yCutsTopOrigin": [
+          0,
+          418,
+          836,
+          1254
+        ],
+        "columnYCutsTopOrigin": null,
+        "partitionStrategy": "row-first",
+        "warnings": [],
+        "outerEdgeContacts": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "frameMetrics": [
+          {
+            "index": 0,
+            "opaqueBoundsTopOrigin": [
+              99,
+              27,
+              345,
+              406
+            ],
+            "visibleWidthInTiles": 0.647,
+            "visibleHeightInTiles": 0.997
+          },
+          {
+            "index": 1,
+            "opaqueBoundsTopOrigin": [
+              72,
+              27,
+              318,
+              406
+            ],
+            "visibleWidthInTiles": 0.647,
+            "visibleHeightInTiles": 0.997
+          },
+          {
+            "index": 2,
+            "opaqueBoundsTopOrigin": [
+              47,
+              27,
+              293,
+              406
+            ],
+            "visibleWidthInTiles": 0.647,
+            "visibleHeightInTiles": 0.997
+          },
+          {
+            "index": 3,
+            "opaqueBoundsTopOrigin": [
+              63,
+              27,
+              353,
+              397
+            ],
+            "visibleWidthInTiles": 0.763,
+            "visibleHeightInTiles": 0.974
+          },
+          {
+            "index": 4,
+            "opaqueBoundsTopOrigin": [
+              53,
+              26,
+              328,
+              395
+            ],
+            "visibleWidthInTiles": 0.724,
+            "visibleHeightInTiles": 0.971
+          },
+          {
+            "index": 5,
+            "opaqueBoundsTopOrigin": [
+              32,
+              25,
+              320,
+              389
+            ],
+            "visibleWidthInTiles": 0.758,
+            "visibleHeightInTiles": 0.958
+          },
+          {
+            "index": 6,
+            "opaqueBoundsTopOrigin": [
+              52,
+              17,
+              353,
+              381
+            ],
+            "visibleWidthInTiles": 0.792,
+            "visibleHeightInTiles": 0.958
+          },
+          {
+            "index": 7,
+            "opaqueBoundsTopOrigin": [
+              12,
+              14,
+              354,
+              382
+            ],
+            "visibleWidthInTiles": 0.9,
+            "visibleHeightInTiles": 0.968
+          },
+          {
+            "index": 8,
+            "opaqueBoundsTopOrigin": [
+              55,
+              9,
+              347,
+              387
+            ],
+            "visibleWidthInTiles": 0.768,
+            "visibleHeightInTiles": 0.995
+          }
+        ],
+        "pivotMethod": "opaque bottom contact; inspect/override pivots for airborne poses"
+      },
+      "qaNotes": [],
+      "provenance": {
+        "sourceCardId": "MCC-029",
+        "sourceArtId": "albi-zero-data-angel-02",
+        "styleReferenceSha256": "2e75c2188a734691bd43a27a776baad9b0ba8bdac93bbb335c6ca90ed3d1660e",
+        "note": "本轮按洛岚黄金参考重绘；原生透明图集，尚未完成美术审阅"
+      }
+    },
+    {
+      "uid": "dfdf7085-bfcd-4c9e-bddf-fef4f8cbde40",
+      "status": "generated",
+      "atlasSrc": "./assets/chibi-review/dfdf7085-bfcd-4c9e-bddf-fef4f8cbde40/atlas.png",
+      "atlasSha256": "6ee742654ad4ca2b0afaba52a77dc37fc1b57e673c8bc22fbdcb61c9bf90eca3",
+      "frameCount": 9,
+      "layout": {
+        "schemaVersion": 1,
+        "sourceWidth": 1254,
+        "sourceHeight": 1254,
+        "columns": 3,
+        "rows": 3,
+        "nominalCellWidth": 418.0,
+        "nominalCellHeight": 418.0,
+        "frames": [
+          {
+            "rect": {
+              "x": 0,
+              "y": 836,
+              "width": 414,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5676329,
+              "y": 0.069378
+            }
+          },
+          {
+            "rect": {
+              "x": 414,
+              "y": 836,
+              "width": 422,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.2488152,
+              "y": 0.062201
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4066986,
+              "y": 0.0574163
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 418,
+              "width": 414,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.2874396,
+              "y": 0.0885167
+            }
+          },
+          {
+            "rect": {
+              "x": 414,
+              "y": 418,
+              "width": 422,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.478673,
+              "y": 0.1363636
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.3875598,
+              "y": 0.1507177
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 414,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.576087,
+              "y": 0.0980861
+            }
+          },
+          {
+            "rect": {
+              "x": 414,
+              "y": 0,
+              "width": 422,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.271327,
+              "y": 0.1148325
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4485646,
+              "y": 0.0956938
+            }
+          }
+        ],
+        "clips": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 3,
+            "loop": true
+          },
+          "move": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 6,
+            "loop": true
+          },
+          "hit": {
+            "frames": [
+              6
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "attack": {
+            "frames": [
+              7
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "effect": {
+            "frames": [
+              8
+            ],
+            "fps": 6,
+            "loop": false
+          }
+        }
+      },
+      "analysis": {
+        "xCuts": [
+          0,
+          414,
+          836,
+          1254
+        ],
+        "rowXCuts": [
+          [
+            0,
+            414,
+            836,
+            1254
+          ],
+          [
+            0,
+            414,
+            836,
+            1254
+          ],
+          [
+            0,
+            414,
+            836,
+            1254
+          ]
+        ],
+        "yCutsTopOrigin": [
+          0,
+          418,
+          836,
+          1254
+        ],
+        "columnYCutsTopOrigin": null,
+        "partitionStrategy": "row-first",
+        "warnings": [],
+        "outerEdgeContacts": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "frameMetrics": [
+          {
+            "index": 0,
+            "opaqueBoundsTopOrigin": [
+              87,
+              27,
+              350,
+              389
+            ],
+            "visibleWidthInTiles": 0.692,
+            "visibleHeightInTiles": 0.953
+          },
+          {
+            "index": 1,
+            "opaqueBoundsTopOrigin": [
+              44,
+              15,
+              341,
+              392
+            ],
+            "visibleWidthInTiles": 0.782,
+            "visibleHeightInTiles": 0.992
+          },
+          {
+            "index": 2,
+            "opaqueBoundsTopOrigin": [
+              35,
+              30,
+              364,
+              394
+            ],
+            "visibleWidthInTiles": 0.866,
+            "visibleHeightInTiles": 0.958
+          },
+          {
+            "index": 3,
+            "opaqueBoundsTopOrigin": [
+              19,
+              26,
+              404,
+              381
+            ],
+            "visibleWidthInTiles": 1.013,
+            "visibleHeightInTiles": 0.934
+          },
+          {
+            "index": 4,
+            "opaqueBoundsTopOrigin": [
+              25,
+              26,
+              375,
+              361
+            ],
+            "visibleWidthInTiles": 0.921,
+            "visibleHeightInTiles": 0.882
+          },
+          {
+            "index": 5,
+            "opaqueBoundsTopOrigin": [
+              19,
+              22,
+              403,
+              355
+            ],
+            "visibleWidthInTiles": 1.011,
+            "visibleHeightInTiles": 0.876
+          },
+          {
+            "index": 6,
+            "opaqueBoundsTopOrigin": [
+              65,
+              21,
+              341,
+              377
+            ],
+            "visibleWidthInTiles": 0.726,
+            "visibleHeightInTiles": 0.937
+          },
+          {
+            "index": 7,
+            "opaqueBoundsTopOrigin": [
+              2,
+              16,
+              417,
+              370
+            ],
+            "visibleWidthInTiles": 1.092,
+            "visibleHeightInTiles": 0.932
+          },
+          {
+            "index": 8,
+            "opaqueBoundsTopOrigin": [
+              54,
+              13,
+              327,
+              378
+            ],
+            "visibleWidthInTiles": 0.718,
+            "visibleHeightInTiles": 0.961
+          }
+        ],
+        "pivotMethod": "opaque bottom contact; inspect/override pivots for airborne poses"
+      },
+      "qaNotes": [],
+      "provenance": {
+        "sourceCardId": "SA-022",
+        "sourceArtId": "aggregate-of-longing-01",
+        "styleReferenceSha256": "2e75c2188a734691bd43a27a776baad9b0ba8bdac93bbb335c6ca90ed3d1660e",
+        "note": "本轮按洛岚黄金参考重绘；原生透明图集，尚未完成美术审阅"
+      }
+    },
+    {
+      "uid": "e5e037be-5663-42c6-8eca-bc1df6ce1793",
+      "status": "generated",
+      "atlasSrc": "./assets/chibi-review/e5e037be-5663-42c6-8eca-bc1df6ce1793/atlas.png",
+      "atlasSha256": "1e163527f268d2f148b9341f13fc4830ec8f287ddf5c6c8a5e1bf712a7f31f71",
+      "frameCount": 9,
+      "layout": {
+        "schemaVersion": 1,
+        "sourceWidth": 1254,
+        "sourceHeight": 1254,
+        "columns": 3,
+        "rows": 3,
+        "nominalCellWidth": 418.0,
+        "nominalCellHeight": 418.0,
+        "frames": [
+          {
+            "rect": {
+              "x": 0,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5681818,
+              "y": 0.0239234
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5047847,
+              "y": 0.0239234
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4425837,
+              "y": 0.0239234
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5442584,
+              "y": 0.0454545
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4389952,
+              "y": 0.0263158
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.6782297,
+              "y": 0.0358852
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4964115,
+              "y": 0.0358852
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4413876,
+              "y": 0.0358852
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.4976077,
+              "y": 0.0263158
+            }
+          }
+        ],
+        "clips": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 3,
+            "loop": true
+          },
+          "move": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 6,
+            "loop": true
+          },
+          "hit": {
+            "frames": [
+              6
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "attack": {
+            "frames": [
+              7
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "effect": {
+            "frames": [
+              8
+            ],
+            "fps": 6,
+            "loop": false
+          }
+        }
+      },
+      "analysis": {
+        "xCuts": [
+          0,
+          418,
+          836,
+          1254
+        ],
+        "rowXCuts": [
+          [
+            0,
+            418,
+            836,
+            1254
+          ],
+          [
+            0,
+            418,
+            836,
+            1254
+          ],
+          [
+            0,
+            418,
+            836,
+            1254
+          ]
+        ],
+        "yCutsTopOrigin": [
+          0,
+          418,
+          836,
+          1254
+        ],
+        "columnYCutsTopOrigin": null,
+        "partitionStrategy": "row-first",
+        "warnings": [],
+        "outerEdgeContacts": {
+          "top": 0,
+          "bottom": 0,
+          "left": 0,
+          "right": 0
+        },
+        "frameMetrics": [
+          {
+            "index": 0,
+            "opaqueBoundsTopOrigin": [
+              117,
+              11,
+              345,
+              408
+            ],
+            "visibleWidthInTiles": 0.6,
+            "visibleHeightInTiles": 1.045
+          },
+          {
+            "index": 1,
+            "opaqueBoundsTopOrigin": [
+              91,
+              11,
+              319,
+              408
+            ],
+            "visibleWidthInTiles": 0.6,
+            "visibleHeightInTiles": 1.045
+          },
+          {
+            "index": 2,
+            "opaqueBoundsTopOrigin": [
+              65,
+              11,
+              293,
+              408
+            ],
+            "visibleWidthInTiles": 0.6,
+            "visibleHeightInTiles": 1.045
+          },
+          {
+            "index": 3,
+            "opaqueBoundsTopOrigin": [
+              84,
+              11,
+              372,
+              399
+            ],
+            "visibleWidthInTiles": 0.758,
+            "visibleHeightInTiles": 1.021
+          },
+          {
+            "index": 4,
+            "opaqueBoundsTopOrigin": [
+              65,
+              12,
+              347,
+              407
+            ],
+            "visibleWidthInTiles": 0.742,
+            "visibleHeightInTiles": 1.039
+          },
+          {
+            "index": 5,
+            "opaqueBoundsTopOrigin": [
+              44,
+              12,
+              336,
+              403
+            ],
+            "visibleWidthInTiles": 0.768,
+            "visibleHeightInTiles": 1.029
+          },
+          {
+            "index": 6,
+            "opaqueBoundsTopOrigin": [
+              47,
+              20,
+              354,
+              403
+            ],
+            "visibleWidthInTiles": 0.808,
+            "visibleHeightInTiles": 1.008
+          },
+          {
+            "index": 7,
+            "opaqueBoundsTopOrigin": [
+              40,
+              14,
+              387,
+              403
+            ],
+            "visibleWidthInTiles": 0.913,
+            "visibleHeightInTiles": 1.024
+          },
+          {
+            "index": 8,
+            "opaqueBoundsTopOrigin": [
+              79,
+              8,
+              367,
+              407
+            ],
+            "visibleWidthInTiles": 0.758,
+            "visibleHeightInTiles": 1.05
+          }
+        ],
+        "pivotMethod": "opaque bottom contact; inspect/override pivots for airborne poses"
+      },
+      "qaNotes": [],
+      "provenance": {
+        "sourceCardId": "MCC-018",
+        "sourceArtId": "multi-agent-warlock-01",
+        "styleReferenceSha256": "2e75c2188a734691bd43a27a776baad9b0ba8bdac93bbb335c6ca90ed3d1660e",
+        "note": "本轮按洛岚黄金参考重绘；原生透明图集，尚未完成美术审阅"
       }
     }
   ]
