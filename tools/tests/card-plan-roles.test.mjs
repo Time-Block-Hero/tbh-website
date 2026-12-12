@@ -38,7 +38,8 @@ test('all current plans export explicit roles including synthesis, event and tri
   const before = JSON.stringify(source);
   const doc = toAuthoringDocument(source, { contentId: 'test', contentVersion: 'role-test' });
   const plans = doc.cardBundles.flatMap(bundle => bundle.plans);
-  assert.equal(plans.length, 325);
+  // MCC-006 now chooses randomly at resolution, without a player-selection preparation plan.
+  assert.equal(plans.length, 324);
   for (const uid of ['e5e037be-5663-42c6-8eca-bc1df6ce1793', '32076a26-335a-4023-b92b-f0667b0d8afe'])
     assert.equal(plans.find(p => p.planId === `${uid}:activate:prepare`).annotations.semanticRole, 'ActivationPreparation');
   assert.ok(plans.every(plan => ['ActivatedAbilityBody', 'ActivationPreparation', 'CostPlan', 'TriggeredEffectBody'].includes(plan.annotations.semanticRole)));

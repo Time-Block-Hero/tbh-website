@@ -19913,6 +19913,7 @@
       "durability": 0,
       "rulesText": "发动：将你的一个反抗军移动2格。",
       "arrows": [
+        "N",
         "NE"
       ],
       "tags": [],
@@ -19931,7 +19932,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "5c5c7670150a3e316680fb0b9c78da15c4eaca659f2cb89a9f340b1fffd5a8ca",
+        "reviewedDesignHash": "5614acc47f6f0f1dd286e47e24c66986941c114f2374a5e4e79fa04f2a9037c3",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -25620,7 +25621,7 @@
       "playtestReady": true,
       "costResource": "Star",
       "costAmount": 5,
-      "attack": 3,
+      "attack": 2,
       "health": 1,
       "movement": 2,
       "durability": 0,
@@ -25640,7 +25641,7 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "649ab33e42fb982a2c21526b41bb8771ee6abe4e9c6e11dcd3927a1287a9471b",
+        "reviewedDesignHash": "6fea674a342af8efb72c91ad591a02bf059cb3b75907e9a3acfe5d3e6ee8e519",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -25760,7 +25761,7 @@
       "playtestReady": true,
       "costResource": "Star",
       "costAmount": 5,
-      "attack": 5,
+      "attack": 3,
       "health": 2,
       "movement": 3,
       "durability": 0,
@@ -25781,7 +25782,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "b100eddb40595d619952dd7d9fcd14da0e66a37dbb402f5d499732984cae20b8",
+        "reviewedDesignHash": "d88fd6414f32f8e9e57ab2714ccc3a7e2a1db167f485ceae4cbbc0186ddba097",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -26208,7 +26209,8 @@
       "durability": 0,
       "rulesText": "光环：你手牌最左侧两张不具有[保留]的牌获得[保留]。",
       "arrows": [
-        "NW"
+        "NW",
+        "NE"
       ],
       "tags": [],
       "artworkKey": "noa-upgraded",
@@ -26224,7 +26226,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "24b0a2c1fbc49cf980f567319de0ed77205a8072894eb6647689fc9e4e6ef9b4",
+        "reviewedDesignHash": "a032080b5357a526f8fa26312a20a42304cd18cb5dcb223aaf5a25b6f62b91f4",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -29970,7 +29972,8 @@
       "durability": 0,
       "rulesText": "每个回合开始时：获得2点护甲。",
       "arrows": [
-        "N"
+        "N",
+        "S"
       ],
       "tags": [],
       "artworkKey": "crown-prince-alesta-upgraded",
@@ -29988,7 +29991,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "d691cbcf03ca62131d1ddafcbe37622fe1be9eab9025a0a0c309a9bf60e95439",
+        "reviewedDesignHash": "ad99c328e3f857967a832b2dce7741aa39129797f962c9ef9163abe3e4ce844c",
         "properties": {
           "constructionTarget": null,
           "runtimeSupportNote": null,
@@ -35093,6 +35096,7 @@
       "durability": 0,
       "rulesText": "时动阶段开始时：你获得2星能。",
       "arrows": [
+        "N",
         "W"
       ],
       "tags": [],
@@ -35111,7 +35115,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "a11eaa87b850ba8cc89a0b21a719c7f4e7b1de55f4008db7218ea58730f35ba2",
+        "reviewedDesignHash": "ac40545b9786f3dc635da6e574c86c23c571c5d6348987aaba6614fa7a04b69d",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -35455,7 +35459,7 @@
       "costResource": "Star",
       "costAmount": 4,
       "durability": 0,
-      "rulesText": "[一次性箭头] 时动阶段开始时：在己方领土召唤两只天庭机灵。",
+      "rulesText": "[一次性箭头] 你的时动阶段开始时：在己方领土召唤两只天庭机灵。",
       "arrows": [
         "NE"
       ],
@@ -35477,7 +35481,7 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "ce63f9806934801edae009fdea307a585ec5b7bfde0a158ecdea3c0613604afa",
+        "reviewedDesignHash": "47035e3875fc2b0cec4bdf8806a7c3fc41d39b4a6b2a567b6a612d89e119e661",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -35519,7 +35523,7 @@
                     "type": "Passive",
                     "eventKind": "PhaseStarted",
                     "subject": "Self",
-                    "listenScope": "Self",
+                    "listenScope": "Friendly",
                     "priority": 0,
                     "filters": []
                   },
@@ -35584,7 +35588,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "[一次性箭头] 时动阶段开始时：在己方领土召唤两只天庭机灵。"
+              "rawRulesText": "[一次性箭头] 你的时动阶段开始时：在己方领土召唤两只天庭机灵。"
             }
           }
         ]
@@ -35747,7 +35751,7 @@
       "health": 3,
       "movement": 0,
       "durability": 0,
-      "rulesText": "时动阶段开始时：释放战略大师I。",
+      "rulesText": "你的时动阶段开始时：释放战略大师I。",
       "arrows": [],
       "tribes": [
         "机械",
@@ -35764,7 +35768,7 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "52ad71ce3e4772ff88f9c091ecbec11c39b4c4258984079a67ed64397d8c9aa5",
+        "reviewedDesignHash": "3f6c6315dd07585c55f888b7384c0a6ba0eec3604771ea8e59d5f40dc65d263b",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -35800,7 +35804,7 @@
                     "type": "Passive",
                     "eventKind": "PhaseStarted",
                     "subject": "Self",
-                    "listenScope": "Self",
+                    "listenScope": "Friendly",
                     "priority": 0,
                     "filters": []
                   },
@@ -35827,7 +35831,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "时动阶段开始时：释放战略大师I。"
+              "rawRulesText": "你的时动阶段开始时：释放战略大师I。"
             }
           }
         ]
@@ -36163,7 +36167,7 @@
       "health": 10,
       "movement": 0,
       "durability": 0,
-      "rulesText": "放置此卡须解放己方场上总计20星能的随从。\n每当你实际触发一个事件时：选择场上一个其他非英雄友方机械，令其攻击、生命上限与速度各增加等同于该事件等级的数值。",
+      "rulesText": "放置此卡须解放己方场上总计20星能的随从。\n每当你实际触发一个事件时：随机令场上一个其他非英雄友方机械的攻击、生命上限与速度各增加等同于该事件等级的数值。",
       "arrows": [
         "NW",
         "N",
@@ -36184,7 +36188,7 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "74ed7e198580b7bce9ad5ae779012520d587692e647efc6fe9bfd8d81ccafb29",
+        "reviewedDesignHash": "7405db1096ce5affed0e9ffa258c931528422732e398d1c39f35b23d9f911054",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -36229,8 +36233,7 @@
                     "filters": []
                   },
                   "bodyPlanRef": "2d4d2da4-9358-485f-a2f5-be712ae86c9e:event-stats:body",
-                  "executionTiming": "Slow",
-                  "preparationPlanRef": "2d4d2da4-9358-485f-a2f5-be712ae86c9e:event-stats:prepare"
+                  "executionTiming": "Slow"
                 }
               }
             ]
@@ -36272,7 +36275,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "放置此卡须解放己方场上总计20星能的随从。\n每当你实际触发一个事件时：选择场上一个其他非英雄友方机械，令其攻击、生命上限与速度各增加等同于该事件等级的数值。",
+              "rawRulesText": "放置此卡须解放己方场上总计20星能的随从。\n每当你实际触发一个事件时：随机令场上一个其他非英雄友方机械的攻击、生命上限与速度各增加等同于该事件等级的数值。",
               "exports": [
                 "sacrifices"
               ],
@@ -36302,7 +36305,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "放置此卡须解放己方场上总计20星能的随从。\n每当你实际触发一个事件时：选择场上一个其他非英雄友方机械，令其攻击、生命上限与速度各增加等同于该事件等级的数值。",
+              "rawRulesText": "放置此卡须解放己方场上总计20星能的随从。\n每当你实际触发一个事件时：随机令场上一个其他非英雄友方机械的攻击、生命上限与速度各增加等同于该事件等级的数值。",
               "inputs": [
                 "sacrifices"
               ],
@@ -36313,6 +36316,40 @@
             "planVersion": 1,
             "planId": "2d4d2da4-9358-485f-a2f5-be712ae86c9e:event-stats:body",
             "steps": [
+              {
+                "elementId": "select-targets",
+                "select": {
+                  "saveAs": "targets",
+                  "valueType": "Entity",
+                  "scope": {
+                    "query": "FriendlyEntities",
+                    "exclude": "$source",
+                    "filters": [
+                      {
+                        "field": "cardType",
+                        "op": "Equals",
+                        "value": "Minion"
+                      },
+                      {
+                        "field": "tribes",
+                        "op": "Contains",
+                        "value": "机械"
+                      },
+                      {
+                        "field": "isHero",
+                        "op": "Equals",
+                        "value": false
+                      }
+                    ]
+                  },
+                  "policy": {
+                    "kind": "RandomSelect",
+                    "min": 0,
+                    "max": 1,
+                    "canCancel": false
+                  }
+                }
+              },
               {
                 "elementId": "gain-each",
                 "forEach": {
@@ -36393,57 +36430,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "放置此卡须解放己方场上总计20星能的随从。\n每当你实际触发一个事件时：选择场上一个其他非英雄友方机械，令其攻击、生命上限与速度各增加等同于该事件等级的数值。",
-              "inputs": [
-                "targets"
-              ]
-            }
-          },
-          {
-            "planVersion": 1,
-            "planId": "2d4d2da4-9358-485f-a2f5-be712ae86c9e:event-stats:prepare",
-            "steps": [
-              {
-                "elementId": "select-targets",
-                "select": {
-                  "saveAs": "targets",
-                  "valueType": "Entity",
-                  "scope": {
-                    "query": "FriendlyEntities",
-                    "exclude": "$source",
-                    "filters": [
-                      {
-                        "field": "cardType",
-                        "op": "Equals",
-                        "value": "Minion"
-                      },
-                      {
-                        "field": "tribes",
-                        "op": "Contains",
-                        "value": "机械"
-                      },
-                      {
-                        "field": "isHero",
-                        "op": "Equals",
-                        "value": false
-                      }
-                    ]
-                  },
-                  "policy": {
-                    "kind": "PlayerSelect",
-                    "min": 1,
-                    "max": 1,
-                    "canCancel": false
-                  }
-                }
-              }
-            ],
-            "annotations": {
-              "rawRulesText": "放置此卡须解放己方场上总计20星能的随从。\n每当你实际触发一个事件时：选择场上一个其他非英雄友方机械，令其攻击、生命上限与速度各增加等同于该事件等级的数值。",
-              "exports": [
-                "targets"
-              ],
-              "semanticRole": "ActivationPreparation"
+              "rawRulesText": "放置此卡须解放己方场上总计20星能的随从。\n每当你实际触发一个事件时：随机令场上一个其他非英雄友方机械的攻击、生命上限与速度各增加等同于该事件等级的数值。"
             }
           }
         ]
