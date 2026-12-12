@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "sourceWidth": 1254,
+  "sourceHeight": 1254,
+  "columns": 3,
+  "rows": 3,
+  "nominalCellWidth": 418.0,
+  "nominalCellHeight": 418.0,
+  "frames": [
+    {
+      "rect": {
+        "x": 0,
+        "y": 836,
+        "width": 414,
+        "height": 418
+      },
+      "pivot": {
+        "x": 0.5676329,
+        "y": 0.069378
+      }
+    },
+    {
+      "rect": {
+        "x": 414,
+        "y": 836,
+        "width": 422,
+        "height": 418
+      },
+      "pivot": {
+        "x": 0.2488152,
+        "y": 0.062201
+      }
+    },
+    {
+      "rect": {
+        "x": 836,
+        "y": 836,
+        "width": 418,
+        "height": 418
+      },
+      "pivot": {
+        "x": 0.4066986,
+        "y": 0.0574163
+      }
+    },
+    {
+      "rect": {
+        "x": 0,
+        "y": 418,
+        "width": 414,
+        "height": 418
+      },
+      "pivot": {
+        "x": 0.2874396,
+        "y": 0.0885167
+      }
+    },
+    {
+      "rect": {
+        "x": 414,
+        "y": 418,
+        "width": 422,
+        "height": 418
+      },
+      "pivot": {
+        "x": 0.478673,
+        "y": 0.1363636
+      }
+    },
+    {
+      "rect": {
+        "x": 836,
+        "y": 418,
+        "width": 418,
+        "height": 418
+      },
+      "pivot": {
+        "x": 0.3875598,
+        "y": 0.1507177
+      }
+    },
+    {
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 414,
+        "height": 418
+      },
+      "pivot": {
+        "x": 0.576087,
+        "y": 0.0980861
+      }
+    },
+    {
+      "rect": {
+        "x": 414,
+        "y": 0,
+        "width": 422,
+        "height": 418
+      },
+      "pivot": {
+        "x": 0.271327,
+        "y": 0.1148325
+      }
+    },
+    {
+      "rect": {
+        "x": 836,
+        "y": 0,
+        "width": 418,
+        "height": 418
+      },
+      "pivot": {
+        "x": 0.4485646,
+        "y": 0.0956938
+      }
+    }
+  ],
+  "clips": {
+    "idle": {
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "fps": 3,
+      "loop": true
+    },
+    "move": {
+      "frames": [
+        3,
+        4,
+        5
+      ],
+      "fps": 6,
+      "loop": true
+    },
+    "hit": {
+      "frames": [
+        6
+      ],
+      "fps": 6,
+      "loop": false
+    },
+    "attack": {
+      "frames": [
+        7
+      ],
+      "fps": 6,
+      "loop": false
+    },
+    "effect": {
+      "frames": [
+        8
+      ],
+      "fps": 6,
+      "loop": false
+    }
+  }
+}

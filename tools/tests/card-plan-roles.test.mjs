@@ -33,14 +33,26 @@ test('missing owners, missing references and conflicting roles fail instead of a
   assert.throws(() => plansWithSemanticRoles(e), /Declared plan role conflicts/);
 });
 
-test('all 176 current plans export explicit roles including synthesis, event and triggered preparation', () => {
+test('all current plans export explicit roles including synthesis, event and triggered preparation', () => {
   const source = JSON.parse(fs.readFileSync(new URL('../../data/cards.json', import.meta.url)));
   const before = JSON.stringify(source);
   const doc = toAuthoringDocument(source, { contentId: 'test', contentVersion: 'role-test' });
   const plans = doc.cardBundles.flatMap(bundle => bundle.plans);
-  assert.equal(plans.length, 176);
+  // MCC-006 now chooses randomly at resolution, without a player-selection preparation plan.
+  assert.equal(plans.length, 324);
+  for (const uid of ['e5e037be-5663-42c6-8eca-bc1df6ce1793', '32076a26-335a-4023-b92b-f0667b0d8afe'])
+    assert.equal(plans.find(p => p.planId === `${uid}:activate:prepare`).annotations.semanticRole, 'ActivationPreparation');
   assert.ok(plans.every(plan => ['ActivatedAbilityBody', 'ActivationPreparation', 'CostPlan', 'TriggeredEffectBody'].includes(plan.annotations.semanticRole)));
   assert.equal(plans.find(p => p.planId === '27518a43-d84a-4853-a6aa-b6c310e5726f:synthesized:body').annotations.semanticRole, 'TriggeredEffectBody');
   assert.equal(plans.find(p => p.planId === '97538b9d-68f1-4a74-861c-3b6a517890ba:round-end:body').annotations.semanticRole, 'TriggeredEffectBody');
   assert.equal(JSON.stringify(source), before);
+});
+
+
+test('placement preparation and atomic cost belong to the explicit placeCost contract', () => {
+  const execution = { properties: { placeCost: { requiredArrowCount: 1, preparationPlanRef: 'choose', costPlanRef: 'pay' } },
+    abilities: [], continuousEffects: [], plans: [{ planId: 'choose', steps: [] }, { planId: 'pay', steps: [] }] };
+  assert.deepEqual(plansWithSemanticRoles(execution).map(plan => plan.annotations.semanticRole), ['ActivationPreparation', 'CostPlan']);
+  execution.properties.placeCost.costPlanRef = 'absent';
+  assert.throws(() => plansWithSemanticRoles(execution), /missing plan: absent/);
 });

@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "source": {
     "processingVersion": "chibi-alpha-bake-v1",
-    "websiteCommit": "619bae16d2aaf42c40186895cfa3e7512c438204",
-    "reviewManifestSha256": "f495b39a5fdd17f1e35b791a4e721886b3f6707fbda4764d73aef3eacc49e475",
-    "workbenchSha256": "e81765de7aace5f4de4c473bcbc613cb7c20d0543161b799ffa33d599b662cfc",
+    "websiteCommit": "66ee4482e392619af0877a0cc80a288c69f8416a",
+    "reviewManifestSha256": "df097d3a1b6713add3dd8c722b5329ef496379ca54c74727ab9c08c7973c6239",
+    "workbenchSha256": "a4aabda1ce9eacc5f58a52adcf8521d657b8946ca247cb3d94c90e4213af8584",
     "goldenSha256": "2e75c2188a734691bd43a27a776baad9b0ba8bdac93bbb335c6ca90ed3d1660e"
   },
   "units": [
@@ -1149,6 +1149,234 @@
       "calibrationSha256": "3414a81a3991437f46cdd4d88512339fb3cc17025242fdd93d32759d0a548a01"
     },
     {
+      "uid": "0866ae89-88bb-48df-8a07-950fd6e1cfb5",
+      "cardId": "MCC-UN-001",
+      "name": "天庭机灵",
+      "atlasPath": "atlases/0866ae89-88bb-48df-8a07-950fd6e1cfb5.png",
+      "sourceAtlasSha256": "58e7e0930584768e5d05993b607618624358439aba392c4896517e450502ea21",
+      "atlasSha256": "58e7e0930584768e5d05993b607618624358439aba392c4896517e450502ea21",
+      "bodyKind": "humanoid",
+      "artworkFacesRight": true,
+      "heightInTiles": 0.845393,
+      "groundOffsetInTiles": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "layout": {
+        "sourceWidth": 1254,
+        "sourceHeight": 1254,
+        "nominalCellHeight": 418,
+        "frames": [
+          {
+            "rect": {
+              "x": 0,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5940000000000001,
+              "y": 0.07823437499999997
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.522,
+              "y": 0.08023437499999997
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.47600000000000003,
+              "y": 0.08223437500000008
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.076555
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0741627
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0645933
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0909091
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0909091
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0980861
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          }
+        ],
+        "clips": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 3,
+            "loop": true
+          },
+          "move": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 6,
+            "loop": true
+          },
+          "hit": {
+            "frames": [
+              6
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "attack": {
+            "frames": [
+              7
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "effect": {
+            "frames": [
+              8
+            ],
+            "fps": 6,
+            "loop": false
+          }
+        }
+      },
+      "prompt": {
+        "style": "Create a transparent 3×3 nine-frame tactical-anime Chibi sprite atlas for Time Block Hero. The supplied Luolan golden atlas is the style and humanoid-proportion authority: approximately 2.8–3 heads tall, compact torso, substantial boots, confident dark ink, expressive anime eyes, clean controlled cel shading and readable layered costume detail. Preserve original character colours without sepia. Nonhumans retain species/vehicle anatomy and the same drawing language; huge machines need broad mass and strong engineered silhouettes, not infant anatomy. Card artwork defines identity only: ignore its portrait layout, environment, lighting and realistic proportions. Exactly one full character per equal cell, same 3/4 direction facing viewer-right and same scale throughout. Consistent body root and ground baseline, 15% empty transparent gutters around every pose. Keep complete hair, weapons, orbit rings and appendages inside each cell. Raw original colour RGBA; white paper edge and environment shadows are added by the renderer. Row-major order: idle×3, move×3, hit, attack, effect.",
+        "negative": "No sepia, yellow cast, realistic adult proportions, 3D toy render, Minecraft blocks, text, card frame, white baked border, floor, checkerboard, clipped weapon, inter-cell overlap, duplicated frame, oversized particle cloud or extra character.",
+        "base": "# Generation step 1: robotBasePrompt2\n\nReplace the red-haired humanoid character of reference image 1 with the original white/cobalt robot from reference image 2, while translating its identity into precisely the drawing style of image 1. This is a COMPLETE newly drawn production nine-frame sprite atlas, not a filter or a reskin of an existing robot sheet.\nSTYLE AUTHORITY image 1: hand-drawn tactical anime chibi with deep dark ink outlines, tiny crisp interior strokes and limited sharp-edged cel colour shapes. Neutral white, cobalt blue, graphite joints, cyan face and amber core. NO 3D render, glossy plastic, metallic airbrush gradients, lighting bloom, photoreal texture or toy packaging. Image 2 defines ONLY shell shape, two swept fins, face screen, eyes, amber oval learning core, hands and boots, NOT its realistic rendering or background.\nOriginal Celestial Sprite: about 2.7 heads tall, compact humanoid robot, large round trapezoid white head with two swept blue sensor fins; face is black screen with cyan oval eyes and three cheek marks; white/blue torso with amber oval learning core; short dark joints, white forearms and calves, three-finger hands, chunky split boots. One identical character per cell.\nTransparent square PNG, regular 3 by 3 cells, ample transparent gutters, exactly nine whole characters. Fixed same pixel scale, same root/ground location within each cell, front-three-quarter looking right. Preserve full fins, feet and hands. NO text, grid, panel lines, floor, shadows, border, white outline, particles, extra characters.\nRow1: idle ready stance, quiet slight crouch with half-closed eyes, returning upright with eyes fully blinked. Tiny mechanical breathing, not a celebration.\nRow2 must be three genuinely different WALK-CYCLE silhouettes. Do NOT copy poses from image1. Frame3 (middle LEFT): near-side leg extends strongly FORWARD to lower-right and the large near boot is nearest viewer; far leg pushes BACK. Near arm swings BACK to lower-left, far fist comes forward. Frame4 (middle CENTER): PASSING step, near leg bent directly under hips, far knee lifts through, arms passing. Frame5 (middle RIGHT): reverse the support completely: near-side leg pushes strongly BACK to lower-left and near boot is behind the hip, far leg extends FORWARD to lower-right. Near fist swings conspicuously FORWARD to upper-right in front of chest, far arm swings back. The near arm/near leg in frame5 must be visibly opposite frame3, not the same silhouette moved. Keep character facing right; never mirror the whole body or face.\nRow3: hit = bent protective recoil with hand raised to head; attack = grounded rightward straight punch; effect = two palms open around the amber core as if processing a thought, tiny core accent only, no large light clouds. All nine figures maintain the exact same scale, anatomy, head design and colour palette. At least 12% transparent margin around every pose inside each cell.\n\n# Generation step 2: baseGaitFixPrompt\n\nEdit this sprite atlas in ONE place only: redraw the character in MIDDLE ROW, LEFT COLUMN (walking frame 1). All other eight cells must remain unchanged, retain identical arrangement/scale/character design and native transparency. In this ONE character, replace the LEGS AND ARMS to create the opposite half of a walking stride: the NEAR leg is the leg attached to the hip on the LEFT side of the torso. Bend this near leg BACKWARD so its boot is lifted at the LEFT behind the body, exposing its sole at left. The FAR leg plants straight down slightly forward to RIGHT, carrying weight. Bring the NEAR arm forward over chest, far arm back. Make this a clear left-leg-back pose, NOT another forward kick. Face/body still looks right. Keep head and chest position/size, style, original white/cobalt robot identity, dark ink outlines, flat cel colours exactly. No added effects or objects. Exactly nine cells, no labels, no boxes or floor/shadow.\n\n",
+        "notes": "2026-12-08 重绘；原生透明九帧，按新图重新校准。生成稿待用户美术验收。",
+        "actions": {
+          "idle": "Frames 0–2: calm ready pose, then subtle breath/half blink, then a full blink and cloth settling. Preserve body-root position, body size and equipment. Mechanical units use tiny servo/sensor changes; crystals subtly adjust facets/orbits. No special idle or celebration.",
+          "move": "Frames 3–5: clear stride A, passing pose, opposite stride B. Arms and legs exchange support, clothing follows movement. Keep the same body size and visible body root; do not merely translate duplicate drawings. Four-legged creatures cycle front/rear supports, hovering units lean and shift appendages, buildings use subtle activated/transport motion without inventing legs.",
+          "hit": "Frame 6: readable short recoil and protective gesture, same equipment and anatomy. No detached limbs, blood, damage numbers, external projectile or large effect cloud.",
+          "attack": "Frame 7: character-specific decisive strike/aim/bite to viewer-right. Keep the whole weapon and silhouette within its cell; no beam stretching into adjacent cells. Pose should communicate the attack before effects are added in-engine.",
+          "effect": "Frame 8: recognisable ability activation/command/charge pose. Small integrated core/sensor accents are allowed; no large VFX cloud, floor aura, extra character or text. Preserve character identity and proportions."
+        }
+      },
+      "processing": {
+        "version": "chibi-alpha-bake-v1",
+        "alphaClearedPixels": 0,
+        "exclusionRectCount": 0,
+        "repairs": []
+      },
+      "calibrationSha256": "eb00d01b42cc301304d686b1d3eef382d8d20142d438b905f8422b2302631cf0"
+    },
+    {
       "uid": "094a41e6-d797-42ea-85ac-d44bd6049c47",
       "cardId": "FNG-045",
       "name": "太空临时工",
@@ -1834,7 +2062,7 @@
     },
     {
       "uid": "0c3119ed-d309-4a38-b760-1839d8bae416",
-      "cardId": "MCC-011",
+      "cardId": "MCC-010",
       "name": "天使-阵线统御官",
       "atlasPath": "atlases/0c3119ed-d309-4a38-b760-1839d8bae416.png",
       "sourceAtlasSha256": "6b20ef81b6cd057b6c62a3d78849b7dd8da3acbf48e9897930838eb8691be604",
@@ -2058,18 +2286,18 @@
         "exclusionRectCount": 0,
         "repairs": []
       },
-      "calibrationSha256": "0a1203490f2b3f59befc20cc2c1fe178f4761852c002a2ce91a0da8a8774eea7"
+      "calibrationSha256": "656af440ccf5934762add247b282c63f775c34798d873b4b84dab501bc484667"
     },
     {
       "uid": "0dde3972-5b69-4c3c-a17b-855656bf15cf",
       "cardId": "SA-019",
-      "name": "老资历探险者",
+      "name": "猎空奇兵",
       "atlasPath": "atlases/0dde3972-5b69-4c3c-a17b-855656bf15cf.png",
-      "sourceAtlasSha256": "31f035b098bc047398e8f86f61301175491e76f6719cb5f21b02a0f887bd0a03",
-      "atlasSha256": "31f035b098bc047398e8f86f61301175491e76f6719cb5f21b02a0f887bd0a03",
+      "sourceAtlasSha256": "ab728c29f18c0a46b74abb37b2829f30a55aeb9a11a32a5c742e0e63f0adad38",
+      "atlasSha256": "ab728c29f18c0a46b74abb37b2829f30a55aeb9a11a32a5c742e0e63f0adad38",
       "bodyKind": "humanoid",
       "artworkFacesRight": true,
-      "heightInTiles": 1.11701,
+      "heightInTiles": 1.111816,
       "groundOffsetInTiles": {
         "x": 0,
         "y": 0,
@@ -2083,109 +2311,13 @@
           {
             "rect": {
               "x": 0,
-              "y": 827,
-              "width": 418,
-              "height": 427
-            },
-            "pivot": {
-              "x": 0.6016746,
-              "y": 0.0023419
-            },
-            "offsetInTiles": {
-              "x": 0,
-              "y": 0
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 827,
-              "width": 410,
-              "height": 427
-            },
-            "pivot": {
-              "x": 0.5487805,
-              "y": 0.0023419
-            },
-            "offsetInTiles": {
-              "x": 0,
-              "y": 0
-            }
-          },
-          {
-            "rect": {
-              "x": 828,
-              "y": 827,
-              "width": 426,
-              "height": 427
-            },
-            "pivot": {
-              "x": 0.4859155,
-              "y": 0.0023419
-            },
-            "offsetInTiles": {
-              "x": 0,
-              "y": 0
-            }
-          },
-          {
-            "rect": {
-              "x": 0,
-              "y": 418,
-              "width": 418,
-              "height": 409
-            },
-            "pivot": {
-              "x": 0.6866029,
-              "y": 0.0268949
-            },
-            "offsetInTiles": {
-              "x": 0,
-              "y": 0
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 418,
-              "width": 410,
-              "height": 409
-            },
-            "pivot": {
-              "x": 0.6585366,
-              "y": 0.0268949
-            },
-            "offsetInTiles": {
-              "x": 0,
-              "y": 0
-            }
-          },
-          {
-            "rect": {
-              "x": 828,
-              "y": 418,
-              "width": 426,
-              "height": 409
-            },
-            "pivot": {
-              "x": 0.7171362,
-              "y": 0.0244499
-            },
-            "offsetInTiles": {
-              "x": 0,
-              "y": 0
-            }
-          },
-          {
-            "rect": {
-              "x": 0,
-              "y": 0,
+              "y": 836,
               "width": 418,
               "height": 418
             },
             "pivot": {
-              "x": 0.569378,
-              "y": 0.0837321
+              "x": 0.566,
+              "y": 0.03423437500000004
             },
             "offsetInTiles": {
               "x": 0,
@@ -2195,13 +2327,13 @@
           {
             "rect": {
               "x": 418,
-              "y": 0,
-              "width": 410,
+              "y": 836,
+              "width": 418,
               "height": 418
             },
             "pivot": {
-              "x": 0.4926829,
-              "y": 0.0861244
+              "x": 0.478,
+              "y": 0.030234375000000036
             },
             "offsetInTiles": {
               "x": 0,
@@ -2210,14 +2342,110 @@
           },
           {
             "rect": {
-              "x": 828,
-              "y": 0,
-              "width": 426,
+              "x": 836,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.42200000000000004,
+              "y": 0.03223437500000004
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 418,
+              "width": 418,
               "height": 418
             },
             "pivot": {
               "x": 0.5,
-              "y": 0.0789474
+              "y": 0.0741627
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0598086
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0526316
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0478469
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0454545
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0454545
             },
             "offsetInTiles": {
               "x": 0,
@@ -2270,8 +2498,8 @@
       "prompt": {
         "style": "Create a transparent 3×3 nine-frame tactical-anime Chibi sprite atlas for Time Block Hero. The supplied Luolan golden atlas is the style and humanoid-proportion authority: approximately 2.8–3 heads tall, compact torso, substantial boots, confident dark ink, expressive anime eyes, clean controlled cel shading and readable layered costume detail. Preserve original character colours without sepia. Nonhumans retain species/vehicle anatomy and the same drawing language; huge machines need broad mass and strong engineered silhouettes, not infant anatomy. Card artwork defines identity only: ignore its portrait layout, environment, lighting and realistic proportions. Exactly one full character per equal cell, same 3/4 direction facing viewer-right and same scale throughout. Consistent body root and ground baseline, 15% empty transparent gutters around every pose. Keep complete hair, weapons, orbit rings and appendages inside each cell. Raw original colour RGBA; white paper edge and environment shadows are added by the renderer. Row-major order: idle×3, move×3, hit, attack, effect.",
         "negative": "No sepia, yellow cast, realistic adult proportions, 3D toy render, Minecraft blocks, text, card frame, white baked border, floor, checkerboard, clipped weapon, inter-cell overlap, duplicated frame, oversized particle cloud or extra character.",
-        "base": "Unit SA-019 / 老资历探险者 / Veteran Explorer.\nUse the following card description ONLY for identity, species, costume and primary equipment. Disregard its portrait composition, scenery, cinematic viewpoint and pose:\nStandalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Common minion. Make one battle-worn elderly Skyborne explorer the sole and overwhelming subject, occupying more than seventy percent of the frame. He stands alone on the broken rim of a newly reached frontier world, leaning into violent wind while scanning the unclaimed horizon with a scarred mechanical survey monocular. He has a deeply weathered face, gray hair and short gray beard, tired but unbroken eyes, a heavy deep forest-green expedition coat, dark oxblood-red scarf, charcoal field armor, patched prosthetic knee, old climbing harness, map cylinder, and a backpack rebuilt across decades of journeys. His stance and equipment should communicate exceptional stamina, strength, and hard-won experience rather than ceremonial mentorship. Use a medium-low three-quarter portrait with his face, monocular, rugged silhouette, and prosthetic leg readable inside the upper square crop; keep the environment economical: one breached boundary wall, distant alien terrain, patched expedition ships on the horizon, dust and cold directional light. Premium industrial sci-fi anime rendering, polished Common-card clarity, tactile worn fabric and metal. Do not show a rookie, successor, handoff, paired adventurer, or any second foreground person. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
-        "notes": "",
+        "base": "Use case style-transfer. Create one production transparent square 3x3 nine-frame game animation atlas. Reference1 is precise style target: dark clean ink, anime chibi 2.8-head ratio, large expressive face, compact torso, substantial chunky boots, controlled cel shading, detailed clothing. Reference2 is identity only: male Hunt-Sky Commando in mechanical sci-fi operative exosuit, messy dark brown hair, cyan monocle optic, angular graphite/olive armored chest, mechanical elbows/knees, short red scarf, compact rifle. No realistic adult proportions or photographic lighting.\nNine full-body independent figures, equal camera/scale, 3/4 facing viewer-right. Generous transparent separation between cells and around edges, no clipping. Single subject per cell, no scenery, no rope.\nTop row idle ready rifle low: eyes open, half blink slight breathing, closed-eye blink.\nMiddle row locomotion with rifle held steady: first pose left boot forward/right back; middle both boots under hips; third RIGHT boot forward and LEFT boot BACK, with changed scarf and arm motion. Strong two distinct step contacts, not duplicated running poses. Head and torso same orientation. Bottom row recoil shielding self, then rifle aimed forward firing pose with NO muzzle effects, then upright activating wrist device other hand raised. All equipment stays inside cells.\nKeep strong 2D colored animation-drawing aesthetic matching reference1. Do not add glossy figurine polish, background, grid, labels, halos, sticker cut border, ground plane or shadows. Native transparent RGBA.\n",
+        "notes": "2026-12-08 重绘；原生透明九帧，按新图重新校准。生成稿待用户美术验收。",
         "actions": {
           "idle": "Frames 0–2: calm ready pose, then subtle breath/half blink, then a full blink and cloth settling. Preserve body-root position, body size and equipment. Mechanical units use tiny servo/sensor changes; crystals subtly adjust facets/orbits. No special idle or celebration.",
           "move": "Frames 3–5: clear stride A, passing pose, opposite stride B. Arms and legs exchange support, clothing follows movement. Keep the same body size and visible body root; do not merely translate duplicate drawings. Four-legged creatures cycle front/rear supports, hovering units lean and shift appendages, buildings use subtle activated/transport motion without inventing legs.",
@@ -2286,7 +2514,7 @@
         "exclusionRectCount": 0,
         "repairs": []
       },
-      "calibrationSha256": "9eec12cb6f0b4c72c957beee23760ecd233410b911f0bbdc3c33fa5299eff41f"
+      "calibrationSha256": "cc0bd3c781acd0ddfa33d5596f13a5da4ab889d3112d79c225799e9f76c7ea0c"
     },
     {
       "uid": "0f329ffc-f031-448f-aaa0-4f4456f81298",
@@ -3658,7 +3886,7 @@
     },
     {
       "uid": "1b818098-53a5-4d54-8fb1-01bcdf9f4785",
-      "cardId": "MCC-018",
+      "cardId": "MCC-015",
       "name": "星能循环模块",
       "atlasPath": "atlases/1b818098-53a5-4d54-8fb1-01bcdf9f4785.png",
       "sourceAtlasSha256": "20f7f0eb2f604754b82991cfb5b24c705cd7152c302669513ab486bb696226cb",
@@ -3882,7 +4110,7 @@
         "exclusionRectCount": 0,
         "repairs": []
       },
-      "calibrationSha256": "8fea885798e91c958091c3c2709d6a27839cc359995cf302e867a9e0571105e6"
+      "calibrationSha256": "a0e6567c2f670159f55e5cc75839da0286624ed580d70c44d197bc36f484f183"
     },
     {
       "uid": "1bcd6c06-a63a-47ba-a9a5-62ef42c480e9",
@@ -4570,7 +4798,7 @@
     },
     {
       "uid": "21401534-7b13-41d1-a4c4-e52108726727",
-      "cardId": "MCC-012-01",
+      "cardId": "MCC-011-01",
       "name": "蜂群无人机幻影",
       "atlasPath": "atlases/21401534-7b13-41d1-a4c4-e52108726727.png",
       "sourceAtlasSha256": "c0ca631665916a19ae9b48bb66880c24e591ced4ed7db2c76f50d86d7006627b",
@@ -4794,7 +5022,7 @@
         "exclusionRectCount": 0,
         "repairs": []
       },
-      "calibrationSha256": "a9fc785f9d83d5d9755378f9c793a0e6a0bf82857385d241a03e122c29e772ac"
+      "calibrationSha256": "a3ad9cb7d96fa4eec0015b6f465c0af515905963dd40cb2f878bcce2ae2e69a0"
     },
     {
       "uid": "233e64f0-fc55-44a4-af3a-10222df336c4",
@@ -5254,7 +5482,7 @@
     },
     {
       "uid": "274a5d57-9246-4b40-a51a-3bc473e7193b",
-      "cardId": "MCC-012",
+      "cardId": "MCC-011",
       "name": "蜂群无人机",
       "atlasPath": "atlases/274a5d57-9246-4b40-a51a-3bc473e7193b.png",
       "sourceAtlasSha256": "e3fb6b7bdade79aa930a796c8809fafca5e99370cb84cf70fd599f33c0e17185",
@@ -5478,7 +5706,7 @@
         "exclusionRectCount": 0,
         "repairs": []
       },
-      "calibrationSha256": "2174373a4fc0a70cfb8c60d5024764cf1aafb6f0465604ec8e270efa69edc136"
+      "calibrationSha256": "23ea25842b3db5b2b27c452664c44c6efa2274b6f67f5216ed9ab708623e36a8"
     },
     {
       "uid": "2946ca82-3e15-40d8-93f8-55acfad43645",
@@ -5937,8 +6165,236 @@
       "calibrationSha256": "8ae7f74a72946d4e5ffd6831a34b483473adad1426ae3767ff1e9c2f3cca5ae1"
     },
     {
+      "uid": "2d33a151-418e-441a-8614-d3e4281d5b63",
+      "cardId": "MCC-025-01",
+      "name": "天庭机灵-重装型",
+      "atlasPath": "atlases/2d33a151-418e-441a-8614-d3e4281d5b63.png",
+      "sourceAtlasSha256": "3521d943bd21513cbca06725b2978ef0bb6168100c43d880cf664cf35cdc510a",
+      "atlasSha256": "3521d943bd21513cbca06725b2978ef0bb6168100c43d880cf664cf35cdc510a",
+      "bodyKind": "humanoid",
+      "artworkFacesRight": true,
+      "heightInTiles": 1.065722,
+      "groundOffsetInTiles": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "layout": {
+        "sourceWidth": 1254,
+        "sourceHeight": 1254,
+        "nominalCellHeight": 418,
+        "frames": [
+          {
+            "rect": {
+              "x": 0,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0789474
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0861244
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0789474
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0885167
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0861244
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0789474
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0885167
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0933014
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0861244
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          }
+        ],
+        "clips": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 3,
+            "loop": true
+          },
+          "move": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 6,
+            "loop": true
+          },
+          "hit": {
+            "frames": [
+              6
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "attack": {
+            "frames": [
+              7
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "effect": {
+            "frames": [
+              8
+            ],
+            "fps": 6,
+            "loop": false
+          }
+        }
+      },
+      "prompt": {
+        "style": "Create a transparent 3×3 nine-frame tactical-anime Chibi sprite atlas for Time Block Hero. The supplied Luolan golden atlas is the style and humanoid-proportion authority: approximately 2.8–3 heads tall, compact torso, substantial boots, confident dark ink, expressive anime eyes, clean controlled cel shading and readable layered costume detail. Preserve original character colours without sepia. Nonhumans retain species/vehicle anatomy and the same drawing language; huge machines need broad mass and strong engineered silhouettes, not infant anatomy. Card artwork defines identity only: ignore its portrait layout, environment, lighting and realistic proportions. Exactly one full character per equal cell, same 3/4 direction facing viewer-right and same scale throughout. Consistent body root and ground baseline, 15% empty transparent gutters around every pose. Keep complete hair, weapons, orbit rings and appendages inside each cell. Raw original colour RGBA; white paper edge and environment shadows are added by the renderer. Row-major order: idle×3, move×3, hit, attack, effect.",
+        "negative": "No sepia, yellow cast, realistic adult proportions, 3D toy render, Minecraft blocks, text, card frame, white baked border, floor, checkerboard, clipped weapon, inter-cell overlap, duplicated frame, oversized particle cloud or extra character.",
+        "base": "# Generation step 1: bulwarkPrompt\n\nCreate a production transparent 3x3 nine-frame 2D anime chibi sprite atlas. Reference1 is the style authority: dark ink contour, crisp interior strokes, 2-3 flat cel shades, hand-drawn miniature tactical anime. Reference2 is ONLY this robot's identity, equipment and colours, not its realistic rendering. There is no third reference. Keep white round head with two swept fins, black cyan-eyed faceplate, three cyan cheekmarks and amber core. No glossy plastic, 3D rendering, soft metallic gradients, photo texture, broad bloom. Each character about 2.7 heads tall. Regular equal square cells, same scale, stable floor root, 3/4 right facing. All equipment fully within cell with 15% transparent padding. Transparent PNG, no labels, grids, boxes, ground shadows, stickers or white outline. Top row: idle open eyes, tiny crouch/half blink, closed-eye blink. Middle row: genuinely animated WALK CYCLE. LEFT near-side arm BEHIND hip, near-side knee FORWARD, far knee BEHIND. CENTER passing step both knees close with one lifted. RIGHT NEAR-SIDE ARM FORWARD across chest, NEAR-SIDE KNEE BEHIND the hip toward lower LEFT, FAR knee FORWARD toward lower RIGHT. Middle left/right must exchange which leg leads; never use same forward leg in both. Do not mirror face/body. Bottom row: hit recoil protective posture, attack specific to equipment, active ability specific to equipment. Nine original drawings, no copied poses shifted. CHARACTER: Celestial Sprite Bulwark form. Same friendly round white head with two swept fins, but BIG broad heavy steel-blue double layered shoulder armour, white thick barrel forearms with shield plates, heavy broad boots, broad little chest and visible amber core. Much heavier silhouette than basic robot. Blue armour, white ceramic, warm amber lights. Upper row idle open eyes/half blink/closed eyes. Bottom row hit recoil behind one thick raised forearm, attack powerful short shoulder bash to right with fists braced, effect deploys BOTH shield-palms in front of chest, no giant projected VFX. Keep small details economical.\nCRITICAL animation instruction: IGNORE reference1 middle-row poses. For the middle LEFT frame, show the character's NEAR LEG bent backward, lifted behind its body, near arm forward. Middle CENTER feet nearly together. Middle RIGHT show the NEAR LEG planted in front, near arm back. The visible hip-to-knee connections must show OPPOSITE legs leading. Precisely 9 whole figures, and 15 percent padding inside EACH cell, no cut-off equipment.\n\n# Generation step 2: bulwarkGaitFixPrompt\n\nEdit this sprite atlas in ONE place only: redraw the character in MIDDLE ROW, LEFT COLUMN (walking frame 1). All other eight cells must remain unchanged, retain identical arrangement/scale/character design and native transparency. In this ONE character, replace the LEGS AND ARMS to create the opposite half of a walking stride: the NEAR leg is the leg attached to the hip on the LEFT side of the torso. Bend this near leg BACKWARD so its boot is lifted at the LEFT behind the body, exposing its sole at left. The FAR leg plants straight down slightly forward to RIGHT, carrying weight. Bring the NEAR arm forward over chest, far arm back. Make this a clear left-leg-back pose, NOT another forward kick. Face/body still looks right. Keep head and chest position/size, style, original bulky white/steel-blue BULWARK robot identity, large double-layer shoulder armour and thick shield forearms, dark ink outlines, flat cel colours exactly. No added effects or objects. Exactly nine cells, no labels, no boxes or floor/shadow.\n\n# Generation step 3: bulwarkAnatomyFixPrompt\n\nRepair an anatomical mistake in this 3x3 transparent sprite atlas, ONLY in MIDDLE ROW LEFT CELL. That one bulky blue/white robot currently appears to have THREE arms: an extra white forearm hangs diagonally backward at the far left under the big near shoulder, in addition to the proper near forearm across its chest and far clenched fist at right. REMOVE that extra backward-hanging far-left forearm entirely and replace that tiny region with transparent air or the torso as anatomically appropriate. Keep exactly TWO arms: near shoulder connects to the forearm held across chest, far shoulder connects to raised fist at image-right. Keep the BACKWARD-bent near leg with exposed boot sole at left completely unchanged. Do not alter the other eight cells or the grid, scale, root, artwork style or equipment. Native transparent background, clean ink contours and flat cel colours. No new effects.\n\n",
+        "notes": "2026-12-08 重绘；原生透明九帧，按新图重新校准。生成稿待用户美术验收。",
+        "actions": {
+          "idle": "Frames 0–2: calm ready pose, then subtle breath/half blink, then a full blink and cloth settling. Preserve body-root position, body size and equipment. Mechanical units use tiny servo/sensor changes; crystals subtly adjust facets/orbits. No special idle or celebration.",
+          "move": "Frames 3–5: clear stride A, passing pose, opposite stride B. Arms and legs exchange support, clothing follows movement. Keep the same body size and visible body root; do not merely translate duplicate drawings. Four-legged creatures cycle front/rear supports, hovering units lean and shift appendages, buildings use subtle activated/transport motion without inventing legs.",
+          "hit": "Frame 6: readable short recoil and protective gesture, same equipment and anatomy. No detached limbs, blood, damage numbers, external projectile or large effect cloud.",
+          "attack": "Frame 7: character-specific decisive strike/aim/bite to viewer-right. Keep the whole weapon and silhouette within its cell; no beam stretching into adjacent cells. Pose should communicate the attack before effects are added in-engine.",
+          "effect": "Frame 8: recognisable ability activation/command/charge pose. Small integrated core/sensor accents are allowed; no large VFX cloud, floor aura, extra character or text. Preserve character identity and proportions."
+        }
+      },
+      "processing": {
+        "version": "chibi-alpha-bake-v1",
+        "alphaClearedPixels": 0,
+        "exclusionRectCount": 0,
+        "repairs": []
+      },
+      "calibrationSha256": "b64a1ea630991b5c095c8d2ca9dc10ece38877a506a72b4686a4a34086052be4"
+    },
+    {
       "uid": "2d4d2da4-9358-485f-a2f5-be712ae86c9e",
-      "cardId": "MCC-005",
+      "cardId": "MCC-006",
       "name": "集群主脑-埃米莉丝",
       "atlasPath": "atlases/2d4d2da4-9358-485f-a2f5-be712ae86c9e.png",
       "sourceAtlasSha256": "9dd785059b72717e51e52928912fcaf9a4b9743126803dcccfcf0e1850daa908",
@@ -6162,7 +6618,7 @@
         "exclusionRectCount": 0,
         "repairs": []
       },
-      "calibrationSha256": "ea6c103cca66d3b73b4b522d738c8a95455e9bd2abe0b0ccf531c2f7474ccedf"
+      "calibrationSha256": "2bb104c3c95bc6d1bb112ce1283b9d9c9df747fd510985cbee6c93f99e740a5f"
     },
     {
       "uid": "2ec612a0-7c68-45a6-aaeb-d58c1f01c7dd",
@@ -9586,7 +10042,7 @@
     },
     {
       "uid": "5121261f-8b88-4bb0-b882-717b44188f74",
-      "cardId": "MCC-009-01",
+      "cardId": "MCC-008-01",
       "name": "飞升之剑-烬白",
       "atlasPath": "atlases/5121261f-8b88-4bb0-b882-717b44188f74.png",
       "sourceAtlasSha256": "810a3c8c2b1a018a35f4e0d189f8e90f45bc2578d7c0bd6bfc86f0fed42c4e13",
@@ -9810,7 +10266,7 @@
         "exclusionRectCount": 0,
         "repairs": []
       },
-      "calibrationSha256": "0f11f7e90176c83704ea6e3af953ac3771d32c5d6c505e59d77a8c2f1a2c515f"
+      "calibrationSha256": "016f9e03b2605ec9c944c4bab2c53807e7fa9d38000a7c37abda42d18f8fac6d"
     },
     {
       "uid": "602b4a3a-0b69-4816-80a0-94a66bd61d1b",
@@ -10269,6 +10725,234 @@
       "calibrationSha256": "85257a4f7349e8897a494626d6006505d5c84485575652f7dbf970c294a5bb56"
     },
     {
+      "uid": "634ce9a4-898f-4fee-9149-0b36cd2cef2c",
+      "cardId": "MCC-026-01",
+      "name": "天庭机灵-统御型",
+      "atlasPath": "atlases/634ce9a4-898f-4fee-9149-0b36cd2cef2c.png",
+      "sourceAtlasSha256": "2932d33973ef37e37095e2972e4bb51df390dcb8f606fc2b3fc462cb432d15c4",
+      "atlasSha256": "2932d33973ef37e37095e2972e4bb51df390dcb8f606fc2b3fc462cb432d15c4",
+      "bodyKind": "humanoid",
+      "artworkFacesRight": true,
+      "heightInTiles": 1.05744,
+      "groundOffsetInTiles": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "layout": {
+        "sourceWidth": 1254,
+        "sourceHeight": 1254,
+        "nominalCellHeight": 418,
+        "frames": [
+          {
+            "rect": {
+              "x": 0,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0717703
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0717703
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0717703
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.069378
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0789474
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.076555
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.1028708
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.1004785
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.1028708
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          }
+        ],
+        "clips": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 3,
+            "loop": true
+          },
+          "move": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 6,
+            "loop": true
+          },
+          "hit": {
+            "frames": [
+              6
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "attack": {
+            "frames": [
+              7
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "effect": {
+            "frames": [
+              8
+            ],
+            "fps": 6,
+            "loop": false
+          }
+        }
+      },
+      "prompt": {
+        "style": "Create a transparent 3×3 nine-frame tactical-anime Chibi sprite atlas for Time Block Hero. The supplied Luolan golden atlas is the style and humanoid-proportion authority: approximately 2.8–3 heads tall, compact torso, substantial boots, confident dark ink, expressive anime eyes, clean controlled cel shading and readable layered costume detail. Preserve original character colours without sepia. Nonhumans retain species/vehicle anatomy and the same drawing language; huge machines need broad mass and strong engineered silhouettes, not infant anatomy. Card artwork defines identity only: ignore its portrait layout, environment, lighting and realistic proportions. Exactly one full character per equal cell, same 3/4 direction facing viewer-right and same scale throughout. Consistent body root and ground baseline, 15% empty transparent gutters around every pose. Keep complete hair, weapons, orbit rings and appendages inside each cell. Raw original colour RGBA; white paper edge and environment shadows are added by the renderer. Row-major order: idle×3, move×3, hit, attack, effect.",
+        "negative": "No sepia, yellow cast, realistic adult proportions, 3D toy render, Minecraft blocks, text, card frame, white baked border, floor, checkerboard, clipped weapon, inter-cell overlap, duplicated frame, oversized particle cloud or extra character.",
+        "base": "# Generation step 1: commandPrompt\n\nCreate one original production game sprite atlas on native transparency: equal 3 by 3 grid, NINE whole drawings of Celestial Sprite COMMAND form, complete equipment never cropped, large transparent gutters around every figure. No text, lines, boxes, floor, cast shadows, border or sticker stroke.\nUse image1 only as DRAWING STYLE reference: bold deep-dark ink outlines, 2-3 flat cel tones, clean miniature anime, paper-like flat shapes. No realism, plastic gloss, soft gradients or 3D shading. Image2 gives CHARACTER IDENTITY ONLY: original white/cobalt round robot with twin swept fins, black face screen and cyan eyes/cheekticks, amber chest core, engineered purple-indigo segmented cape with gold clasps, small GOLD command baton with plain amber terminal, 3 floating segmented communications crown plates just above fins. Simplify crown to three sturdy flat shapes, no orbiting satellites or particle cloud. Heroic intelligent small robot, about 2.7 heads tall, not adult body. Same size, root and front-three-quarter right orientation for every cell.\nNine actions, read left-to-right:\n1. relaxed alert standing holding baton close.\n2. subtle body compression, half blink, baton sameplace.\n3. closed eyes brief blink, quiet return upright.\n4. Walking pose A: character's nearer LEFT thigh projects FORWARD to image-right, near boot planted forward, rear leg bent backward to left. NEAR ARM swings back left; far arm holding baton forward. This is a long stride.\n5. Passing pose: near leg vertical under hips, far knee bent in front, baton tucked.\n6. Walking pose B: OPPOSITE LEADING LEG to pose4. Near LEFT thigh extends BACKWARD to image-left, near knee bent behind body, far right leg extends forward to image-right. Near arm swings forward across chest. Baton held near body. Near leg in pose6 points LEFT, near leg in pose4 points RIGHT. Make the reversed connection visibly obvious. Do not copy any poses from style atlas. Never mirror the head or cape.\n7. Hit: bent recoil shielding face with forearm, baton retained.\n8. Attack: deliberate low baton thrust to right, planted wide legs.\n9. Effect: baton raised diagonally beside head and free open palm held forward, cape panels slightly spread, crown holds together. No large magic flare.\nAtlas has consistent scale/ground root with 15% free alpha margin for each cell; equipment stays close within cell. Keep visual design identical across all nine drawings.\n\n# Generation step 2: commandGaitFixPrompt\n\nEdit this sprite atlas in ONE place only: redraw the character in MIDDLE ROW, LEFT COLUMN (walking frame 1). All other eight cells must remain unchanged, retain identical arrangement/scale/character design and native transparency. In this ONE character, replace the LEGS AND ARMS to create the opposite half of a walking stride: the NEAR leg is the leg attached to the hip on the LEFT side of the torso. Bend this near leg BACKWARD so its boot is lifted at the LEFT behind the body, exposing its sole at left. The FAR leg plants straight down slightly forward to RIGHT, carrying weight. The near arm can swing forward gently; the far hand continues holding its gold baton close beside the chest, preserve two arms only. Make this a clear left-leg-back pose, NOT another forward kick. Face/body still looks right. Keep head and chest position/size, style, original COMMAND robot identity, purple-indigo segmented cape, floating three-piece communications crown, gold baton held by the far hand, dark ink outlines, flat cel colours exactly. No added effects or objects. Exactly nine cells, no labels, no boxes or floor/shadow.\n\n# Generation step 3: commandCleanPrompt\n\nClean this nine-frame transparent sprite atlas without redesigning any character or changing any pose. Remove ALL glowing clouds, particle speckles, red/yellow fuzzy pixels and light haze surrounding the floating three-piece communications crown, baton tip and around bodies in EVERY cell. The crown must be just three discrete SOLID mechanical plates with black ink edges and flat gold insets, floating in perfectly empty transparent air. Baton tip must be a SOLID small amber orb with ink outline, not glowing haze. No bloom, dust, sparks or particles anywhere. Preserve the original transparent background, nine equal cells, robot designs, actual flat colour surfaces, all walking leg poses, hand poses and exact layout. Replace only unwanted surrounding haze with alpha. In the top row leave clear free space ABOVE the crown; nothing may touch top image edge. Keep 15% transparent safety gutter around every complete figure, make each crown closer to its head if needed so all crowns are fully contained. Do not add boxes, labels, shadow, ground or borders.\n\n",
+        "notes": "2026-12-08 重绘；原生透明九帧，按新图重新校准。生成稿待用户美术验收。",
+        "actions": {
+          "idle": "Frames 0–2: calm ready pose, then subtle breath/half blink, then a full blink and cloth settling. Preserve body-root position, body size and equipment. Mechanical units use tiny servo/sensor changes; crystals subtly adjust facets/orbits. No special idle or celebration.",
+          "move": "Frames 3–5: clear stride A, passing pose, opposite stride B. Arms and legs exchange support, clothing follows movement. Keep the same body size and visible body root; do not merely translate duplicate drawings. Four-legged creatures cycle front/rear supports, hovering units lean and shift appendages, buildings use subtle activated/transport motion without inventing legs.",
+          "hit": "Frame 6: readable short recoil and protective gesture, same equipment and anatomy. No detached limbs, blood, damage numbers, external projectile or large effect cloud.",
+          "attack": "Frame 7: character-specific decisive strike/aim/bite to viewer-right. Keep the whole weapon and silhouette within its cell; no beam stretching into adjacent cells. Pose should communicate the attack before effects are added in-engine.",
+          "effect": "Frame 8: recognisable ability activation/command/charge pose. Small integrated core/sensor accents are allowed; no large VFX cloud, floor aura, extra character or text. Preserve character identity and proportions."
+        }
+      },
+      "processing": {
+        "version": "chibi-alpha-bake-v1",
+        "alphaClearedPixels": 0,
+        "exclusionRectCount": 0,
+        "repairs": []
+      },
+      "calibrationSha256": "cd35d5b67f88a72c8b44a0a4069c898090ba450b64f2769a0582365eaa312534"
+    },
+    {
       "uid": "63699e58-6aa0-4012-b096-364a7cff20e7",
       "cardId": "SA-004",
       "name": "遗忘团长德雷克",
@@ -10498,8 +11182,8 @@
     },
     {
       "uid": "675083cf-30bf-49c8-b7bf-d18fe67fe493",
-      "cardId": "MCC-006",
-      "name": "上位天使-炮台巡游者",
+      "cardId": "MCC-027",
+      "name": "战斗天使-炮台巡游者",
       "atlasPath": "atlases/675083cf-30bf-49c8-b7bf-d18fe67fe493.png",
       "sourceAtlasSha256": "9666e3dcff018b481ebe3bbc5d3aef156e76de715ffd083f8067fea49043b86a",
       "atlasSha256": "9666e3dcff018b481ebe3bbc5d3aef156e76de715ffd083f8067fea49043b86a",
@@ -10722,7 +11406,7 @@
         "exclusionRectCount": 0,
         "repairs": []
       },
-      "calibrationSha256": "0fec7f6f6b9825c7e2a0ffd59d8820a3ff7fabdba09a915add525fc9c2c8a772"
+      "calibrationSha256": "40d20408a357d4d195da87cecffe0d14e9249434d053c176f43726315a8bd314"
     },
     {
       "uid": "69f1c181-ade4-485e-9923-e5949cda7f93",
@@ -11410,8 +12094,8 @@
     },
     {
       "uid": "731b9886-bc52-4778-b3ea-3ec7319b5d12",
-      "cardId": "MCC-007",
-      "name": "天使-星光开悟者",
+      "cardId": "MCC-020",
+      "name": "星光开悟者",
       "atlasPath": "atlases/731b9886-bc52-4778-b3ea-3ec7319b5d12.png",
       "sourceAtlasSha256": "de905817cfdfd735ae42d444e185d5cc08762fefe77dd730d7db5ec7bd6bda21",
       "atlasSha256": "de905817cfdfd735ae42d444e185d5cc08762fefe77dd730d7db5ec7bd6bda21",
@@ -11634,11 +12318,11 @@
         "exclusionRectCount": 0,
         "repairs": []
       },
-      "calibrationSha256": "9e3503afc14707e762f02d6cc125c09a4f5d056e911965886b66a94a190927f9"
+      "calibrationSha256": "2aadd84f5525f9745f6d22fcc94c46b354e13eea3940defd8a0e65f2e7a33674"
     },
     {
       "uid": "7522e0e5-1fb6-4a32-914d-992aab4e3c62",
-      "cardId": "MCC-020",
+      "cardId": "MCC-028",
       "name": "上位天使-神谕者",
       "atlasPath": "atlases/7522e0e5-1fb6-4a32-914d-992aab4e3c62.png",
       "sourceAtlasSha256": "885a7ce53a60d644bed1e0f11fe81d033f9de0d11967d43b703fc385bb3b99eb",
@@ -11862,7 +12546,7 @@
         "exclusionRectCount": 0,
         "repairs": []
       },
-      "calibrationSha256": "6878811dff9607c6b2ee9e62406b670c2ddc8e18cf10064b53157d3d451beff3"
+      "calibrationSha256": "692008dd2165e7e6e27bc1a211cf37be56a58564f679b7a58659c0f8d7fc963b"
     },
     {
       "uid": "774620fa-d879-4c02-8c43-bde70f4c2bb3",
@@ -12094,7 +12778,7 @@
     },
     {
       "uid": "7b3a2e75-79de-4c35-8bf1-29a4987c8187",
-      "cardId": "MCC-003",
+      "cardId": "MCC-004",
       "name": "天御MCP枢纽",
       "atlasPath": "atlases/7b3a2e75-79de-4c35-8bf1-29a4987c8187.png",
       "sourceAtlasSha256": "f28c2f13315cb5a3539132032aa6fea0e9750ff8053b35e6c61a63cf19d19879",
@@ -12318,11 +13002,11 @@
         "exclusionRectCount": 0,
         "repairs": []
       },
-      "calibrationSha256": "4f24bb57a57783e807989b39c91b0b5dfa679a7fe096c468a09bed076495b440"
+      "calibrationSha256": "6feab3aa4d494f8ec917f7a56b7759644bb673041473a640aa566a150fff307c"
     },
     {
       "uid": "84ae8db2-69df-4ffb-9010-16d3551eda58",
-      "cardId": "MCC-002",
+      "cardId": "MCC-003",
       "name": "星光运输管线",
       "atlasPath": "atlases/84ae8db2-69df-4ffb-9010-16d3551eda58.png",
       "sourceAtlasSha256": "c8ca5c26919f7ab5cb3693a08f9124564078f09bd4a9c061be5c409710a7cef9",
@@ -12546,7 +13230,7 @@
         "exclusionRectCount": 0,
         "repairs": []
       },
-      "calibrationSha256": "e0809bdd45da30e5cf9d601070cf5875f9c9d9c9b4b9f6283751f94b828df892"
+      "calibrationSha256": "8bbc65244982ea0f00b5a457620216fb12b2d869c0d3c772d9c887bf0e0fdeae"
     },
     {
       "uid": "8e486b7d-4654-40fb-baf5-c52b38010dd4",
@@ -12778,7 +13462,7 @@
     },
     {
       "uid": "8f084b1a-e770-413d-800e-61165fc3b4d9",
-      "cardId": "MCC-010",
+      "cardId": "MCC-009",
       "name": "借时蜉蝣",
       "atlasPath": "atlases/8f084b1a-e770-413d-800e-61165fc3b4d9.png",
       "sourceAtlasSha256": "5b8e3f89b4ad20b3ed1975e06965969c9ddefd9c19b546b6dd262c5a848a9625",
@@ -13002,7 +13686,463 @@
         "exclusionRectCount": 0,
         "repairs": []
       },
-      "calibrationSha256": "7ded84442ee4fe604eaea4a36ce9853b51ae093c43ed0da5a301fc921eb5747c"
+      "calibrationSha256": "392f990abdaec068c17825136ef96c4805b9b2e316af8d25ecfd5b7c8f6db262"
+    },
+    {
+      "uid": "93edf25f-e7a5-4630-b9f3-b8d12ff853bc",
+      "cardId": "MCC-030",
+      "name": "「导师」",
+      "atlasPath": "atlases/93edf25f-e7a5-4630-b9f3-b8d12ff853bc.png",
+      "sourceAtlasSha256": "1294e7465139ff609abdd38780a31a96bcc863bb1393d5fda818904e23627baa",
+      "atlasSha256": "1294e7465139ff609abdd38780a31a96bcc863bb1393d5fda818904e23627baa",
+      "bodyKind": "humanoid",
+      "artworkFacesRight": true,
+      "heightInTiles": 1.182005,
+      "groundOffsetInTiles": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "layout": {
+        "sourceWidth": 1254,
+        "sourceHeight": 1254,
+        "nominalCellHeight": 418,
+        "frames": [
+          {
+            "rect": {
+              "x": 0,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5640000000000001,
+              "y": 0.04423437500000005
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0430622
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.436,
+              "y": 0.040234375000000044
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0526316
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0478469
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0502392
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0526316
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0502392
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0478469
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          }
+        ],
+        "clips": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 3,
+            "loop": true
+          },
+          "move": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 6,
+            "loop": true
+          },
+          "hit": {
+            "frames": [
+              6
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "attack": {
+            "frames": [
+              7
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "effect": {
+            "frames": [
+              8
+            ],
+            "fps": 6,
+            "loop": false
+          }
+        }
+      },
+      "prompt": {
+        "style": "Create a transparent 3×3 nine-frame tactical-anime Chibi sprite atlas for Time Block Hero. The supplied Luolan golden atlas is the style and humanoid-proportion authority: approximately 2.8–3 heads tall, compact torso, substantial boots, confident dark ink, expressive anime eyes, clean controlled cel shading and readable layered costume detail. Preserve original character colours without sepia. Nonhumans retain species/vehicle anatomy and the same drawing language; huge machines need broad mass and strong engineered silhouettes, not infant anatomy. Card artwork defines identity only: ignore its portrait layout, environment, lighting and realistic proportions. Exactly one full character per equal cell, same 3/4 direction facing viewer-right and same scale throughout. Consistent body root and ground baseline, 15% empty transparent gutters around every pose. Keep complete hair, weapons, orbit rings and appendages inside each cell. Raw original colour RGBA; white paper edge and environment shadows are added by the renderer. Row-major order: idle×3, move×3, hit, attack, effect.",
+        "negative": "No sepia, yellow cast, realistic adult proportions, 3D toy render, Minecraft blocks, text, card frame, white baked border, floor, checkerboard, clipped weapon, inter-cell overlap, duplicated frame, oversized particle cloud or extra character.",
+        "base": "# Generation step 1: mentorPrompt\n\nUse case: stylized-concept game sprite atlas. Create a transparent square 3x3 atlas of NINE full-body drawings of THE MENTOR advanced robot from reference2.\nSTYLE from reference1 only: handdrawn 2D chibi anime with deep near-black outlines, bold economical shape language, crisp 2-3 cel-shadow planes, flat ivory/navy/graphite colours and small gold/cyan accents. NO photo texture, no airbrush, no chrome reflections, NO 3D toy aesthetic.\nMentor must remain an advanced mature robot: angular beaklike white helm with swept sharp rear crest and narrow cyan visor, broad layered ivory shoulder armour, deep navy broad chest, graphite joints, segmented navy armoured skirt panels, articulate hands and broad boots, stacked vertical back memory plates kept close and compact. No round baby face or screen smile, no other robots. Translate adult mechanical anatomy into three-head-tall CHIBI proportions (oversized angular helmet, compact torso, short stout legs), never miniature adult proportions. Design recognisably the same every frame. Serious commanding body language.\nExactly nine equal square cells on native clear alpha. Same scale, fixed camera front-three-quarter right, root/floor line fixed, 15% transparent margin within each cell including back crest and fingers. No cast shadows, ground, labels, lines, panel boxes, white sticker edge, background.\nTop row: quiet idle hands at sides eyes open; tiny breathing compression and visor narrowed; slight return and blink visor nearly closed. Idle subtle.\nMiddle row three WALK phases: A RIGHT FOOT LEADS, near left foot trailing behind to image-left; near left arm swings forward to image-right. B passing pose feet under hips with one knee lifted. C LEFT FOOT LEADS, near left boot extends toward image-right; near left arm swings behind hip toward image-left. The visible near thigh must point BACK in A, FORWARD in C. Never repeat same leading leg. Preserve face heading.\nBottom: hit defensive flinch forearm covers torso; attack grounded precise palm strike toward right; effect both open hands arranging one tiny cyan geometric data cube near chest. No oversized light cloud or particles.\n\n# Generation step 2: mentorGaitFixPrompt\n\nEdit this sprite atlas in ONE place only: redraw the character in MIDDLE ROW, LEFT COLUMN (walking frame 1). All other eight cells must remain unchanged, retain identical arrangement/scale/character design and native transparency. In this ONE character, replace the LEGS AND ARMS to create the opposite half of a walking stride: the NEAR leg is the leg attached to the hip on the LEFT side of the torso. Bend this near leg BACKWARD so its boot is lifted at the LEFT behind the body, exposing its sole at left. The FAR leg plants straight down slightly forward to RIGHT, carrying weight. Bring the NEAR arm forward over chest, far arm back. Make this a clear left-leg-back pose, NOT another forward kick. Face/body still looks right. Keep head and chest position/size, style, original advanced angular white/navy MENTOR mecha identity, angular swept helmet, narrow cyan visor, layered armour, back memory plates and short dark skirt panels, dark ink outlines, flat cel colours exactly. No added effects or objects. Exactly nine cells, no labels, no boxes or floor/shadow.\n\n",
+        "notes": "2026-12-08 重绘；原生透明九帧，按新图重新校准。生成稿待用户美术验收。",
+        "actions": {
+          "idle": "Frames 0–2: calm ready pose, then subtle breath/half blink, then a full blink and cloth settling. Preserve body-root position, body size and equipment. Mechanical units use tiny servo/sensor changes; crystals subtly adjust facets/orbits. No special idle or celebration.",
+          "move": "Frames 3–5: clear stride A, passing pose, opposite stride B. Arms and legs exchange support, clothing follows movement. Keep the same body size and visible body root; do not merely translate duplicate drawings. Four-legged creatures cycle front/rear supports, hovering units lean and shift appendages, buildings use subtle activated/transport motion without inventing legs.",
+          "hit": "Frame 6: readable short recoil and protective gesture, same equipment and anatomy. No detached limbs, blood, damage numbers, external projectile or large effect cloud.",
+          "attack": "Frame 7: character-specific decisive strike/aim/bite to viewer-right. Keep the whole weapon and silhouette within its cell; no beam stretching into adjacent cells. Pose should communicate the attack before effects are added in-engine.",
+          "effect": "Frame 8: recognisable ability activation/command/charge pose. Small integrated core/sensor accents are allowed; no large VFX cloud, floor aura, extra character or text. Preserve character identity and proportions."
+        }
+      },
+      "processing": {
+        "version": "chibi-alpha-bake-v1",
+        "alphaClearedPixels": 0,
+        "exclusionRectCount": 0,
+        "repairs": []
+      },
+      "calibrationSha256": "35fe0b33a4d679601bb5e23421c4703ddf59abfa777312a1920112bb599d8a23"
+    },
+    {
+      "uid": "95cafaa8-76d6-44a7-a054-bc7f7547de55",
+      "cardId": "SA-021",
+      "name": "「魅影」薇薇安",
+      "atlasPath": "atlases/95cafaa8-76d6-44a7-a054-bc7f7547de55.png",
+      "sourceAtlasSha256": "6b571a937ec1a0b9d27d076d0218302143278d130213b8c5f83ce4e704abe4f0",
+      "atlasSha256": "6b571a937ec1a0b9d27d076d0218302143278d130213b8c5f83ce4e704abe4f0",
+      "bodyKind": "humanoid",
+      "artworkFacesRight": true,
+      "heightInTiles": 1.097778,
+      "groundOffsetInTiles": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "layout": {
+        "sourceWidth": 1254,
+        "sourceHeight": 1254,
+        "nominalCellHeight": 418,
+        "frames": [
+          {
+            "rect": {
+              "x": 0,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.544,
+              "y": 0.018234375000000025
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.48,
+              "y": 0.020234375000000027
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.41600000000000004,
+              "y": 0.02223437500000003
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0430622
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0311005
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0287081
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0406699
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0478469
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0382775
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          }
+        ],
+        "clips": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 3,
+            "loop": true
+          },
+          "move": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 6,
+            "loop": true
+          },
+          "hit": {
+            "frames": [
+              6
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "attack": {
+            "frames": [
+              7
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "effect": {
+            "frames": [
+              8
+            ],
+            "fps": 6,
+            "loop": false
+          }
+        }
+      },
+      "prompt": {
+        "style": "Create a transparent 3×3 nine-frame tactical-anime Chibi sprite atlas for Time Block Hero. The supplied Luolan golden atlas is the style and humanoid-proportion authority: approximately 2.8–3 heads tall, compact torso, substantial boots, confident dark ink, expressive anime eyes, clean controlled cel shading and readable layered costume detail. Preserve original character colours without sepia. Nonhumans retain species/vehicle anatomy and the same drawing language; huge machines need broad mass and strong engineered silhouettes, not infant anatomy. Card artwork defines identity only: ignore its portrait layout, environment, lighting and realistic proportions. Exactly one full character per equal cell, same 3/4 direction facing viewer-right and same scale throughout. Consistent body root and ground baseline, 15% empty transparent gutters around every pose. Keep complete hair, weapons, orbit rings and appendages inside each cell. Raw original colour RGBA; white paper edge and environment shadows are added by the renderer. Row-major order: idle×3, move×3, hit, attack, effect.",
+        "negative": "No sepia, yellow cast, realistic adult proportions, 3D toy render, Minecraft blocks, text, card frame, white baked border, floor, checkerboard, clipped weapon, inter-cell overlap, duplicated frame, oversized particle cloud or extra character.",
+        "base": "Use case style-transfer. Production transparent RGBA 3x3 nine-pose chibi sprite atlas. Reference1 style target: bold dark clean ink, expressive anime face, large head/compact torso, chunky boots, 2.8-head chibi proportions, precise controlled 2-tone cel shading. Reference2 identity only: Vivian Phantom, adult female covert agent, asymmetrical short mauve hair with one undercut, purple eyes, tiny black earpiece, dark green long coat with maroon lining, fitted black tactical undersuit, straps/buckles, gloves, tall boots, compact pistol in right hand. Exclude her three spectral doubles and all background; one single real character per cell. Do not imitate cinematic realistic proportions.\nEqual invisible 3x3 cells; camera 3/4 right, consistent scale and root, complete body in middle75% of each cell, generous transparent separation. Top row idle: confident relaxed pistol low, slight breath halfblink, closed-eye blink. Middle row walking: frame3 near leg bent BACK behind body with sole visible to left, far leg steps FORWARD right, near arm forward; frame4 passing both boots near under hips; frame5 near leg stretched FORWARD right with far leg back, near arm behind. Exaggerate opposite leg silhouette and coat swing, do not repeat same leading leg. Bottom row: recoils shielding forehead; crouched forward pistol aiming attack with no muzzle flash; upright activates wrist hologram with small light only, other palm extended. Hair, costume, face and scale consistent across9.\nNo floor/shadow, sticker border, outlines around cell, text, labels, companions, ghost bodies, big VFX. Crisp hand-drawn anime chibi, not glossy 3D toy. True transparent background.\n",
+        "notes": "2026-12-08 重绘；原生透明九帧，按新图重新校准。生成稿待用户美术验收。",
+        "actions": {
+          "idle": "Frames 0–2: calm ready pose, then subtle breath/half blink, then a full blink and cloth settling. Preserve body-root position, body size and equipment. Mechanical units use tiny servo/sensor changes; crystals subtly adjust facets/orbits. No special idle or celebration.",
+          "move": "Frames 3–5: clear stride A, passing pose, opposite stride B. Arms and legs exchange support, clothing follows movement. Keep the same body size and visible body root; do not merely translate duplicate drawings. Four-legged creatures cycle front/rear supports, hovering units lean and shift appendages, buildings use subtle activated/transport motion without inventing legs.",
+          "hit": "Frame 6: readable short recoil and protective gesture, same equipment and anatomy. No detached limbs, blood, damage numbers, external projectile or large effect cloud.",
+          "attack": "Frame 7: character-specific decisive strike/aim/bite to viewer-right. Keep the whole weapon and silhouette within its cell; no beam stretching into adjacent cells. Pose should communicate the attack before effects are added in-engine.",
+          "effect": "Frame 8: recognisable ability activation/command/charge pose. Small integrated core/sensor accents are allowed; no large VFX cloud, floor aura, extra character or text. Preserve character identity and proportions."
+        }
+      },
+      "processing": {
+        "version": "chibi-alpha-bake-v1",
+        "alphaClearedPixels": 0,
+        "exclusionRectCount": 0,
+        "repairs": []
+      },
+      "calibrationSha256": "62c1b25a5bdd2473e72d85068b968c9eaa4c6ea435a8284add5cb7cc67452ccd"
     },
     {
       "uid": "97538b9d-68f1-4a74-861c-3b6a517890ba",
@@ -15742,7 +16882,7 @@
     },
     {
       "uid": "b6326476-ec83-478d-afcd-91b3cec23740",
-      "cardId": "MCC-014",
+      "cardId": "MCC-012",
       "name": "天使-家园守护者",
       "atlasPath": "atlases/b6326476-ec83-478d-afcd-91b3cec23740.png",
       "sourceAtlasSha256": "b66e0b554f06cc7755a291207dde94ac770a17a1c09526c78cf7e5a420d076fa",
@@ -15966,7 +17106,7 @@
         "exclusionRectCount": 0,
         "repairs": []
       },
-      "calibrationSha256": "ae4d406140acfb3c50274d3d977df25931ea63d53806e3414bb3a8bae4576b68"
+      "calibrationSha256": "979d329417bd3f0e8b4f60f0c02eccef5c66d25c586a8478bdf8aeb16ab5f996"
     },
     {
       "uid": "b85a69b8-6241-45c9-a168-a10282390c44",
@@ -16423,6 +17563,234 @@
         "repairs": []
       },
       "calibrationSha256": "52a9ddc0ffde2b4e4c00505ffbac9e4398c91746f72ab1d3605ea804e78c52ee"
+    },
+    {
+      "uid": "bdf7df39-7bd9-4b07-843a-e77ff04928ce",
+      "cardId": "MCC-024-01",
+      "name": "天庭机灵-强袭型",
+      "atlasPath": "atlases/bdf7df39-7bd9-4b07-843a-e77ff04928ce.png",
+      "sourceAtlasSha256": "15a18c332d429221c4c8f3e79a1d584aa930616de48e8131fc7630dc503b6949",
+      "atlasSha256": "15a18c332d429221c4c8f3e79a1d584aa930616de48e8131fc7630dc503b6949",
+      "bodyKind": "humanoid",
+      "artworkFacesRight": true,
+      "heightInTiles": 0.934078,
+      "groundOffsetInTiles": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "layout": {
+        "sourceWidth": 1254,
+        "sourceHeight": 1254,
+        "nominalCellHeight": 418,
+        "frames": [
+          {
+            "rect": {
+              "x": 0,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.578,
+              "y": 0.07023437499999996
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.069378
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.452,
+              "y": 0.07223437500000007
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0741627
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0741627
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0741627
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0909091
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0813397
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0861244
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          }
+        ],
+        "clips": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 3,
+            "loop": true
+          },
+          "move": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 6,
+            "loop": true
+          },
+          "hit": {
+            "frames": [
+              6
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "attack": {
+            "frames": [
+              7
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "effect": {
+            "frames": [
+              8
+            ],
+            "fps": 6,
+            "loop": false
+          }
+        }
+      },
+      "prompt": {
+        "style": "Create a transparent 3×3 nine-frame tactical-anime Chibi sprite atlas for Time Block Hero. The supplied Luolan golden atlas is the style and humanoid-proportion authority: approximately 2.8–3 heads tall, compact torso, substantial boots, confident dark ink, expressive anime eyes, clean controlled cel shading and readable layered costume detail. Preserve original character colours without sepia. Nonhumans retain species/vehicle anatomy and the same drawing language; huge machines need broad mass and strong engineered silhouettes, not infant anatomy. Card artwork defines identity only: ignore its portrait layout, environment, lighting and realistic proportions. Exactly one full character per equal cell, same 3/4 direction facing viewer-right and same scale throughout. Consistent body root and ground baseline, 15% empty transparent gutters around every pose. Keep complete hair, weapons, orbit rings and appendages inside each cell. Raw original colour RGBA; white paper edge and environment shadows are added by the renderer. Row-major order: idle×3, move×3, hit, attack, effect.",
+        "negative": "No sepia, yellow cast, realistic adult proportions, 3D toy render, Minecraft blocks, text, card frame, white baked border, floor, checkerboard, clipped weapon, inter-cell overlap, duplicated frame, oversized particle cloud or extra character.",
+        "base": "# Generation step 1: assaultPrompt\n\nCreate a production transparent 3x3 nine-frame 2D anime chibi sprite atlas. Reference1 is the style authority: dark ink contour, crisp interior strokes, 2-3 flat cel shades, hand-drawn miniature tactical anime. Reference2 is ONLY this robot's identity, equipment and colours, not its realistic rendering. Reference3 is its basic family body drawn in the desired cel style; keep family head, cyan screen eyes, cheekmarks and amber chestcore, but entirely redraw correct distinct action poses. No glossy plastic, 3D rendering, soft metallic gradients, photo texture, broad bloom. Each character about 2.7 heads tall. Regular equal square cells, same scale, stable floor root, 3/4 right facing. All equipment fully within cell with 15% transparent padding. Transparent PNG, no labels, grids, boxes, ground shadows, stickers or white outline. Top row: idle open eyes, tiny crouch/half blink, closed-eye blink. Middle row: genuinely animated WALK CYCLE. LEFT near-side arm BEHIND hip, near-side knee FORWARD, far knee BEHIND. CENTER passing step both knees close with one lifted. RIGHT NEAR-SIDE ARM FORWARD across chest, NEAR-SIDE KNEE BEHIND the hip toward lower LEFT, FAR knee FORWARD toward lower RIGHT. Middle left/right must exchange which leg leads; never use same forward leg in both. Do not mirror face/body. Bottom row: hit recoil protective posture, attack specific to equipment, active ability specific to equipment. Nine original drawings, no copied poses shifted. CHARACTER: Celestial Sprite Assault form. White/cobalt shell with highly visible red-orange accelerator vents on two swept shoulder thruster pods; slim sharp armoured boots and compact twin forearm pulse cannons (hands still present). Angry determined cyan screen eyes. Keep distinctive swept head fins. Reduce panel detail to chunky clear shapes. Its role reads speedy striking robot, not basic model or heavyweight. Bottom hit recoils on one bent knee, bottom attack aims both arm cannons toward right in grounded wide stance with only a tiny orange muzzle accent, bottom ability crouches charging shoulder boosters with forearms drawn back, NO giant plume. Use red-orange accents confidently so assault reads separately from base.\n\n# Generation step 2: assaultGaitFixPrompt\n\nEdit this sprite atlas in ONE place only: redraw the character in MIDDLE ROW, LEFT COLUMN (walking frame 1). All other eight cells must remain unchanged, retain identical arrangement/scale/character design and native transparency. In this ONE character, replace the LEGS AND ARMS to create the opposite half of a walking stride: the NEAR leg is the leg attached to the hip on the LEFT side of the torso. Bend this near leg BACKWARD so its boot is lifted at the LEFT behind the body, exposing its sole at left. The FAR leg plants straight down slightly forward to RIGHT, carrying weight. Bring the NEAR arm forward over chest, far arm back. Make this a clear left-leg-back pose, NOT another forward kick. Face/body still looks right. Keep head and chest position/size, style, original white/cobalt ASSAULT robot identity, shoulder booster pods with orange vents and forearm cannons, dark ink outlines, flat cel colours exactly. No added effects or objects. Exactly nine cells, no labels, no boxes or floor/shadow.\n\n",
+        "notes": "2026-12-08 重绘；原生透明九帧，按新图重新校准。生成稿待用户美术验收。",
+        "actions": {
+          "idle": "Frames 0–2: calm ready pose, then subtle breath/half blink, then a full blink and cloth settling. Preserve body-root position, body size and equipment. Mechanical units use tiny servo/sensor changes; crystals subtly adjust facets/orbits. No special idle or celebration.",
+          "move": "Frames 3–5: clear stride A, passing pose, opposite stride B. Arms and legs exchange support, clothing follows movement. Keep the same body size and visible body root; do not merely translate duplicate drawings. Four-legged creatures cycle front/rear supports, hovering units lean and shift appendages, buildings use subtle activated/transport motion without inventing legs.",
+          "hit": "Frame 6: readable short recoil and protective gesture, same equipment and anatomy. No detached limbs, blood, damage numbers, external projectile or large effect cloud.",
+          "attack": "Frame 7: character-specific decisive strike/aim/bite to viewer-right. Keep the whole weapon and silhouette within its cell; no beam stretching into adjacent cells. Pose should communicate the attack before effects are added in-engine.",
+          "effect": "Frame 8: recognisable ability activation/command/charge pose. Small integrated core/sensor accents are allowed; no large VFX cloud, floor aura, extra character or text. Preserve character identity and proportions."
+        }
+      },
+      "processing": {
+        "version": "chibi-alpha-bake-v1",
+        "alphaClearedPixels": 0,
+        "exclusionRectCount": 0,
+        "repairs": []
+      },
+      "calibrationSha256": "65a65e37dd43a732be853713459da6de99a1132da7fb8b55af484e0f0f7d794e"
     },
     {
       "uid": "bf071411-bdf6-41bb-847f-0e836ffffa17",
@@ -16882,7 +18250,7 @@
     },
     {
       "uid": "c1a2c9af-3f22-4f77-993c-c6e4b1732695",
-      "cardId": "MCC-009",
+      "cardId": "MCC-008",
       "name": "迷离之剑-烬白",
       "atlasPath": "atlases/c1a2c9af-3f22-4f77-993c-c6e4b1732695.png",
       "sourceAtlasSha256": "35229c1c3800de2c46db0cef8e8808bcb4c813556f5b95ea154a324ff6542ea8",
@@ -17106,7 +18474,7 @@
         "exclusionRectCount": 0,
         "repairs": []
       },
-      "calibrationSha256": "ede49e5110b90a8e55ab59feeed402df81753e7444867355a7e518c63823c505"
+      "calibrationSha256": "596498053ec9d63a0af9e698ff84dd9d5a0fab3a16ea3d2f80bcf4e3a9d7fd1a"
     },
     {
       "uid": "c5972274-f51c-4859-ae8a-cd1f5739d941",
@@ -18019,6 +19387,234 @@
         "repairs": []
       },
       "calibrationSha256": "b6576dd447db83b2c17ee835445b4c84c7768e3ff89f276fa5d3d21ecf24d050"
+    },
+    {
+      "uid": "ca89907e-39d3-4a97-99e8-f79c2d2a68b6",
+      "cardId": "MCC-029",
+      "name": "数据天使-阿尔比零",
+      "atlasPath": "atlases/ca89907e-39d3-4a97-99e8-f79c2d2a68b6.png",
+      "sourceAtlasSha256": "dc6c574c95f9a744fc4ced528cdeee9e8b5c2e1e740b9be513b8d611c94c5bf9",
+      "atlasSha256": "dc6c574c95f9a744fc4ced528cdeee9e8b5c2e1e740b9be513b8d611c94c5bf9",
+      "bodyKind": "humanoid",
+      "artworkFacesRight": true,
+      "heightInTiles": 1.147018,
+      "groundOffsetInTiles": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "layout": {
+        "sourceWidth": 1254,
+        "sourceHeight": 1254,
+        "nominalCellHeight": 418,
+        "frames": [
+          {
+            "rect": {
+              "x": 0,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.552,
+              "y": 0.028234374999999923
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.486,
+              "y": 0.030234375000000036
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.428,
+              "y": 0.030234375000000036
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0502392
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0550239
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.069378
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0885167
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0861244
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0741627
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          }
+        ],
+        "clips": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 3,
+            "loop": true
+          },
+          "move": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 6,
+            "loop": true
+          },
+          "hit": {
+            "frames": [
+              6
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "attack": {
+            "frames": [
+              7
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "effect": {
+            "frames": [
+              8
+            ],
+            "fps": 6,
+            "loop": false
+          }
+        }
+      },
+      "prompt": {
+        "style": "Create a transparent 3×3 nine-frame tactical-anime Chibi sprite atlas for Time Block Hero. The supplied Luolan golden atlas is the style and humanoid-proportion authority: approximately 2.8–3 heads tall, compact torso, substantial boots, confident dark ink, expressive anime eyes, clean controlled cel shading and readable layered costume detail. Preserve original character colours without sepia. Nonhumans retain species/vehicle anatomy and the same drawing language; huge machines need broad mass and strong engineered silhouettes, not infant anatomy. Card artwork defines identity only: ignore its portrait layout, environment, lighting and realistic proportions. Exactly one full character per equal cell, same 3/4 direction facing viewer-right and same scale throughout. Consistent body root and ground baseline, 15% empty transparent gutters around every pose. Keep complete hair, weapons, orbit rings and appendages inside each cell. Raw original colour RGBA; white paper edge and environment shadows are added by the renderer. Row-major order: idle×3, move×3, hit, attack, effect.",
+        "negative": "No sepia, yellow cast, realistic adult proportions, 3D toy render, Minecraft blocks, text, card frame, white baked border, floor, checkerboard, clipped weapon, inter-cell overlap, duplicated frame, oversized particle cloud or extra character.",
+        "base": "Use IMAGE 1 as the strict STYLE template and REDRAW its nine-frame sprite sheet as the silver-haired character in IMAGE 2. Do NOT render the original red-haired character. Create a FRESH drawing, not a recolour, costume swap, or reused old poses. Albi Zero is the single human girl: silver-white bob with one longer side lock, amber eyes, gold triangular hair clip, white asymmetrical engineering longcoat over black sci-fi suit, fine gold clasps, black gloves and substantial boots. Remove ALL mini robots and environment from image2. Exact same confident dark ink and two-to-three-step flat cel paint as image1. NO soft glossy gradients, realistic portrait lighting, plastic toy or 3D render. Chibi body 2.8 heads high, expressive face, compact anatomy, precise layered fabric. Transparent RGBA square 3x3 nine equal cells. Fixed same camera, scale, body root and baseline. Every pose stays within its cell with 12% transparent margins; no lettering or grid borders. View is 3/4 screen-right. Top row: ready, breath/halfblink, full blink. Middle row MUST be an actual alternating gait: left cell NEAR LEG WITH WHITE BOOT toe extends forward to screen-right, FAR LEG trails back left; center cell upright weight passing with feet close under hips; right cell NEAR LEG WITH WHITE BOOT is clearly stretched BACK toward screen-left while FAR LEG strides forward toward screen-right. This opposite stride is crucial: do not redraw the same leading leg as left cell. Arms exchange counter-swing; coat tails shift naturally. Bottom row: defensive recoil crouch; decisive forward arm strike with torso rotation; two-handed small geometric data-core activation. Complete hair/coat/hands/feet visible, consistent design, no floating particles crossing gutters, no white paper outline, no floor/shadow/VFX aura, no text, no companions. Visual goal is a cohesive hand-inked anime tactical boardgame sprite set with clear motion, not an illustrated doll contact sheet.\n\nTargeted gait revision:\nEdit ONLY the MIDDLE ROW RIGHT CELL (frame 5) of this transparent 3x3 Albi Zero atlas. Keep all other eight drawings, transparency, art style, costume, face, scale, and cell layout unchanged. The middle-left frame currently leads with the near leg. Draw the opposite support/contact phase in frame5: near-side thigh angles BACK AND LEFT from hip; near knee clearly appears at lower-left of body; its white boot is behind the body at the LEFT, heel raised. The far-side leg reaches FORWARD to the RIGHT with its boot planted, crossing visually behind the near leg. Near arm reaches FORWARD to the right, far arm trails backward. The two arms and two legs must visibly exchange their leading roles compared with middle-left. Torso remains three-quarter facing right; feet and coat remain completely inside frame5 transparent gutter. This must NOT be the same rightward-jumping pose repeated. Use a grounded fast walk stride instead of a jump: one foot on the shared ground baseline, trailing foot lifted only slightly. Preserve dark outlines and flat cel shading; do not alter any other cells or invent new clothing.\n",
+        "notes": "2026-12-08 重绘；原生透明九帧，按新图重新校准。生成稿待用户美术验收。",
+        "actions": {
+          "idle": "Frames 0–2: calm ready pose, then subtle breath/half blink, then a full blink and cloth settling. Preserve body-root position, body size and equipment. Mechanical units use tiny servo/sensor changes; crystals subtly adjust facets/orbits. No special idle or celebration.",
+          "move": "Frames 3–5: clear stride A, passing pose, opposite stride B. Arms and legs exchange support, clothing follows movement. Keep the same body size and visible body root; do not merely translate duplicate drawings. Four-legged creatures cycle front/rear supports, hovering units lean and shift appendages, buildings use subtle activated/transport motion without inventing legs.",
+          "hit": "Frame 6: readable short recoil and protective gesture, same equipment and anatomy. No detached limbs, blood, damage numbers, external projectile or large effect cloud.",
+          "attack": "Frame 7: character-specific decisive strike/aim/bite to viewer-right. Keep the whole weapon and silhouette within its cell; no beam stretching into adjacent cells. Pose should communicate the attack before effects are added in-engine.",
+          "effect": "Frame 8: recognisable ability activation/command/charge pose. Small integrated core/sensor accents are allowed; no large VFX cloud, floor aura, extra character or text. Preserve character identity and proportions."
+        }
+      },
+      "processing": {
+        "version": "chibi-alpha-bake-v1",
+        "alphaClearedPixels": 0,
+        "exclusionRectCount": 0,
+        "repairs": []
+      },
+      "calibrationSha256": "bf80ada930729437cc9ca6294bb9ef293316efa6f44541e066b3fb105f8623bb"
     },
     {
       "uid": "caaf4d44-6a11-4b8a-a040-d77ce6f4ae84",
@@ -18934,7 +20530,7 @@
     },
     {
       "uid": "d65e0578-98e4-46af-aeb2-134cae1a812b",
-      "cardId": "MCC-001",
+      "cardId": "MCC-002",
       "name": "训练服务机群",
       "atlasPath": "atlases/d65e0578-98e4-46af-aeb2-134cae1a812b.png",
       "sourceAtlasSha256": "2e8548cf5bc73bcbe2a60bf7538e97c90626ec6c0a8e5db6c8638cb6cf7d39da",
@@ -19158,235 +20754,7 @@
         "exclusionRectCount": 0,
         "repairs": []
       },
-      "calibrationSha256": "e3ca329cbcfb27cace0ae8dcbfad5277cab92862e5d0dfd98725b7480a5b6ea2"
-    },
-    {
-      "uid": "da873ed9-d6f2-4ab0-a01f-b0a39971a6b4",
-      "cardId": "MCC-013",
-      "name": "天庭机灵",
-      "atlasPath": "atlases/da873ed9-d6f2-4ab0-a01f-b0a39971a6b4.png",
-      "sourceAtlasSha256": "2a3751ceedd43232aef9fc139a586bbeef4a91a20dbde50fac329bba163ef539",
-      "atlasSha256": "2a3751ceedd43232aef9fc139a586bbeef4a91a20dbde50fac329bba163ef539",
-      "bodyKind": "floating",
-      "artworkFacesRight": true,
-      "heightInTiles": 0.78,
-      "groundOffsetInTiles": {
-        "x": 0,
-        "y": 0.07,
-        "z": 0
-      },
-      "layout": {
-        "sourceWidth": 1254,
-        "sourceHeight": 1254,
-        "nominalCellHeight": 418,
-        "frames": [
-          {
-            "rect": {
-              "x": 0,
-              "y": 836,
-              "width": 418,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.5502392,
-              "y": 0.0239234
-            },
-            "offsetInTiles": {
-              "x": 0,
-              "y": 0
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 836,
-              "width": 457,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.4617068,
-              "y": 0.0287081
-            },
-            "offsetInTiles": {
-              "x": 0,
-              "y": 0
-            }
-          },
-          {
-            "rect": {
-              "x": 875,
-              "y": 836,
-              "width": 379,
-              "height": 418
-            },
-            "pivot": {
-              "x": 0.43823746701846966,
-              "y": 0.03623437499999993
-            },
-            "offsetInTiles": {
-              "x": 0,
-              "y": 0
-            }
-          },
-          {
-            "rect": {
-              "x": 0,
-              "y": 435,
-              "width": 418,
-              "height": 401
-            },
-            "pivot": {
-              "x": 0.6566986,
-              "y": 0.0698254
-            },
-            "offsetInTiles": {
-              "x": 0,
-              "y": 0
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 435,
-              "width": 457,
-              "height": 401
-            },
-            "pivot": {
-              "x": 0.6148796,
-              "y": 0.0623441
-            },
-            "offsetInTiles": {
-              "x": 0,
-              "y": 0
-            }
-          },
-          {
-            "rect": {
-              "x": 875,
-              "y": 435,
-              "width": 379,
-              "height": 401
-            },
-            "pivot": {
-              "x": 0.6002639,
-              "y": 0.0623441
-            },
-            "offsetInTiles": {
-              "x": 0,
-              "y": 0
-            }
-          },
-          {
-            "rect": {
-              "x": 0,
-              "y": 0,
-              "width": 418,
-              "height": 435
-            },
-            "pivot": {
-              "x": 0.7057416,
-              "y": 0.1701149
-            },
-            "offsetInTiles": {
-              "x": 0,
-              "y": 0
-            }
-          },
-          {
-            "rect": {
-              "x": 418,
-              "y": 0,
-              "width": 457,
-              "height": 435
-            },
-            "pivot": {
-              "x": 0.595186,
-              "y": 0.1494253
-            },
-            "offsetInTiles": {
-              "x": 0,
-              "y": 0
-            }
-          },
-          {
-            "rect": {
-              "x": 875,
-              "y": 0,
-              "width": 379,
-              "height": 435
-            },
-            "pivot": {
-              "x": 0.4643799,
-              "y": 0.1816092
-            },
-            "offsetInTiles": {
-              "x": 0,
-              "y": 0
-            }
-          }
-        ],
-        "clips": {
-          "idle": {
-            "frames": [
-              0,
-              1,
-              2
-            ],
-            "fps": 3,
-            "loop": true
-          },
-          "move": {
-            "frames": [
-              3,
-              4,
-              5
-            ],
-            "fps": 6,
-            "loop": true
-          },
-          "hit": {
-            "frames": [
-              6
-            ],
-            "fps": 6,
-            "loop": false
-          },
-          "attack": {
-            "frames": [
-              7
-            ],
-            "fps": 6,
-            "loop": false
-          },
-          "effect": {
-            "frames": [
-              8
-            ],
-            "fps": 6,
-            "loop": false
-          }
-        }
-      },
-      "prompt": {
-        "style": "Create a transparent 3×3 nine-frame tactical-anime Chibi sprite atlas for Time Block Hero. The supplied Luolan golden atlas is the style and humanoid-proportion authority: approximately 2.8–3 heads tall, compact torso, substantial boots, confident dark ink, expressive anime eyes, clean controlled cel shading and readable layered costume detail. Preserve original character colours without sepia. Nonhumans retain species/vehicle anatomy and the same drawing language; huge machines need broad mass and strong engineered silhouettes, not infant anatomy. Card artwork defines identity only: ignore its portrait layout, environment, lighting and realistic proportions. Exactly one full character per equal cell, same 3/4 direction facing viewer-right and same scale throughout. Consistent body root and ground baseline, 15% empty transparent gutters around every pose. Keep complete hair, weapons, orbit rings and appendages inside each cell. Raw original colour RGBA; white paper edge and environment shadows are added by the renderer. Row-major order: idle×3, move×3, hit, attack, effect.",
-        "negative": "No sepia, yellow cast, realistic adult proportions, 3D toy render, Minecraft blocks, text, card frame, white baked border, floor, checkerboard, clipped weapon, inter-cell overlap, duplicated frame, oversized particle cloud or extra character.",
-        "base": "Unit MCC-013 / 天庭机灵 / Celestial Sprite.\nUse the following card description ONLY for identity, species, costume and primary equipment. Disregard its portrait composition, scenery, cinematic viewpoint and pose:\n",
-        "notes": "",
-        "actions": {
-          "idle": "Frames 0–2: calm ready pose, then subtle breath/half blink, then a full blink and cloth settling. Preserve body-root position, body size and equipment. Mechanical units use tiny servo/sensor changes; crystals subtly adjust facets/orbits. No special idle or celebration.",
-          "move": "Frames 3–5: clear stride A, passing pose, opposite stride B. Arms and legs exchange support, clothing follows movement. Keep the same body size and visible body root; do not merely translate duplicate drawings. Four-legged creatures cycle front/rear supports, hovering units lean and shift appendages, buildings use subtle activated/transport motion without inventing legs.",
-          "hit": "Frame 6: readable short recoil and protective gesture, same equipment and anatomy. No detached limbs, blood, damage numbers, external projectile or large effect cloud.",
-          "attack": "Frame 7: character-specific decisive strike/aim/bite to viewer-right. Keep the whole weapon and silhouette within its cell; no beam stretching into adjacent cells. Pose should communicate the attack before effects are added in-engine.",
-          "effect": "Frame 8: recognisable ability activation/command/charge pose. Small integrated core/sensor accents are allowed; no large VFX cloud, floor aura, extra character or text. Preserve character identity and proportions."
-        }
-      },
-      "processing": {
-        "version": "chibi-alpha-bake-v1",
-        "alphaClearedPixels": 0,
-        "exclusionRectCount": 0,
-        "repairs": []
-      },
-      "calibrationSha256": "d996aaa80cb823121337c6d9fa561d90a6fa91da3ec1419f02e18e5a992172e1"
+      "calibrationSha256": "8246f01501be76ed4f49e1ff254fb25bbdeb5027ed2fe044514ebeb063a25074"
     },
     {
       "uid": "dadb0449-68f4-49d4-8fa5-bfb29099e3e0",
@@ -20073,6 +21441,234 @@
       "calibrationSha256": "bf3a0d1d103f76d346550b3f27adfa636046c347c16477d06e1bd77e98f66069"
     },
     {
+      "uid": "dfdf7085-bfcd-4c9e-bddf-fef4f8cbde40",
+      "cardId": "SA-022",
+      "name": "思念聚合体",
+      "atlasPath": "atlases/dfdf7085-bfcd-4c9e-bddf-fef4f8cbde40.png",
+      "sourceAtlasSha256": "6ee742654ad4ca2b0afaba52a77dc37fc1b57e673c8bc22fbdcb61c9bf90eca3",
+      "atlasSha256": "6ee742654ad4ca2b0afaba52a77dc37fc1b57e673c8bc22fbdcb61c9bf90eca3",
+      "bodyKind": "floating",
+      "artworkFacesRight": true,
+      "heightInTiles": 1.096961,
+      "groundOffsetInTiles": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "layout": {
+        "sourceWidth": 1254,
+        "sourceHeight": 1254,
+        "nominalCellHeight": 418,
+        "frames": [
+          {
+            "rect": {
+              "x": 0,
+              "y": 836,
+              "width": 414,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.069378
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 414,
+              "y": 836,
+              "width": 422,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.062201
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0574163
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 418,
+              "width": 414,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0885167
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 414,
+              "y": 418,
+              "width": 422,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.1363636
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.1507177
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 414,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0980861
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 414,
+              "y": 0,
+              "width": 422,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.1148325
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0956938
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          }
+        ],
+        "clips": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 3,
+            "loop": true
+          },
+          "move": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 6,
+            "loop": true
+          },
+          "hit": {
+            "frames": [
+              6
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "attack": {
+            "frames": [
+              7
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "effect": {
+            "frames": [
+              8
+            ],
+            "fps": 6,
+            "loop": false
+          }
+        }
+      },
+      "prompt": {
+        "style": "Create a transparent 3×3 nine-frame tactical-anime Chibi sprite atlas for Time Block Hero. The supplied Luolan golden atlas is the style and humanoid-proportion authority: approximately 2.8–3 heads tall, compact torso, substantial boots, confident dark ink, expressive anime eyes, clean controlled cel shading and readable layered costume detail. Preserve original character colours without sepia. Nonhumans retain species/vehicle anatomy and the same drawing language; huge machines need broad mass and strong engineered silhouettes, not infant anatomy. Card artwork defines identity only: ignore its portrait layout, environment, lighting and realistic proportions. Exactly one full character per equal cell, same 3/4 direction facing viewer-right and same scale throughout. Consistent body root and ground baseline, 15% empty transparent gutters around every pose. Keep complete hair, weapons, orbit rings and appendages inside each cell. Raw original colour RGBA; white paper edge and environment shadows are added by the renderer. Row-major order: idle×3, move×3, hit, attack, effect.",
+        "negative": "No sepia, yellow cast, realistic adult proportions, 3D toy render, Minecraft blocks, text, card frame, white baked border, floor, checkerboard, clipped weapon, inter-cell overlap, duplicated frame, oversized particle cloud or extra character.",
+        "base": "Generate a production 3x3 animation sprite atlas, exactly 9 separate full body poses on transparent background. Reference 1 is STYLE only, same bold dark anime ink, compact chibi silhouette, flat two-tone cel shadows, sharp readable costume details. Reference2 is IDENTITY only: Aggregate of Longing, a floating hollow broken spacesuit relic with large cracked round spherical astronaut helmet, pitch black empty face, cream ivory ceramic articulated hands, muted green torn short tabard with gold seams, two small trailing ribbons. Not a human, no face, no legs or added feet. Convert ornate cinematic illustration into clear cute compact 2D game sprite: oversized round helmet, short body, substantial expressive hands. NOT 3D rendering, no photorealism, no sepia wash.\nInvisible equal 3x3 cells, each character same 3/4 viewer-right camera and same proportions, occupy only middle 75% of each cell with generous empty gutters. No clipped parts. One entity per cell, no background world or other beings.\nTop row 0 serene float hands lowered; 1 slightly raised hands/helmet and gently billowing cloth; 2 settles back with hands slightly opened. Middle row 3 forward glide, cloth trailing back and left hand reaching forward; 4 passing glide arms under body; 5 alternate glide, right hand reaching and left hand back, cloth swings opposite, strong distinct silhouettes. Bottom row 6 recoiling hurt with both hands guarding helmet; 7 lunging forward one ceramic claw thrust; 8 upright spreads both hands summoning tiny star between palms. Keep all disconnected pieces near body and within same cell. Same character scale across all9; do not simply translate or rotate identical drawing. No labels, borders, grid, ground, floor shadows, large VFX, halos. Real alpha background.\n",
+        "notes": "2026-12-08 重绘；原生透明九帧，按新图重新校准。生成稿待用户美术验收。",
+        "actions": {
+          "idle": "Frames 0–2: calm ready pose, then subtle breath/half blink, then a full blink and cloth settling. Preserve body-root position, body size and equipment. Mechanical units use tiny servo/sensor changes; crystals subtly adjust facets/orbits. No special idle or celebration.",
+          "move": "Frames 3–5: clear stride A, passing pose, opposite stride B. Arms and legs exchange support, clothing follows movement. Keep the same body size and visible body root; do not merely translate duplicate drawings. Four-legged creatures cycle front/rear supports, hovering units lean and shift appendages, buildings use subtle activated/transport motion without inventing legs.",
+          "hit": "Frame 6: readable short recoil and protective gesture, same equipment and anatomy. No detached limbs, blood, damage numbers, external projectile or large effect cloud.",
+          "attack": "Frame 7: character-specific decisive strike/aim/bite to viewer-right. Keep the whole weapon and silhouette within its cell; no beam stretching into adjacent cells. Pose should communicate the attack before effects are added in-engine.",
+          "effect": "Frame 8: recognisable ability activation/command/charge pose. Small integrated core/sensor accents are allowed; no large VFX cloud, floor aura, extra character or text. Preserve character identity and proportions."
+        }
+      },
+      "processing": {
+        "version": "chibi-alpha-bake-v1",
+        "alphaClearedPixels": 0,
+        "exclusionRectCount": 0,
+        "repairs": []
+      },
+      "calibrationSha256": "5c6ef55b5cd17ce251481a9f8e15ae7ef2070805378ccd5710322dd01d929388"
+    },
+    {
       "uid": "e1362804-dea0-49b5-9513-8c1317369f9e",
       "cardId": "AI-002",
       "name": "星能采矿场",
@@ -20299,6 +21895,234 @@
         "repairs": []
       },
       "calibrationSha256": "ea772741a9883ecc2ff4bd3a65399e73d50d30a1a662ac11bfc3e17aa2482fa0"
+    },
+    {
+      "uid": "e5e037be-5663-42c6-8eca-bc1df6ce1793",
+      "cardId": "MCC-018",
+      "name": "Multi-Agent 男巫",
+      "atlasPath": "atlases/e5e037be-5663-42c6-8eca-bc1df6ce1793.png",
+      "sourceAtlasSha256": "1e163527f268d2f148b9341f13fc4830ec8f287ddf5c6c8a5e1bf712a7f31f71",
+      "atlasSha256": "1e163527f268d2f148b9341f13fc4830ec8f287ddf5c6c8a5e1bf712a7f31f71",
+      "bodyKind": "humanoid",
+      "artworkFacesRight": true,
+      "heightInTiles": 1.095013,
+      "groundOffsetInTiles": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "layout": {
+        "sourceWidth": 1254,
+        "sourceHeight": 1254,
+        "nominalCellHeight": 418,
+        "frames": [
+          {
+            "rect": {
+              "x": 0,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.554,
+              "y": 0.02423437500000003
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.486,
+              "y": 0.028234374999999923
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 836,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.43,
+              "y": 0.02423437500000003
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0454545
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0263158
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 418,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0358852
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0358852
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 418,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0358852
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "rect": {
+              "x": 836,
+              "y": 0,
+              "width": 418,
+              "height": 418
+            },
+            "pivot": {
+              "x": 0.5,
+              "y": 0.0263158
+            },
+            "offsetInTiles": {
+              "x": 0,
+              "y": 0
+            }
+          }
+        ],
+        "clips": {
+          "idle": {
+            "frames": [
+              0,
+              1,
+              2
+            ],
+            "fps": 3,
+            "loop": true
+          },
+          "move": {
+            "frames": [
+              3,
+              4,
+              5
+            ],
+            "fps": 6,
+            "loop": true
+          },
+          "hit": {
+            "frames": [
+              6
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "attack": {
+            "frames": [
+              7
+            ],
+            "fps": 6,
+            "loop": false
+          },
+          "effect": {
+            "frames": [
+              8
+            ],
+            "fps": 6,
+            "loop": false
+          }
+        }
+      },
+      "prompt": {
+        "style": "Create a transparent 3×3 nine-frame tactical-anime Chibi sprite atlas for Time Block Hero. The supplied Luolan golden atlas is the style and humanoid-proportion authority: approximately 2.8–3 heads tall, compact torso, substantial boots, confident dark ink, expressive anime eyes, clean controlled cel shading and readable layered costume detail. Preserve original character colours without sepia. Nonhumans retain species/vehicle anatomy and the same drawing language; huge machines need broad mass and strong engineered silhouettes, not infant anatomy. Card artwork defines identity only: ignore its portrait layout, environment, lighting and realistic proportions. Exactly one full character per equal cell, same 3/4 direction facing viewer-right and same scale throughout. Consistent body root and ground baseline, 15% empty transparent gutters around every pose. Keep complete hair, weapons, orbit rings and appendages inside each cell. Raw original colour RGBA; white paper edge and environment shadows are added by the renderer. Row-major order: idle×3, move×3, hit, attack, effect.",
+        "negative": "No sepia, yellow cast, realistic adult proportions, 3D toy render, Minecraft blocks, text, card frame, white baked border, floor, checkerboard, clipped weapon, inter-cell overlap, duplicated frame, oversized particle cloud or extra character.",
+        "base": "Use case: style-transfer. Production transparent RGBA square 3 by 3 animation atlas, exactly nine separate full body drawings of ONE character. Image 1 is the GAME STYLE target only: strong clean dark ink, controlled two/three tone cel shading, expressive anime face, compact body, big substantial boots, 2.8-head chibi. Image 2 supplies character identity only: Multi-Agent Warlock, mischievous young adult male with messy deep indigo hair, brown amber eyes, white long lab coat with cobalt blue shoulder accents and tiny gold fasteners, black shirt, black cargo pants, fingerless gloves, boots. No companions, no strings spanning cells, no scenery. Do not imitate image2 realistic proportions or lighting.\nNine equal invisible cells. Every figure at matching scale, head about one third body height, centered with 12% transparent gutters; camera 3/4 facing viewer-right. Exactly one full figure per cell, no clipping.\nTop row idle: 0 relaxed confident, hands down; 1 slight breath/half blink; 2 closed eyes blink. Same body root.\nMiddle row actual locomotion: 3 near leg extended forward-right, far leg backward-left, near arm back; 4 passing, both legs under hips; 5 REVERSE contact: near leg backward-left and far leg forward-right, near arm forward. Not three poses with same leading leg. Clear opposite arm/leg silhouettes.\nBottom row: 6 recoiling shielding face hurt; 7 forceful forward fist/hand attack lean; 8 upright open palm raised commanding a tiny glow contained at hand. No big VFX, no ground/shadows, no sticker border, no UI, no text/grid. True transparent background. Render detailed 2D anime sprite, not glossy 3D figurine.\n",
+        "notes": "2026-12-08 重绘；原生透明九帧，按新图重新校准。生成稿待用户美术验收。",
+        "actions": {
+          "idle": "Frames 0–2: calm ready pose, then subtle breath/half blink, then a full blink and cloth settling. Preserve body-root position, body size and equipment. Mechanical units use tiny servo/sensor changes; crystals subtly adjust facets/orbits. No special idle or celebration.",
+          "move": "Frames 3–5: clear stride A, passing pose, opposite stride B. Arms and legs exchange support, clothing follows movement. Keep the same body size and visible body root; do not merely translate duplicate drawings. Four-legged creatures cycle front/rear supports, hovering units lean and shift appendages, buildings use subtle activated/transport motion without inventing legs.",
+          "hit": "Frame 6: readable short recoil and protective gesture, same equipment and anatomy. No detached limbs, blood, damage numbers, external projectile or large effect cloud.",
+          "attack": "Frame 7: character-specific decisive strike/aim/bite to viewer-right. Keep the whole weapon and silhouette within its cell; no beam stretching into adjacent cells. Pose should communicate the attack before effects are added in-engine.",
+          "effect": "Frame 8: recognisable ability activation/command/charge pose. Small integrated core/sensor accents are allowed; no large VFX cloud, floor aura, extra character or text. Preserve character identity and proportions."
+        }
+      },
+      "processing": {
+        "version": "chibi-alpha-bake-v1",
+        "alphaClearedPixels": 0,
+        "exclusionRectCount": 0,
+        "repairs": []
+      },
+      "calibrationSha256": "339eac24be515e9c8174a3be42aba84c21c12dc7bb6defac1e8f1840daa7e188"
     },
     {
       "uid": "e66c2fd5-ee14-4cb1-b55e-094324214830",
@@ -21224,7 +23048,7 @@
     },
     {
       "uid": "faba227c-aad4-425d-b905-a7c62f14a94e",
-      "cardId": "MCC-004",
+      "cardId": "MCC-005",
       "name": "天庭乐师",
       "atlasPath": "atlases/faba227c-aad4-425d-b905-a7c62f14a94e.png",
       "sourceAtlasSha256": "29b6b6f0f7c12ebb479f1b1c7560af3c0837841d47e688082dfbe147867fc85a",
@@ -21448,7 +23272,7 @@
         "exclusionRectCount": 0,
         "repairs": []
       },
-      "calibrationSha256": "2c5fdd52ef542c5f4a0a714dcaa9cb1f132938a1e03d84d8fd52d82018adaab5"
+      "calibrationSha256": "acc2c277b191039a705b4b70cae6cc0ace810206f6e03775b3032bd8f08c7d4b"
     },
     {
       "uid": "fb5f4fc9-e46b-4f07-97bd-6a469c323cc4",
@@ -23053,6 +24877,7 @@
     "068fe88a-04a3-4eb7-abb3-d0fea5c8f497": "./assets/chibi-review/068fe88a-04a3-4eb7-abb3-d0fea5c8f497/atlas.png",
     "0764d0f5-4050-49ab-924f-2485c4381e26": "./assets/chibi-review/0764d0f5-4050-49ab-924f-2485c4381e26/atlas.png",
     "080140fa-2ebe-45ad-b64f-05f10904ac64": "./assets/chibi-review/080140fa-2ebe-45ad-b64f-05f10904ac64/atlas.png",
+    "0866ae89-88bb-48df-8a07-950fd6e1cfb5": "./assets/chibi-review/0866ae89-88bb-48df-8a07-950fd6e1cfb5/atlas.png",
     "094a41e6-d797-42ea-85ac-d44bd6049c47": "./assets/chibi-review/094a41e6-d797-42ea-85ac-d44bd6049c47/atlas.png",
     "0bd031d4-49d5-4720-b75b-58eb95690fb1": "./assets/chibi-review/0bd031d4-49d5-4720-b75b-58eb95690fb1/atlas.png",
     "0be330dd-7d45-42a8-8235-ac57e8cf9572": "./assets/chibi-review/0be330dd-7d45-42a8-8235-ac57e8cf9572/atlas.png",
@@ -23074,6 +24899,7 @@
     "274a5d57-9246-4b40-a51a-3bc473e7193b": "./assets/chibi-review/274a5d57-9246-4b40-a51a-3bc473e7193b/atlas.png",
     "2946ca82-3e15-40d8-93f8-55acfad43645": "./assets/chibi-review/2946ca82-3e15-40d8-93f8-55acfad43645/atlas.png",
     "2a51f1cc-ab38-4d84-ba97-aca096943395": "./assets/chibi-review/2a51f1cc-ab38-4d84-ba97-aca096943395/atlas.png",
+    "2d33a151-418e-441a-8614-d3e4281d5b63": "./assets/chibi-review/2d33a151-418e-441a-8614-d3e4281d5b63/atlas.png",
     "2d4d2da4-9358-485f-a2f5-be712ae86c9e": "./assets/chibi-review/2d4d2da4-9358-485f-a2f5-be712ae86c9e/atlas.png",
     "2ec612a0-7c68-45a6-aaeb-d58c1f01c7dd": "./assets/chibi-review/2ec612a0-7c68-45a6-aaeb-d58c1f01c7dd/atlas.png",
     "3151edbb-b703-4171-9e8f-e6b54e7bb8da": "./assets/chibi-review/3151edbb-b703-4171-9e8f-e6b54e7bb8da/atlas.png",
@@ -23093,6 +24919,7 @@
     "5121261f-8b88-4bb0-b882-717b44188f74": "./assets/chibi-review/5121261f-8b88-4bb0-b882-717b44188f74/atlas.png",
     "602b4a3a-0b69-4816-80a0-94a66bd61d1b": "./assets/chibi-review/602b4a3a-0b69-4816-80a0-94a66bd61d1b/atlas.png",
     "619301f9-72b0-4f86-a36c-e55046d138f5": "./assets/chibi-review/619301f9-72b0-4f86-a36c-e55046d138f5/atlas.png",
+    "634ce9a4-898f-4fee-9149-0b36cd2cef2c": "./assets/chibi-review/634ce9a4-898f-4fee-9149-0b36cd2cef2c/atlas.png",
     "63699e58-6aa0-4012-b096-364a7cff20e7": "./assets/chibi-review/63699e58-6aa0-4012-b096-364a7cff20e7/atlas.png",
     "675083cf-30bf-49c8-b7bf-d18fe67fe493": "./assets/chibi-review/675083cf-30bf-49c8-b7bf-d18fe67fe493/atlas.png",
     "69f1c181-ade4-485e-9923-e5949cda7f93": "./assets/chibi-review/69f1c181-ade4-485e-9923-e5949cda7f93/atlas.png",
@@ -23105,6 +24932,8 @@
     "84ae8db2-69df-4ffb-9010-16d3551eda58": "./assets/chibi-review/84ae8db2-69df-4ffb-9010-16d3551eda58/atlas.png",
     "8e486b7d-4654-40fb-baf5-c52b38010dd4": "./assets/chibi-review/8e486b7d-4654-40fb-baf5-c52b38010dd4/atlas.png",
     "8f084b1a-e770-413d-800e-61165fc3b4d9": "./assets/chibi-review/8f084b1a-e770-413d-800e-61165fc3b4d9/atlas.png",
+    "93edf25f-e7a5-4630-b9f3-b8d12ff853bc": "./assets/chibi-review/93edf25f-e7a5-4630-b9f3-b8d12ff853bc/atlas.png",
+    "95cafaa8-76d6-44a7-a054-bc7f7547de55": "./assets/chibi-review/95cafaa8-76d6-44a7-a054-bc7f7547de55/atlas.png",
     "97538b9d-68f1-4a74-861c-3b6a517890ba": "./assets/chibi-review/97538b9d-68f1-4a74-861c-3b6a517890ba/atlas.png",
     "9818f4db-8848-4fc7-8c6e-79fadd38751f": "./assets/chibi-review/9818f4db-8848-4fc7-8c6e-79fadd38751f/atlas.png",
     "9bd4fac7-b5d0-4636-b8ff-b20fd26e9fc7": "./assets/chibi-review/9bd4fac7-b5d0-4636-b8ff-b20fd26e9fc7/atlas.png",
@@ -23120,6 +24949,7 @@
     "b6326476-ec83-478d-afcd-91b3cec23740": "./assets/chibi-review/b6326476-ec83-478d-afcd-91b3cec23740/atlas.png",
     "b85a69b8-6241-45c9-a168-a10282390c44": "./assets/chibi-review/b85a69b8-6241-45c9-a168-a10282390c44/atlas.png",
     "bdd6fa88-21f9-4eed-8248-00e550344739": "./assets/chibi-review/bdd6fa88-21f9-4eed-8248-00e550344739/atlas.png",
+    "bdf7df39-7bd9-4b07-843a-e77ff04928ce": "./assets/chibi-review/bdf7df39-7bd9-4b07-843a-e77ff04928ce/atlas.png",
     "bf071411-bdf6-41bb-847f-0e836ffffa17": "./assets/chibi-review/bf071411-bdf6-41bb-847f-0e836ffffa17/atlas.png",
     "bfa8414e-2d7e-4b70-b9c9-8a5fe5ae346f": "./assets/chibi-review/bfa8414e-2d7e-4b70-b9c9-8a5fe5ae346f/atlas.png",
     "c1a2c9af-3f22-4f77-993c-c6e4b1732695": "./assets/chibi-review/c1a2c9af-3f22-4f77-993c-c6e4b1732695/atlas.png",
@@ -23127,16 +24957,18 @@
     "c6b00125-47ad-438e-b1b5-721fce7ccf49": "./assets/chibi-review/c6b00125-47ad-438e-b1b5-721fce7ccf49/atlas.png",
     "c96fb3f1-9d06-4bac-88f7-2bf4a66a2f65": "./assets/chibi-review/c96fb3f1-9d06-4bac-88f7-2bf4a66a2f65/atlas.png",
     "ca101a43-d6c8-4289-b967-947e7212b941": "./assets/chibi-review/ca101a43-d6c8-4289-b967-947e7212b941/atlas.png",
+    "ca89907e-39d3-4a97-99e8-f79c2d2a68b6": "./assets/chibi-review/ca89907e-39d3-4a97-99e8-f79c2d2a68b6/atlas.png",
     "caaf4d44-6a11-4b8a-a040-d77ce6f4ae84": "./assets/chibi-review/caaf4d44-6a11-4b8a-a040-d77ce6f4ae84/atlas.png",
     "cdacfc95-dbd2-41c6-bacb-ba32a3df7992": "./assets/chibi-review/cdacfc95-dbd2-41c6-bacb-ba32a3df7992/atlas.png",
     "d05dacfa-1ef2-4aec-a94d-6dd8d6d27d4d": "./assets/chibi-review/d05dacfa-1ef2-4aec-a94d-6dd8d6d27d4d/atlas.png",
     "d0adc8fd-8c03-47a6-ae6b-bff72b4a9405": "./assets/chibi-review/d0adc8fd-8c03-47a6-ae6b-bff72b4a9405/atlas.png",
     "d65e0578-98e4-46af-aeb2-134cae1a812b": "./assets/chibi-review/d65e0578-98e4-46af-aeb2-134cae1a812b/atlas.png",
-    "da873ed9-d6f2-4ab0-a01f-b0a39971a6b4": "./assets/chibi-review/da873ed9-d6f2-4ab0-a01f-b0a39971a6b4/atlas.png",
     "dadb0449-68f4-49d4-8fa5-bfb29099e3e0": "./assets/chibi-review/dadb0449-68f4-49d4-8fa5-bfb29099e3e0/atlas.png",
     "dd21e939-7227-4e9e-87ef-e020d66c80ca": "./assets/chibi-review/dd21e939-7227-4e9e-87ef-e020d66c80ca/atlas.png",
     "df060f7e-59a2-4f3b-8a60-572fbed47dec": "./assets/chibi-review/df060f7e-59a2-4f3b-8a60-572fbed47dec/atlas.png",
+    "dfdf7085-bfcd-4c9e-bddf-fef4f8cbde40": "./assets/chibi-review/dfdf7085-bfcd-4c9e-bddf-fef4f8cbde40/atlas.png",
     "e1362804-dea0-49b5-9513-8c1317369f9e": "./assets/chibi-review/e1362804-dea0-49b5-9513-8c1317369f9e/atlas.png",
+    "e5e037be-5663-42c6-8eca-bc1df6ce1793": "./assets/chibi-review/e5e037be-5663-42c6-8eca-bc1df6ce1793/atlas.png",
     "e66c2fd5-ee14-4cb1-b55e-094324214830": "./assets/chibi-published/e66c2fd5-ee14-4cb1-b55e-094324214830-d292c78d51f94120149c381dfd7e01bb146f95a884e76f4ad928cc88834f27eb.png",
     "ea18dc9c-79f3-46e5-8db8-8bf1211b6073": "./assets/chibi-review/ea18dc9c-79f3-46e5-8db8-8bf1211b6073/atlas.png",
     "eae5f157-9d0f-41c4-a674-a989dc4007d5": "./assets/chibi-review/eae5f157-9d0f-41c4-a674-a989dc4007d5/atlas.png",

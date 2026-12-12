@@ -1,0 +1,145 @@
+{
+  "xCuts": [
+    0,
+    418,
+    836,
+    1254
+  ],
+  "rowXCuts": [
+    [
+      0,
+      418,
+      836,
+      1254
+    ],
+    [
+      0,
+      418,
+      836,
+      1254
+    ],
+    [
+      0,
+      418,
+      836,
+      1254
+    ]
+  ],
+  "yCutsTopOrigin": [
+    0,
+    418,
+    836,
+    1254
+  ],
+  "columnYCutsTopOrigin": null,
+  "partitionStrategy": "row-first",
+  "warnings": [],
+  "outerEdgeContacts": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+  },
+  "frameMetrics": [
+    {
+      "index": 0,
+      "opaqueBoundsTopOrigin": [
+        72,
+        32,
+        366,
+        385
+      ],
+      "visibleWidthInTiles": 0.774,
+      "visibleHeightInTiles": 0.929
+    },
+    {
+      "index": 1,
+      "opaqueBoundsTopOrigin": [
+        67,
+        47,
+        359,
+        382
+      ],
+      "visibleWidthInTiles": 0.768,
+      "visibleHeightInTiles": 0.882
+    },
+    {
+      "index": 2,
+      "opaqueBoundsTopOrigin": [
+        68,
+        32,
+        358,
+        385
+      ],
+      "visibleWidthInTiles": 0.763,
+      "visibleHeightInTiles": 0.929
+    },
+    {
+      "index": 3,
+      "opaqueBoundsTopOrigin": [
+        83,
+        30,
+        362,
+        381
+      ],
+      "visibleWidthInTiles": 0.734,
+      "visibleHeightInTiles": 0.924
+    },
+    {
+      "index": 4,
+      "opaqueBoundsTopOrigin": [
+        64,
+        32,
+        358,
+        382
+      ],
+      "visibleWidthInTiles": 0.774,
+      "visibleHeightInTiles": 0.921
+    },
+    {
+      "index": 5,
+      "opaqueBoundsTopOrigin": [
+        76,
+        28,
+        377,
+        385
+      ],
+      "visibleWidthInTiles": 0.792,
+      "visibleHeightInTiles": 0.939
+    },
+    {
+      "index": 6,
+      "opaqueBoundsTopOrigin": [
+        61,
+        35,
+        378,
+        381
+      ],
+      "visibleWidthInTiles": 0.834,
+      "visibleHeightInTiles": 0.911
+    },
+    {
+      "index": 7,
+      "opaqueBoundsTopOrigin": [
+        59,
+        35,
+        369,
+        379
+      ],
+      "visibleWidthInTiles": 0.816,
+      "visibleHeightInTiles": 0.905
+    },
+    {
+      "index": 8,
+      "opaqueBoundsTopOrigin": [
+        40,
+        31,
+        378,
+        382
+      ],
+      "visibleWidthInTiles": 0.889,
+      "visibleHeightInTiles": 0.924
+    }
+  ],
+  "pivotMethod": "opaque bottom contact; inspect/override pivots for airborne poses"
+}

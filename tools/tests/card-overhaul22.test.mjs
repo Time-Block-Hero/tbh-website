@@ -54,26 +54,26 @@ const values=(id,kind)=>nodes(byUid.get(id).execution).filter(n=>n.call?.name===
 const applies=(id,pkg)=>nodes(byUid.get(id).execution).filter(n=>n.apply?.package===pkg).map(n=>n.apply.args);
 const author=()=>toAuthoringDocument(source,{contentId:'test',contentVersion:'overhaul22'});
 
-test('approved identity inventory and bound selection admit exactly 56 originals, 55 upgrades and 39 events',()=>{
- assert.equal(source.cards.length,252);
+test('approved identity inventory and bound selection admit exactly 106 originals, 103 upgrades and 39 events',()=>{
+ assert.equal(source.cards.length,316);
  const bridgeBytes=read('data/card-identity-migration.json');
  validateSourceRevision(read('data/card-design-source-revision.json'),bridgeBytes,JSON.parse(bridgeBytes),source);
- assert.equal(selected.cards.length,150);
- assert.deepEqual(selected.cards.map(c=>c.uid).sort(),JSON.parse(read('tools/tests/fixtures/issue167-playtest150-uids.json')));
+ assert.equal(selected.cards.length,248);
+ assert.deepEqual(selected.cards.map(c=>c.uid).sort(),JSON.parse(read('tools/tests/fixtures/issue179-playtest248-uids.json')));
  assert.deepEqual(selected.cards.filter(c=>c.cardType==='Event').map(c=>c.uid).sort(),Object.values(eventUids).sort());
  const originals=new Map(source.cards.map(c=>[c.uid,c]));
  for(const c of source.cards){
   const ready=(originals.get(c.upgradeOfUid)||c).playtestReady;
   assert.equal(byUid.has(c.uid),ready,c.uid);
  }
- assert.equal(selected.cards.filter(c=>c.upgradeOfUid).length,55);
+ assert.equal(selected.cards.filter(c=>c.upgradeOfUid).length,103);
  assert.equal(selected.cards.filter(c=>c.cardType==='Event').length,39);
- assert.equal(selected.cards.filter(c=>!c.upgradeOfUid&&c.cardType!=='Event').length,56);
+ assert.equal(selected.cards.filter(c=>!c.upgradeOfUid&&c.cardType!=='Event').length,106);
  assert.equal(selected.cards.filter(c=>c.collectable&&c.classId==='Neutral').length,45);
  assert.equal(selected.cards.filter(c=>c.collectionKind==='Hero').length,4);
 });
 
-test('November approved inventory rejects undeclared additions, deletions and an edited approval record',()=>{
+test('Approved faction inventory rejects undeclared additions, deletions and an edited approval record',()=>{
  const bridgeBytes=read('data/card-identity-migration.json'),bridge=JSON.parse(bridgeBytes);
  const revision=read('data/card-design-source-revision.json');
  const verify=(dataset,record=revision)=>validateSourceRevision(record,bridgeBytes,bridge,dataset);

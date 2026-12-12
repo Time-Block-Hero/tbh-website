@@ -4,6 +4,7 @@ export const SOURCE_REVISION_PATH = "data/card-design-source-revision.json";
 // Reviewed identity/policy revisions are allowlisted independently of the source
 // being exported. Editing a declaration alone must never authorize a deletion.
 const APPROVED_REVISIONS = new Map([
+  ["issue179-20261208-factions248", "e71439cd90be77aec18c8ea6511a653b25248cadaca76417f952b08c120cf41e"],
   ["issue167-20261129-playtest150", "0d9f389f77dceb2536f2eae6bf444e742786ed3d5916f9d48631e20f9ad713fe"],
   ["issue167-20261129-playtest151", "e6c0cf61822bb8e1ff06e731942c95bfbaf448b3a70646f3c0ae3c735949f7cf"],
   ["issue167-20261128-playtest139", "83c9dc1c0de7ff98904b27f571bc7e002a855581ffe22620b8514a60dcfb4177"],

@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "issue": "https://github.com/Time-Block-Hero/time-block-hero-unified/issues/179",
+  "sourceBaseline": "ba5095b224274e2dad717e2bfe78b47ea6e29d59",
+  "status": "ExecutionValidationInProgress",
+  "entries": [
+    {
+      "uid": "63699e58-6aa0-4012-b096-364a7cff20e7",
+      "displayId": "SA-004",
+      "previousDesignHash": "c8d4b83b155d8b64c6a9aedaa7b9a3c9be67ff2c3738ff24aaec33bffb762940",
+      "designHash": "d880eb18641fd8c8ebbc5a9e68ffc770dcc73bc0e53e9981f08acb32366b9a6e",
+      "previousExecutionHash": "0f79094d0bb877996f5027edb290381b8a1af43688d40fa7a627ed0302ecdf57",
+      "executionHash": "af243c843d58f54e5ecc62ce393e3641a87f91d0f436ce072cf889f0ec922965",
+      "changedFields": [
+        "rulesText",
+        "execution"
+      ]
+    },
+    {
+      "uid": "95cafaa8-76d6-44a7-a054-bc7f7547de55",
+      "displayId": "SA-021",
+      "previousDesignHash": "91d646ab43b14d8ebfd45634d426cfe23aac846897ff45d90cb4b3375e7c4314",
+      "designHash": "649ab33e42fb982a2c21526b41bb8771ee6abe4e9c6e11dcd3927a1287a9471b",
+      "previousExecutionHash": "9101557942713c6e324fd46e868caef36cdfff6af51cc62030c669b7cc11536f",
+      "executionHash": "99105a5358be105e600e25b8d2d3f2b6ee2ea1c88b113ef683f0620cf1aaaaa7",
+      "changedFields": [
+        "rulesText",
+        "execution"
+      ]
+    },
+    {
+      "uid": "88298821-e419-468b-b119-c0592cabdf46",
+      "displayId": "SA-021-UP",
+      "previousDesignHash": "ec9efce8cd89302634e190221e4d4f6f4ff19a4d3344e6d8424593c633171094",
+      "designHash": "b100eddb40595d619952dd7d9fcd14da0e66a37dbb402f5d499732984cae20b8",
+      "previousExecutionHash": "ea7aca43943862611071a05201643e4647ffe810bef42cc3eb6a5a66f36586dd",
+      "executionHash": "c4d35d46f802b8a1d1638373f240beec1e831d959499e3aa623fe8cbbc66a227",
+      "changedFields": [
+        "rulesText",
+        "execution"
+      ]
+    },
+    {
+      "uid": "d65e0578-98e4-46af-aeb2-134cae1a812b",
+      "displayId": "MCC-002",
+      "previousDesignHash": "4eba2aa6cc65bdfc46ca4b726c513745fa3f3318a748ce44318dd9095afe6c67",
+      "designHash": "ce63f9806934801edae009fdea307a585ec5b7bfde0a158ecdea3c0613604afa",
+      "previousExecutionHash": "2779ac083bbc102af5146671636e54f74f85a75c45fbbcf81bd2204afc2bdb4c",
+      "executionHash": "2779ac083bbc102af5146671636e54f74f85a75c45fbbcf81bd2204afc2bdb4c",
+      "changedFields": [
+        "rarity",
+        "execution"
+      ]
+    },
+    {
+      "uid": "dc553b1a-7518-42dd-ae4f-c83a62f2efbe",
+      "displayId": "MCC-002-UP",
+      "previousDesignHash": "9941b88592652d8e10df6618e5635c861149fee7cbf509c5bbf4f2bbe342f4c5",
+      "designHash": "2815169cf7661d95fa05378905694617efca360f4adef31db647fdeff38344ad",
+      "previousExecutionHash": "f422c5dafb3df5899e80f4e6892954244ec89639673038ad5835b40fa3a5b796",
+      "executionHash": "f422c5dafb3df5899e80f4e6892954244ec89639673038ad5835b40fa3a5b796",
+      "changedFields": [
+        "rarity",
+        "execution"
+      ]
+    },
+    {
+      "uid": "e5e037be-5663-42c6-8eca-bc1df6ce1793",
+      "displayId": "MCC-018",
+      "previousDesignHash": "665c4b990130ebfbddc0a8a2a7449efdcb5b1791061066dcc31b700c3d10b46e",
+      "designHash": "9bd09b348924d5b294c8d80d9231ba5a6da20d159f3683aaafb03b7b8e3afabc",
+      "previousExecutionHash": "4f7043b36e569241a602fec57d1a70c3717aa011a0a44aa41fadbbfc67a4683d",
+      "executionHash": "f8b914efe6881179df864a32604bca489e1fb700a77d1a12e4d240a13a3d2dcb",
+      "changedFields": [
+        "costAmount",
+        "attack",
+        "health",
+        "rulesText",
+        "execution"
+      ]
+    },
+    {
+      "uid": "32076a26-335a-4023-b92b-f0667b0d8afe",
+      "displayId": "MCC-018-UP",
+      "previousDesignHash": "05e24b47963c661627f37277659c8787103032bbd893ed3d98927652e0a30ff1",
+      "designHash": "9513f4c2303799dc03444d4bb74dc780ce1e701b4c7b7f0f34b0e9be908b4da2",
+      "previousExecutionHash": "63af5e4e2fd0d13149f28fe23222684f612049d7c05725cbbad8652d7e83d896",
+      "executionHash": "5920b67f03334b32d2bf9a4c88b6b180a4a16a36d730430a9349f7e679fed03b",
+      "changedFields": [
+        "costAmount",
+        "attack",
+        "movement",
+        "rulesText",
+        "execution"
+      ]
+    },
+    {
+      "uid": "0776ec7e-9aaa-4a6a-809b-685e30ee99e6",
+      "displayId": "MCC-022",
+      "previousDesignHash": "7fc8c9688395968e3f1949e3d71a5017439b5db59ba362dd08ba8107e6acba51",
+      "designHash": "a71037cd2383be83afa503a9f837570dfffe52d19e79f71240a91ade13cf0db8",
+      "previousExecutionHash": "e729d43c8552b162d5eeab1ac3a0d3d238bb13fd854046273767cacf28e2138f",
+      "executionHash": "c38649d2a88ce9e17023e8fe2109019d2a8890562108e60eb0d4e89cd225b493",
+      "changedFields": [
+        "rulesText",
+        "execution"
+      ]
+    },
+    {
+      "uid": "ca89907e-39d3-4a97-99e8-f79c2d2a68b6",
+      "displayId": "MCC-029",
+      "previousDesignHash": "c599456120d02276e964aa1cb393f61339d8172340f287761e3c354944310902",
+      "designHash": "30661d66b5f831ce52862ab7341188170b2d9a68b416df2de5b0b5b6dd5b1635",
+      "previousExecutionHash": "8c8b88b9d2f67754e582cbfe593c8edbf7c67ee022bc88be85b7b48ea11f0a77",
+      "executionHash": "ff683de9da2d18deafbf15eaef72c8150233180eb3d3076a6e45743f9787607e",
+      "changedFields": [
+        "rulesText",
+        "execution"
+      ]
+    },
+    {
+      "uid": "4ec83a5a-7627-4ff6-b789-5c393ffb1aff",
+      "displayId": "MCC-029-UP",
+      "previousDesignHash": "8b43891efca1873211c1ab93726dca0afdceace5200f1661ab4a7fceef034f4a",
+      "designHash": "db9d2aa43f836d459843c1fc3f87efa1939bf0a044af4e09abc37c7947c374ef",
+      "previousExecutionHash": "fcb4d779775dcb71f5cae5234dad6369a58c13a9b60595ee735c3f69b72a007a",
+      "executionHash": "abaac9874c561bdbc8801a765ffa5f1d4656b3da47099b7fdc8b722079dbe230",
+      "changedFields": [
+        "rulesText",
+        "execution"
+      ]
+    }
+  ],
+  "confirmedRules": [
+    "阿尔比零两形态召唤触发授箭头均快速",
+    "薇薇安两形态召唤支付落点1层己方箭头",
+    "独立时停允许合法明示成本或快速效果使己方冻结牌非死亡转区，旧入场目标不追踪重入"
+  ]
+}

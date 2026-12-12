@@ -1,0 +1,58 @@
+{
+  "uid": "0866ae89-88bb-48df-8a07-950fd6e1cfb5",
+  "name": "天庭机灵",
+  "sourcePath": "/Users/jesusmicah/.codex/generated_images/01a25574-28ab-75b1-aecd-d854af847e97/exec-bb86a15d-5fd4-44b8-b90b-70523b7e7132.png",
+  "outputPath": "/Users/jesusmicah/Documents/Time_Block_Hero/.worktrees/chibi-robot-redraw-20261208/assets/chibi-redraw-20261208/0866ae89-88bb-48df-8a07-950fd6e1cfb5/atlas.png",
+  "identityReference": "/Users/jesusmicah/Documents/Time_Block_Hero/.worktrees/faction-content-20261208/assets/card-art/celestial-sprite/celestial-sprite-02.png",
+  "tool": "builtin image_gen",
+  "status": "generated",
+  "notes": "Native output copied unchanged; no raster processing. Five actions: idle0-2, move3-5, hit6, attack7, effect8. Pending root import and in-game review.",
+  "sha256": "58e7e0930584768e5d05993b607618624358439aba392c4896517e450502ea21",
+  "sourceSha256": "58e7e0930584768e5d05993b607618624358439aba392c4896517e450502ea21",
+  "id": "MCC-UN-001",
+  "atlasSha256": "58e7e0930584768e5d05993b607618624358439aba392c4896517e450502ea21",
+  "frameCount": 9,
+  "styleReferenceSha256": "2e75c2188a734691bd43a27a776baad9b0ba8bdac93bbb335c6ca90ed3d1660e",
+  "clips": {
+    "idle": {
+      "frames": [
+        0,
+        1,
+        2
+      ],
+      "fps": 3,
+      "loop": true
+    },
+    "move": {
+      "frames": [
+        3,
+        4,
+        5
+      ],
+      "fps": 6,
+      "loop": true
+    },
+    "hit": {
+      "frames": [
+        6
+      ],
+      "fps": 6,
+      "loop": false
+    },
+    "attack": {
+      "frames": [
+        7
+      ],
+      "fps": 6,
+      "loop": false
+    },
+    "effect": {
+      "frames": [
+        8
+      ],
+      "fps": 6,
+      "loop": false
+    }
+  },
+  "sourceCardId": "MCC-UN-001"
+}
