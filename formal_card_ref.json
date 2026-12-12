@@ -14926,7 +14926,7 @@
         "costResource": "Star",
         "costAmount": 9,
         "durability": 0,
-        "rulesText": "[箭头需求：0] 入场：随机点亮该卡牌的一个空箭头。",
+        "rulesText": "[箭头需求：0] 入场：快速随机点亮该卡牌的一个空箭头。",
         "arrows": [],
         "tags": [],
         "artPath": "",
@@ -14939,7 +14939,7 @@
         "collectionKind": "NonCollectible",
         "execution": {
           "runtimeSupport": "Implemented",
-          "reviewedDesignHash": "71132f490d2632f9d24c8cd75d3bb5e2a03144842e34a8a096f6af07698233a6",
+          "reviewedDesignHash": "64dc812ce9550537ce37f65fd3f398354e860ae0c8f49eba9f86b3f5ff07a6bd",
           "properties": {
             "constructionTarget": null,
             "upgradeToCardIds": [],
@@ -14981,7 +14981,7 @@
                       "filters": []
                     },
                     "bodyPlanRef": "1d356afd-21ee-4bec-9d40-fe289ee89af2:entry:body",
-                    "executionTiming": "Slow"
+                    "executionTiming": "Quick"
                   }
                 }
               ]
@@ -15007,7 +15007,7 @@
                 }
               ],
               "annotations": {
-                "rawRulesText": "[箭头需求：0] 入场：随机点亮该卡牌的一个空箭头。"
+                "rawRulesText": "[箭头需求：0] 入场：快速随机点亮该卡牌的一个空箭头。"
               }
             }
           ]
@@ -15026,7 +15026,7 @@
         "costResource": "Star",
         "costAmount": 9,
         "durability": 0,
-        "rulesText": "[箭头需求：0] 入场：随机点亮该卡牌的两个空箭头。",
+        "rulesText": "[箭头需求：0] 入场：快速随机点亮该卡牌的两个空箭头。",
         "arrows": [],
         "tags": [],
         "artworkKey": "",
@@ -15038,7 +15038,7 @@
         "collectionKind": "NonCollectible",
         "execution": {
           "runtimeSupport": "Implemented",
-          "reviewedDesignHash": "8009edaa54929cd92d5c58641fd034a6fb4727dbeeaa1a2d505c22138b8b51db",
+          "reviewedDesignHash": "9a0784f9d39a2e588a54648fd65fb12913585d94e6f5318acee58e981c87424c",
           "properties": {
             "constructionTarget": null,
             "upgradeToCardIds": [],
@@ -15080,7 +15080,7 @@
                       "filters": []
                     },
                     "bodyPlanRef": "5147bedf-c5a1-455a-ba17-f0e00fe9c394:entry:body",
-                    "executionTiming": "Slow"
+                    "executionTiming": "Quick"
                   }
                 }
               ]
@@ -15119,7 +15119,7 @@
                 }
               ],
               "annotations": {
-                "rawRulesText": "[箭头需求：0] 入场：随机点亮该卡牌的两个空箭头。"
+                "rawRulesText": "[箭头需求：0] 入场：快速随机点亮该卡牌的两个空箭头。"
               }
             }
           ]
@@ -39967,7 +39967,7 @@
         "costResource": "Star",
         "costAmount": 3,
         "durability": 0,
-        "rulesText": "发动：选择另一个友方机械随从，令其随机获得总计等同于目标自身等级的属性加成。",
+        "rulesText": "发动：选择另一个友方机械随从，令其随机获得总计等同于目标当前未折扣星能消耗的属性加成。",
         "arrows": [
           "NW"
         ],
@@ -39982,7 +39982,7 @@
         "collectionKind": "Collectible",
         "execution": {
           "runtimeSupport": "Implemented",
-          "reviewedDesignHash": "21f38308a7f5ecf8e06999c8ea06f51b27c6ae1e514df7e02e25e5a6b1855235",
+          "reviewedDesignHash": "4dc1859371323c1b0baad5f18f1a4f76b221f01f3692a1aaf8b5024e59c906fb",
           "properties": {
             "constructionTarget": null,
             "upgradeToCardIds": [],
@@ -40184,7 +40184,7 @@
                 }
               ],
               "annotations": {
-                "rawRulesText": "发动：选择另一个友方机械随从，令其随机获得总计等同于目标自身等级的属性加成。",
+                "rawRulesText": "发动：选择另一个友方机械随从，令其随机获得总计等同于目标当前未折扣星能消耗的属性加成。",
                 "inputs": [
                   "target"
                 ]
@@ -40225,7 +40225,7 @@
                 }
               ],
               "annotations": {
-                "rawRulesText": "发动：选择另一个友方机械随从，令其随机获得总计等同于目标自身等级的属性加成。",
+                "rawRulesText": "发动：选择另一个友方机械随从，令其随机获得总计等同于目标当前未折扣星能消耗的属性加成。",
                 "exports": [
                   "target"
                 ],
@@ -40248,7 +40248,7 @@
         "costResource": "Star",
         "costAmount": 3,
         "durability": 0,
-        "rulesText": "发动：选择另一个友方机械随从，令其随机获得总计等同于目标自身等级两倍的属性加成。",
+        "rulesText": "发动：选择另一个友方机械随从，令其随机获得总计等同于目标当前未折扣星能消耗两倍的属性加成。",
         "arrows": [
           "NW"
         ],
@@ -40262,7 +40262,7 @@
         "collectionKind": "NonCollectible",
         "execution": {
           "runtimeSupport": "Implemented",
-          "reviewedDesignHash": "a158934a95e104c847b3d5212e7c195423b9eddbff4f64148a12b37e0788e909",
+          "reviewedDesignHash": "ff9192c06d9b74b336ab9bbf017e57605a6f13fca188e386ef750e56cb5040d5",
           "properties": {
             "constructionTarget": null,
             "upgradeToCardIds": [],
@@ -40464,7 +40464,7 @@
                 }
               ],
               "annotations": {
-                "rawRulesText": "发动：选择另一个友方机械随从，令其随机获得总计等同于目标自身等级两倍的属性加成。",
+                "rawRulesText": "发动：选择另一个友方机械随从，令其随机获得总计等同于目标当前未折扣星能消耗两倍的属性加成。",
                 "inputs": [
                   "target"
                 ]
@@ -40505,7 +40505,7 @@
                 }
               ],
               "annotations": {
-                "rawRulesText": "发动：选择另一个友方机械随从，令其随机获得总计等同于目标自身等级两倍的属性加成。",
+                "rawRulesText": "发动：选择另一个友方机械随从，令其随机获得总计等同于目标当前未折扣星能消耗两倍的属性加成。",
                 "exports": [
                   "target"
                 ],
@@ -47943,7 +47943,7 @@
   "source": {
     "repository": "https://github.com/Time-Block-Hero/tbh-website",
     "commit": null,
-    "cardsSha256": "2227f6cdfaeb0678f3a7f0a37e382bac02fbc707a5a3cb9fa1a202bf68094a6f",
+    "cardsSha256": "85a4ff5b4eb2cd29d6820031d190feb0f50df23700a35ff74d77df661ff47b2e",
     "identityBridgeSha256": "c71406e41afc37f10d7dc0f02af716f7393680b5a2f8f62f59ad71e5286c4bb7",
     "sourceRevisionPath": "data/card-design-source-revision.json",
     "sourceRevisionId": "issue179-20261208-factions248",
@@ -54252,7 +54252,7 @@
       "uid": "1d356afd-21ee-4bec-9d40-fe289ee89af2",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "71132f490d2632f9d24c8cd75d3bb5e2a03144842e34a8a096f6af07698233a6",
+        "reviewedDesignHash": "64dc812ce9550537ce37f65fd3f398354e860ae0c8f49eba9f86b3f5ff07a6bd",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -54294,7 +54294,7 @@
                     "filters": []
                   },
                   "bodyPlanRef": "1d356afd-21ee-4bec-9d40-fe289ee89af2:entry:body",
-                  "executionTiming": "Slow"
+                  "executionTiming": "Quick"
                 }
               }
             ]
@@ -54320,12 +54320,12 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "[箭头需求：0] 入场：随机点亮该卡牌的一个空箭头。"
+              "rawRulesText": "[箭头需求：0] 入场：快速随机点亮该卡牌的一个空箭头。"
             }
           }
         ]
       },
-      "executionSha256": "6611fa3a433a2d2f548c361e7942938b4b10d452f77574dc2c56da8c8f1018e4",
+      "executionSha256": "fe012500659415fbafc7d4981d26d981b7ed66fee411494ca22cd2138f292f68",
       "displayId": "FNG-UN-006",
       "name": "亚空间之门",
       "nameEn": "Subspace Gate",
@@ -54345,7 +54345,7 @@
       "arrows": [],
       "tribes": [],
       "tags": [],
-      "rulesText": "[箭头需求：0] 入场：随机点亮该卡牌的一个空箭头。",
+      "rulesText": "[箭头需求：0] 入场：快速随机点亮该卡牌的一个空箭头。",
       "artwork": {
         "key": "subspace-gate",
         "selected": [
@@ -64038,7 +64038,7 @@
       "uid": "5147bedf-c5a1-455a-ba17-f0e00fe9c394",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "8009edaa54929cd92d5c58641fd034a6fb4727dbeeaa1a2d505c22138b8b51db",
+        "reviewedDesignHash": "9a0784f9d39a2e588a54648fd65fb12913585d94e6f5318acee58e981c87424c",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -64080,7 +64080,7 @@
                     "filters": []
                   },
                   "bodyPlanRef": "5147bedf-c5a1-455a-ba17-f0e00fe9c394:entry:body",
-                  "executionTiming": "Slow"
+                  "executionTiming": "Quick"
                 }
               }
             ]
@@ -64119,12 +64119,12 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "[箭头需求：0] 入场：随机点亮该卡牌的两个空箭头。"
+              "rawRulesText": "[箭头需求：0] 入场：快速随机点亮该卡牌的两个空箭头。"
             }
           }
         ]
       },
-      "executionSha256": "c6a9cace3e74763185f4bae53cfb856f495289c2c6be5c89ed040c15ac802a13",
+      "executionSha256": "1764cf491c33e65c9caa39e4d6fa2338190b67073aae33f34d06951c487af4f9",
       "displayId": "FNG-UN-006-UP",
       "name": "亚空间之门",
       "nameEn": "",
@@ -64144,7 +64144,7 @@
       "arrows": [],
       "tribes": [],
       "tags": [],
-      "rulesText": "[箭头需求：0] 入场：随机点亮该卡牌的两个空箭头。",
+      "rulesText": "[箭头需求：0] 入场：快速随机点亮该卡牌的两个空箭头。",
       "artwork": {
         "key": null,
         "selected": [
@@ -69616,7 +69616,7 @@
       "uid": "74270915-45c5-4390-8f5c-2c9d7f74c11d",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "21f38308a7f5ecf8e06999c8ea06f51b27c6ae1e514df7e02e25e5a6b1855235",
+        "reviewedDesignHash": "4dc1859371323c1b0baad5f18f1a4f76b221f01f3692a1aaf8b5024e59c906fb",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -69818,7 +69818,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "发动：选择另一个友方机械随从，令其随机获得总计等同于目标自身等级的属性加成。",
+              "rawRulesText": "发动：选择另一个友方机械随从，令其随机获得总计等同于目标当前未折扣星能消耗的属性加成。",
               "inputs": [
                 "target"
               ]
@@ -69859,7 +69859,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "发动：选择另一个友方机械随从，令其随机获得总计等同于目标自身等级的属性加成。",
+              "rawRulesText": "发动：选择另一个友方机械随从，令其随机获得总计等同于目标当前未折扣星能消耗的属性加成。",
               "exports": [
                 "target"
               ],
@@ -69868,7 +69868,7 @@
           }
         ]
       },
-      "executionSha256": "a453c1b9b85f0c73f07972f4b6526ef5bbc3f078eeabef5304b9db2cae97e459",
+      "executionSha256": "a02f2cc65ed7653b48d1ce7f8698c5cc6d5d8e6cd5d6ed390cfaef034398e4ea",
       "displayId": "MCC-021",
       "name": "机活！",
       "nameEn": "Machine Reawakening",
@@ -69890,7 +69890,7 @@
       ],
       "tribes": [],
       "tags": [],
-      "rulesText": "发动：选择另一个友方机械随从，令其随机获得总计等同于目标自身等级的属性加成。",
+      "rulesText": "发动：选择另一个友方机械随从，令其随机获得总计等同于目标当前未折扣星能消耗的属性加成。",
       "artwork": {
         "key": "machine-reawakening",
         "selected": [
@@ -88308,7 +88308,7 @@
       "uid": "dc739e3d-68e8-49b5-afd8-cd3e9c8e3e47",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "a158934a95e104c847b3d5212e7c195423b9eddbff4f64148a12b37e0788e909",
+        "reviewedDesignHash": "ff9192c06d9b74b336ab9bbf017e57605a6f13fca188e386ef750e56cb5040d5",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -88510,7 +88510,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "发动：选择另一个友方机械随从，令其随机获得总计等同于目标自身等级两倍的属性加成。",
+              "rawRulesText": "发动：选择另一个友方机械随从，令其随机获得总计等同于目标当前未折扣星能消耗两倍的属性加成。",
               "inputs": [
                 "target"
               ]
@@ -88551,7 +88551,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "发动：选择另一个友方机械随从，令其随机获得总计等同于目标自身等级两倍的属性加成。",
+              "rawRulesText": "发动：选择另一个友方机械随从，令其随机获得总计等同于目标当前未折扣星能消耗两倍的属性加成。",
               "exports": [
                 "target"
               ],
@@ -88560,7 +88560,7 @@
           }
         ]
       },
-      "executionSha256": "069bae9dde6f2befb31dd55f3993d9bf9de831545c2b05480c2ddee7fe0127a2",
+      "executionSha256": "08daa5f514d66e97f0387fe4d0d37297bab4400e9fc0e51562df1610b58ce446",
       "displayId": "MCC-021-UP",
       "name": "机活！",
       "nameEn": "Machine Reawakening Upgraded",
@@ -88582,7 +88582,7 @@
       ],
       "tribes": [],
       "tags": [],
-      "rulesText": "发动：选择另一个友方机械随从，令其随机获得总计等同于目标自身等级两倍的属性加成。",
+      "rulesText": "发动：选择另一个友方机械随从，令其随机获得总计等同于目标当前未折扣星能消耗两倍的属性加成。",
       "artwork": {
         "key": null,
         "selected": [
