@@ -20793,7 +20793,7 @@
       "costResource": "Star",
       "costAmount": 1,
       "durability": 0,
-      "rulesText": "当这张牌被移除时：下回合开始时，若本牌仍在己方虚空，将其召唤到己方场上一个随机的合法空格；没有合法空格则本次不执行，不顺延。",
+      "rulesText": "[一次性箭头] 当这张牌被移除时：下回合开始时，若本牌仍在己方虚空，将其召唤到己方场上一个随机的合法空格；没有合法空格则本次不执行，不顺延。",
       "arrows": [
         "N"
       ],
@@ -20814,7 +20814,7 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "c8d4b83b155d8b64c6a9aedaa7b9a3c9be67ff2c3738ff24aaec33bffb762940",
+        "reviewedDesignHash": "d880eb18641fd8c8ebbc5a9e68ffc770dcc73bc0e53e9981f08acb32366b9a6e",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -20823,10 +20823,16 @@
           ],
           "abilityRefs": [],
           "quantitizedCardTags": [],
-          "arrowRules": []
+          "arrowRules": [
+            {
+              "direction": "N",
+              "kind": "Consumable",
+              "layers": 1
+            }
+          ]
         },
         "keywordTags": [],
-        "arrowMode": "Permanent",
+        "arrowMode": "OneTime",
         "abilities": [],
         "continuousEffects": [
           {
@@ -20921,7 +20927,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "当这张牌被移除时：下回合开始时，若本牌仍在己方虚空，将其召唤到己方场上一个随机的合法空格；没有合法空格则本次不执行，不顺延。"
+              "rawRulesText": "[一次性箭头] 当这张牌被移除时：下回合开始时，若本牌仍在己方虚空，将其召唤到己方场上一个随机的合法空格；没有合法空格则本次不执行，不顺延。"
             }
           },
           {
@@ -20940,7 +20946,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "当这张牌被移除时：下回合开始时，若本牌仍在己方虚空，将其召唤到己方场上一个随机的合法空格；没有合法空格则本次不执行，不顺延。"
+              "rawRulesText": "[一次性箭头] 当这张牌被移除时：下回合开始时，若本牌仍在己方虚空，将其召唤到己方场上一个随机的合法空格；没有合法空格则本次不执行，不顺延。"
             }
           }
         ]
@@ -25618,7 +25624,7 @@
       "health": 1,
       "movement": 2,
       "durability": 0,
-      "rulesText": "在敌方领土可发动：选择一个有己方箭头指向的空格子，在此处召唤一个具有「耐久度1」的普通版薇薇安。",
+      "rulesText": "在敌方领土可发动：选择一个有己方箭头指向的空格子，消耗箭头以在此处召唤一个具有「耐久度1」的普通版薇薇安。",
       "arrows": [],
       "tribes": [
         "反抗军"
@@ -25634,7 +25640,7 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "91d646ab43b14d8ebfd45634d426cfe23aac846897ff45d90cb4b3375e7c4314",
+        "reviewedDesignHash": "649ab33e42fb982a2c21526b41bb8771ee6abe4e9c6e11dcd3927a1287a9471b",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -25687,7 +25693,8 @@
                           "destinationGrid": "$landing",
                           "quantity": 1,
                           "durability": 1,
-                          "buffPersistence": "PermanentCardOverride"
+                          "buffPersistence": "PermanentCardOverride",
+                          "requiredArrowCount": 1
                         }
                       }
                     }
@@ -25696,7 +25703,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "在敌方领土可发动：选择一个有己方箭头指向的空格子，在此处召唤一个具有「耐久度1」的普通版薇薇安。",
+              "rawRulesText": "在敌方领土可发动：选择一个有己方箭头指向的空格子，消耗箭头以在此处召唤一个具有「耐久度1」的普通版薇薇安。",
               "inputs": [
                 "grid"
               ]
@@ -25731,7 +25738,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "在敌方领土可发动：选择一个有己方箭头指向的空格子，在此处召唤一个具有「耐久度1」的普通版薇薇安。",
+              "rawRulesText": "在敌方领土可发动：选择一个有己方箭头指向的空格子，消耗箭头以在此处召唤一个具有「耐久度1」的普通版薇薇安。",
               "exports": [
                 "grid"
               ],
@@ -25757,7 +25764,7 @@
       "health": 2,
       "movement": 3,
       "durability": 0,
-      "rulesText": "在敌方领土可发动：选择一个有己方箭头指向的空格子，在此处召唤一个具有「耐久度1」的普通版薇薇安。",
+      "rulesText": "在敌方领土可发动：选择一个有己方箭头指向的空格子，消耗箭头以在此处召唤一个具有「耐久度1」的普通版薇薇安。",
       "arrows": [
         "E"
       ],
@@ -25774,7 +25781,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "ec9efce8cd89302634e190221e4d4f6f4ff19a4d3344e6d8424593c633171094",
+        "reviewedDesignHash": "b100eddb40595d619952dd7d9fcd14da0e66a37dbb402f5d499732984cae20b8",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -25827,7 +25834,8 @@
                           "destinationGrid": "$landing",
                           "quantity": 1,
                           "durability": 1,
-                          "buffPersistence": "PermanentCardOverride"
+                          "buffPersistence": "PermanentCardOverride",
+                          "requiredArrowCount": 1
                         }
                       }
                     }
@@ -25836,7 +25844,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "在敌方领土可发动：选择一个有己方箭头指向的空格子，在此处召唤一个具有「耐久度1」的普通版薇薇安。",
+              "rawRulesText": "在敌方领土可发动：选择一个有己方箭头指向的空格子，消耗箭头以在此处召唤一个具有「耐久度1」的普通版薇薇安。",
               "inputs": [
                 "grid"
               ]
@@ -25871,7 +25879,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "在敌方领土可发动：选择一个有己方箭头指向的空格子，在此处召唤一个具有「耐久度1」的普通版薇薇安。",
+              "rawRulesText": "在敌方领土可发动：选择一个有己方箭头指向的空格子，消耗箭头以在此处召唤一个具有「耐久度1」的普通版薇薇安。",
               "exports": [
                 "grid"
               ],
@@ -35442,7 +35450,7 @@
       "englishName": "Training Service Swarm",
       "cardType": "Minion",
       "classId": "MachineHeaven",
-      "rarity": "Rare",
+      "rarity": "Common",
       "collectable": true,
       "costResource": "Star",
       "costAmount": 4,
@@ -35469,7 +35477,7 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "4eba2aa6cc65bdfc46ca4b726c513745fa3f3318a748ce44318dd9095afe6c67",
+        "reviewedDesignHash": "ce63f9806934801edae009fdea307a585ec5b7bfde0a158ecdea3c0613604afa",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -35590,7 +35598,7 @@
       "englishName": "Training Service Swarm Upgraded",
       "cardType": "Minion",
       "classId": "MachineHeaven",
-      "rarity": "Rare",
+      "rarity": "Common",
       "collectable": false,
       "costResource": "Star",
       "costAmount": 4,
@@ -35616,7 +35624,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "9941b88592652d8e10df6618e5635c861149fee7cbf509c5bbf4f2bbe342f4c5",
+        "reviewedDesignHash": "2815169cf7661d95fa05378905694617efca360f4adef31db647fdeff38344ad",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -39061,12 +39069,12 @@
       "upgradeOfUid": null,
       "playtestReady": true,
       "costResource": "Star",
-      "costAmount": 2,
-      "attack": 0,
-      "health": 4,
+      "costAmount": 3,
+      "attack": 1,
+      "health": 3,
       "movement": 2,
       "durability": 0,
-      "rulesText": "该随从的基础攻击力等同于己方场上天庭机灵的数量（包含强袭型、重装型和统御型）。每回合限两次，消耗2星能以发动：在己方场上随机召唤一个天庭机灵。",
+      "rulesText": "消耗2星能以发动：在己方场上指定格子召唤一个天庭机灵。",
       "arrows": [],
       "tribes": [
         "人类"
@@ -39082,13 +39090,11 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "665c4b990130ebfbddc0a8a2a7449efdcb5b1791061066dcc31b700c3d10b46e",
+        "reviewedDesignHash": "9bd09b348924d5b294c8d80d9231ba5a6da20d159f3683aaafb03b7b8e3afabc",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
-          "continuousEffectRefs": [
-            "e5e037be-5663-42c6-8eca-bc1df6ce1793:dynamic-attack"
-          ],
+          "continuousEffectRefs": [],
           "abilityRefs": [
             "e5e037be-5663-42c6-8eca-bc1df6ce1793:activate"
           ],
@@ -39107,7 +39113,7 @@
             "bodyPlanRef": "e5e037be-5663-42c6-8eca-bc1df6ce1793:activate:body",
             "usage": {
               "window": "Turn",
-              "maxActivations": 2
+              "maxActivations": 1
             },
             "cost": {
               "components": [
@@ -39118,66 +39124,16 @@
                   "amount": 2
                 }
               ]
-            }
+            },
+            "preparationPlanRef": "e5e037be-5663-42c6-8eca-bc1df6ce1793:activate:prepare"
           }
         ],
-        "continuousEffects": [
-          {
-            "id": "e5e037be-5663-42c6-8eca-bc1df6ce1793:dynamic-attack",
-            "lifetime": "WhileHostInBattlefield",
-            "activeCondition": {
-              "type": "Always"
-            },
-            "affectedScope": {
-              "query": "Self",
-              "host": "Host"
-            },
-            "contributions": [
-              {
-                "type": "StatModifier",
-                "stat": "Attack",
-                "operation": "Set",
-                "value": 1,
-                "modifierLayer": "Characteristic",
-                "valueSource": {
-                  "kind": "FriendlyBattlefieldQuantitizedTagAmount",
-                  "tag": "CelestialSprite",
-                  "excludeAffected": false
-                },
-                "contributionId": "e5e037be-5663-42c6-8eca-bc1df6ce1793:dynamic-attack:0"
-              }
-            ]
-          }
-        ],
+        "continuousEffects": [],
         "plans": [
           {
             "planVersion": 1,
             "planId": "e5e037be-5663-42c6-8eca-bc1df6ce1793:activate:body",
             "steps": [
-              {
-                "elementId": "select-grids",
-                "select": {
-                  "saveAs": "grids",
-                  "valueType": "Grid",
-                  "scope": {
-                    "query": "TerritoryGrids",
-                    "relation": "Friendly",
-                    "filters": [
-                      {
-                        "field": "canSummonCard",
-                        "op": "Equals",
-                        "value": "0866ae89-88bb-48df-8a07-950fd6e1cfb5"
-                      }
-                    ]
-                  },
-                  "policy": {
-                    "kind": "RandomSelect",
-                    "min": 0,
-                    "max": 1,
-                    "canCancel": false
-                  }
-                }
-              },
               {
                 "elementId": "summon-each",
                 "forEach": {
@@ -39203,7 +39159,47 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "该随从的基础攻击力等同于己方场上天庭机灵的数量（包含强袭型、重装型和统御型）。每回合限两次，消耗2星能以发动：在己方场上随机召唤一个天庭机灵。"
+              "rawRulesText": "消耗2星能以发动：在己方场上指定格子召唤一个天庭机灵。",
+              "inputs": [
+                "grids"
+              ]
+            }
+          },
+          {
+            "planVersion": 1,
+            "planId": "e5e037be-5663-42c6-8eca-bc1df6ce1793:activate:prepare",
+            "steps": [
+              {
+                "elementId": "select-grids",
+                "select": {
+                  "saveAs": "grids",
+                  "valueType": "Grid",
+                  "scope": {
+                    "query": "TerritoryGrids",
+                    "relation": "Friendly",
+                    "filters": [
+                      {
+                        "field": "canSummonCard",
+                        "op": "Equals",
+                        "value": "0866ae89-88bb-48df-8a07-950fd6e1cfb5"
+                      }
+                    ]
+                  },
+                  "policy": {
+                    "kind": "PlayerSelect",
+                    "min": 1,
+                    "max": 1,
+                    "canCancel": false
+                  }
+                }
+              }
+            ],
+            "annotations": {
+              "rawRulesText": "消耗2星能以发动：在己方场上指定格子召唤一个天庭机灵。",
+              "exports": [
+                "grids"
+              ],
+              "semanticRole": "ActivationPreparation"
             }
           }
         ]
@@ -39220,12 +39216,12 @@
       "upgradeOfUid": "e5e037be-5663-42c6-8eca-bc1df6ce1793",
       "playtestReady": true,
       "costResource": "Star",
-      "costAmount": 2,
-      "attack": 0,
+      "costAmount": 3,
+      "attack": 2,
       "health": 4,
-      "movement": 2,
+      "movement": 3,
       "durability": 0,
-      "rulesText": "该随从的基础攻击力等同于己方场上天庭机灵的数量（包含强袭型、重装型和统御型）。每回合限四次，消耗2星能以发动：在己方场上随机召唤一个天庭机灵。",
+      "rulesText": "消耗2星能以发动：在己方场上两个指定格子各召唤一个天庭机灵。",
       "arrows": [],
       "tribes": [
         "人类"
@@ -39240,13 +39236,11 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "05e24b47963c661627f37277659c8787103032bbd893ed3d98927652e0a30ff1",
+        "reviewedDesignHash": "9513f4c2303799dc03444d4bb74dc780ce1e701b4c7b7f0f34b0e9be908b4da2",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
-          "continuousEffectRefs": [
-            "32076a26-335a-4023-b92b-f0667b0d8afe:dynamic-attack"
-          ],
+          "continuousEffectRefs": [],
           "abilityRefs": [
             "32076a26-335a-4023-b92b-f0667b0d8afe:activate"
           ],
@@ -39265,7 +39259,7 @@
             "bodyPlanRef": "32076a26-335a-4023-b92b-f0667b0d8afe:activate:body",
             "usage": {
               "window": "Turn",
-              "maxActivations": 4
+              "maxActivations": 1
             },
             "cost": {
               "components": [
@@ -39276,66 +39270,16 @@
                   "amount": 2
                 }
               ]
-            }
+            },
+            "preparationPlanRef": "32076a26-335a-4023-b92b-f0667b0d8afe:activate:prepare"
           }
         ],
-        "continuousEffects": [
-          {
-            "id": "32076a26-335a-4023-b92b-f0667b0d8afe:dynamic-attack",
-            "lifetime": "WhileHostInBattlefield",
-            "activeCondition": {
-              "type": "Always"
-            },
-            "affectedScope": {
-              "query": "Self",
-              "host": "Host"
-            },
-            "contributions": [
-              {
-                "type": "StatModifier",
-                "stat": "Attack",
-                "operation": "Set",
-                "value": 1,
-                "modifierLayer": "Characteristic",
-                "valueSource": {
-                  "kind": "FriendlyBattlefieldQuantitizedTagAmount",
-                  "tag": "CelestialSprite",
-                  "excludeAffected": false
-                },
-                "contributionId": "32076a26-335a-4023-b92b-f0667b0d8afe:dynamic-attack:0"
-              }
-            ]
-          }
-        ],
+        "continuousEffects": [],
         "plans": [
           {
             "planVersion": 1,
             "planId": "32076a26-335a-4023-b92b-f0667b0d8afe:activate:body",
             "steps": [
-              {
-                "elementId": "select-grids",
-                "select": {
-                  "saveAs": "grids",
-                  "valueType": "Grid",
-                  "scope": {
-                    "query": "TerritoryGrids",
-                    "relation": "Friendly",
-                    "filters": [
-                      {
-                        "field": "canSummonCard",
-                        "op": "Equals",
-                        "value": "0866ae89-88bb-48df-8a07-950fd6e1cfb5"
-                      }
-                    ]
-                  },
-                  "policy": {
-                    "kind": "RandomSelect",
-                    "min": 0,
-                    "max": 1,
-                    "canCancel": false
-                  }
-                }
-              },
               {
                 "elementId": "summon-each",
                 "forEach": {
@@ -39361,7 +39305,47 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "该随从的基础攻击力等同于己方场上天庭机灵的数量（包含强袭型、重装型和统御型）。每回合限四次，消耗2星能以发动：在己方场上随机召唤一个天庭机灵。"
+              "rawRulesText": "消耗2星能以发动：在己方场上两个指定格子各召唤一个天庭机灵。",
+              "inputs": [
+                "grids"
+              ]
+            }
+          },
+          {
+            "planVersion": 1,
+            "planId": "32076a26-335a-4023-b92b-f0667b0d8afe:activate:prepare",
+            "steps": [
+              {
+                "elementId": "select-grids",
+                "select": {
+                  "saveAs": "grids",
+                  "valueType": "Grid",
+                  "scope": {
+                    "query": "TerritoryGrids",
+                    "relation": "Friendly",
+                    "filters": [
+                      {
+                        "field": "canSummonCard",
+                        "op": "Equals",
+                        "value": "0866ae89-88bb-48df-8a07-950fd6e1cfb5"
+                      }
+                    ]
+                  },
+                  "policy": {
+                    "kind": "PlayerSelect",
+                    "min": 2,
+                    "max": 2,
+                    "canCancel": false
+                  }
+                }
+              }
+            ],
+            "annotations": {
+              "rawRulesText": "消耗2星能以发动：在己方场上两个指定格子各召唤一个天庭机灵。",
+              "exports": [
+                "grids"
+              ],
+              "semanticRole": "ActivationPreparation"
             }
           }
         ]
@@ -40534,7 +40518,7 @@
       "costResource": "Star",
       "costAmount": 4,
       "durability": 0,
-      "rulesText": "入场：选择场上一个友方机械，将其献祭，获得等同于目标自身等级一半的星能。",
+      "rulesText": "入场：选择并解放场上一个友方机械，获得等同于目标自身等级一半的星能。",
       "arrows": [
         "NE"
       ],
@@ -40549,7 +40533,7 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "7fc8c9688395968e3f1949e3d71a5017439b5db59ba362dd08ba8107e6acba51",
+        "reviewedDesignHash": "a71037cd2383be83afa503a9f837570dfffe52d19e79f71240a91ade13cf0db8",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -40663,7 +40647,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "入场：选择场上一个友方机械，将其献祭，获得等同于目标自身等级一半的星能。",
+              "rawRulesText": "入场：选择并解放场上一个友方机械，获得等同于目标自身等级一半的星能。",
               "inputs": [
                 "target"
               ]
@@ -40708,7 +40692,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "入场：选择场上一个友方机械，将其献祭，获得等同于目标自身等级一半的星能。",
+              "rawRulesText": "入场：选择并解放场上一个友方机械，获得等同于目标自身等级一半的星能。",
               "exports": [
                 "target"
               ],
@@ -43765,7 +43749,7 @@
       "health": 4,
       "movement": 2,
       "durability": 0,
-      "rulesText": "每当己方天庭机灵（含强袭型、重装型和统御型）被召唤时：随机点亮其一个一次性箭头。\n入场：[快速] 在己方场上召唤一个天庭机灵。",
+      "rulesText": "每当己方天庭机灵（含强袭型、重装型和统御型）被召唤时：[快速] 随机点亮其一个一次性箭头。\n入场：[快速] 在己方场上召唤一个天庭机灵。",
       "arrows": [],
       "tribes": [
         "机械",
@@ -43782,7 +43766,7 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "c599456120d02276e964aa1cb393f61339d8172340f287761e3c354944310902",
+        "reviewedDesignHash": "30661d66b5f831ce52862ab7341188170b2d9a68b416df2de5b0b5b6dd5b1635",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -43864,7 +43848,7 @@
                     "filters": []
                   },
                   "bodyPlanRef": "ca89907e-39d3-4a97-99e8-f79c2d2a68b6:sprite-entry:body",
-                  "executionTiming": "Slow"
+                  "executionTiming": "Quick"
                 }
               }
             ]
@@ -43924,7 +43908,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "每当己方天庭机灵（含强袭型、重装型和统御型）被召唤时：随机点亮其一个一次性箭头。\n入场：[快速] 在己方场上召唤一个天庭机灵。"
+              "rawRulesText": "每当己方天庭机灵（含强袭型、重装型和统御型）被召唤时：[快速] 随机点亮其一个一次性箭头。\n入场：[快速] 在己方场上召唤一个天庭机灵。"
             }
           },
           {
@@ -43947,7 +43931,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "每当己方天庭机灵（含强袭型、重装型和统御型）被召唤时：随机点亮其一个一次性箭头。\n入场：[快速] 在己方场上召唤一个天庭机灵。"
+              "rawRulesText": "每当己方天庭机灵（含强袭型、重装型和统御型）被召唤时：[快速] 随机点亮其一个一次性箭头。\n入场：[快速] 在己方场上召唤一个天庭机灵。"
             }
           }
         ]
@@ -43969,7 +43953,7 @@
       "health": 5,
       "movement": 2,
       "durability": 0,
-      "rulesText": "每当己方天庭机灵（含强袭型、重装型和统御型）被召唤时：随机点亮其一个持续性箭头。\n入场：[快速] 在己方场上召唤两个天庭机灵。",
+      "rulesText": "每当己方天庭机灵（含强袭型、重装型和统御型）被召唤时：[快速] 随机点亮其一个持续性箭头。\n入场：[快速] 在己方场上召唤两个天庭机灵。",
       "arrows": [],
       "tribes": [
         "机械",
@@ -43985,7 +43969,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "8b43891efca1873211c1ab93726dca0afdceace5200f1661ab4a7fceef034f4a",
+        "reviewedDesignHash": "db9d2aa43f836d459843c1fc3f87efa1939bf0a044af4e09abc37c7947c374ef",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -44067,7 +44051,7 @@
                     "filters": []
                   },
                   "bodyPlanRef": "4ec83a5a-7627-4ff6-b789-5c393ffb1aff:sprite-entry:body",
-                  "executionTiming": "Slow"
+                  "executionTiming": "Quick"
                 }
               }
             ]
@@ -44127,7 +44111,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "每当己方天庭机灵（含强袭型、重装型和统御型）被召唤时：随机点亮其一个持续性箭头。\n入场：[快速] 在己方场上召唤两个天庭机灵。"
+              "rawRulesText": "每当己方天庭机灵（含强袭型、重装型和统御型）被召唤时：[快速] 随机点亮其一个持续性箭头。\n入场：[快速] 在己方场上召唤两个天庭机灵。"
             }
           },
           {
@@ -44150,7 +44134,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "每当己方天庭机灵（含强袭型、重装型和统御型）被召唤时：随机点亮其一个持续性箭头。\n入场：[快速] 在己方场上召唤两个天庭机灵。"
+              "rawRulesText": "每当己方天庭机灵（含强袭型、重装型和统御型）被召唤时：[快速] 随机点亮其一个持续性箭头。\n入场：[快速] 在己方场上召唤两个天庭机灵。"
             }
           }
         ]
