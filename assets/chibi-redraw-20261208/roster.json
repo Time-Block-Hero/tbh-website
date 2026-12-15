@@ -1,0 +1,65 @@
+{
+  "styleReferenceSha256": "2e75c2188a734691bd43a27a776baad9b0ba8bdac93bbb335c6ca90ed3d1660e",
+  "entries": [
+    {
+      "id": "SA-019",
+      "uid": "0dde3972-5b69-4c3c-a17b-855656bf15cf",
+      "cardId": "SA-019",
+      "selectedArtId": "veteran-explorer-04"
+    },
+    {
+      "id": "SA-021",
+      "uid": "95cafaa8-76d6-44a7-a054-bc7f7547de55",
+      "cardId": "SA-021",
+      "selectedArtId": "vivian-the-phantom-02"
+    },
+    {
+      "id": "SA-022",
+      "uid": "dfdf7085-bfcd-4c9e-bddf-fef4f8cbde40",
+      "cardId": "SA-022",
+      "selectedArtId": "aggregate-of-longing-01"
+    },
+    {
+      "id": "MCC-018",
+      "uid": "e5e037be-5663-42c6-8eca-bc1df6ce1793",
+      "cardId": "MCC-018",
+      "selectedArtId": "multi-agent-warlock-01"
+    },
+    {
+      "id": "MCC-024-01",
+      "uid": "bdf7df39-7bd9-4b07-843a-e77ff04928ce",
+      "cardId": "MCC-024-01",
+      "selectedArtId": "celestial-sprite-assault-form-01"
+    },
+    {
+      "id": "MCC-025-01",
+      "uid": "2d33a151-418e-441a-8614-d3e4281d5b63",
+      "cardId": "MCC-025-01",
+      "selectedArtId": "celestial-sprite-bulwark-form-01"
+    },
+    {
+      "id": "MCC-026-01",
+      "uid": "634ce9a4-898f-4fee-9149-0b36cd2cef2c",
+      "cardId": "MCC-026-01",
+      "selectedArtId": "celestial-sprite-command-form-01"
+    },
+    {
+      "id": "MCC-029",
+      "uid": "ca89907e-39d3-4a97-99e8-f79c2d2a68b6",
+      "cardId": "MCC-029",
+      "selectedArtId": "albi-zero-data-angel-02"
+    },
+    {
+      "id": "MCC-030",
+      "uid": "93edf25f-e7a5-4630-b9f3-b8d12ff853bc",
+      "cardId": "MCC-030",
+      "selectedArtId": "the-mentor-02"
+    },
+    {
+      "id": "MCC-UN-001",
+      "uid": "0866ae89-88bb-48df-8a07-950fd6e1cfb5",
+      "cardId": "MCC-UN-001",
+      "selectedArtId": "celestial-sprite-02"
+    }
+  ]
+}

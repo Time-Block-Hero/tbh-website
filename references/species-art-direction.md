@@ -15,6 +15,10 @@ This derived guide follows `references/setting-art-contract.md`, `bestiary-taxon
 - “Wings” are a configurable sacred system rather than one fixed anatomy. Approved forms include translucent photonic wings, mobile aegis shields, articulated solar sails, floating star-reliquaries or restrained remote cannons, energy-ribbon fins, and segmented orbital-cathedral structures. Their silhouette must remain numinous before it reads as military hardware.
 - Approved lower vessels include concentric hover discs, gyroscopic astrolabes, comet cores, resonance bells, toroidal reliquaries, and open constellation thrones. Petal skirts are optional, never mandatory. Across all variants, the biomimetic face, ceramic torso, compact core, legless hover transition, and halo signal are the family invariants.
 
+### Explicit individual exception: Albi Zero (2026-12-08)
+
+The user explicitly redesigned Data Angel Albi Zero as a fully humanoid girl, with normal legs and several miniature Sprites around her. Do not force the generic legless Angel chassis, wings, or halo onto this individual. Give this Legendary character a distinctive authored silhouette and a clear focal hierarchy. This individual exception does not change other Angel designs.
+
 ### Role derivation
 
 - **天使—星光开悟者 / Starlight Enlightener:** emphasize a human-identifiable biomimetic face, translucent star-energy computation lens, solar-sail or energy-ribbon wings, and an astrolabe or comet-core vessel. Accumulated movement should visibly align constellations and concentrate star-energy into insight.
@@ -27,16 +31,22 @@ This derived guide follows `references/setting-art-contract.md`, `bestiary-taxon
 
 ## 天庭机灵 / Celestial Sprite
 
-### Canonical body plan
+### Current card-art redesign (2026-12-08)
 
-- Every Sprite uses the same permanently hovering compact frame, about 45 centimeters across: a rounded pearl-white teardrop body, one expressive cyan visor, two long swept-back sensor ear-fins, an oval belly learning-core, two tiny three-finger tool hands, and a ventral antigravity aperture.
-- Sensor fins are engineered communications and ranging arrays, not rabbit ears. Charm comes from round proportions, curious body tilts, timing, and visor response rather than fur, plush surfaces, infant anatomy, or limbs.
-- Sprites never have legs, feet, wheels, walking poses, or ground contact. Accumulated movement deploys concentric hover rings and two vector fins in sequence: quiet drift, agile cruise, then high-speed route traversal. The chassis never grows or transforms into another creature.
-- Future job variants may swap only the backpack hardpoint, tool hands, or compact cargo pod. The face shell, sensor fins, torso core, hip width, and leg proportions remain invariant.
+The user's new redesign brief supersedes the earlier legless hover-only restriction for Celestial Sprite card art. Preserve the common identity across the base, Assault, Bulwark, and Command configurations; they are role configurations, not four unrelated species. Older bestiary concept sheets remain historical references and must not override this task's new body plan. This change does not alter the legless Angel body plan above.
+
+- Compact bipedal robot, approximately two and a half heads tall, with a pearl-white rounded trapezoid helmet, two swept-back sensor fins, a dark face screen with expressive cyan eyes, and an oval amber learning-core.
+- Egg-shaped torso, cobalt modular armor, graphite joints, small three-finger tool hands, short legs and split-toe magnetic boots. Charm comes from readable proportions, posture and screen expressions. No console branding or copied commercial character identifiers.
+- Base form: curious maintenance companion with a light frame. Assault: compact forearm pulse lances, shoulder boosters and streamlined armor. Bulwark: layered shoulder shields, broad protective forearms and armor-distribution modules. Command: segmented communications crown, relay panels and miniature orbital nodes.
+- Keep helmet, fins, eyes, core and overall proportions consistent. Distinguish configurations through equipment, silhouette, task and composition, not color swaps alone. Ordinary upgraded cards continue to reuse artwork and rely on in-game VFX.
+
+### Learning-agent narrative (2026-12-08)
+
+The user defines Sprites as an AI-agent metaphor: individual agents learn different things, then aggregate their knowledge into higher shared intelligence. Use distinct learned structures, task simulations and convergence to support spell storytelling; do not depict every spell as another standing Sprite portrait. The three Retrofit spells form one coherent family of on-screen engineering blueprints with role-specific modules. Machine Reawakening focuses on a machine being strengthened and need not feature a Sprite. Sprite Boot Sequence shows summoning or data-to-body reconstruction, not an ordinary posed unit. The Mentor is an advanced robot whose own chassis dominates its illustration, not a relationship scene with a small Sprite. These are visual narrative constraints, not additional gameplay abilities.
 
 ### Reusable derivation template
 
-> Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, [rarity] Celestial Sprite minion. The same canonical compact floating Sprite chassis—rounded pearl teardrop body, single cyan expressive visor, swept-back twin sensor fins, oval belly learning-core, tiny three-finger tool hands, and ventral antigravity aperture—performs [card-specific task]. Show [quiet drift / agile cruise / high-speed traversal] through progressively deployed concentric hover rings and vector fins, while the body proportions remain unchanged and the machine never touches the ground. Add only [role-specific backpack, tool, or cargo module]. Premium industrial sci-fi anime rendering in the Machine Celestial Court pearl-white, ice-blue, cobalt, graphite, cyan, and restrained warm-gold palette. Adorable through round proportions, intelligent posture, and visor expression; absolutely no legs, feet, wheels, fur, or walking poses. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.
+> Standalone tall portrait 5:8 artwork for Time-Block Hero. The same compact bipedal Celestial Sprite—pearl-white rounded trapezoid helmet, swept twin sensor fins, expressive cyan eyes on a dark face display, oval amber learning-core, cobalt modular armor, graphite joints, three-finger hands and short magnetic boots—performs [specific action]. Add [role-specific equipment]. Use a camera, pose and environment distinct from the reference while preserving identity. Sci-fi anime illustration with crisp contours, designed cel values and painterly engineered environments; decisive subject in the upper square crop. Artwork only, no readable text, brands, watermark, card frame or UI.
 
 ## 空亡体 / Hollow-Null
 

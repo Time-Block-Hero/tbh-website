@@ -1,0 +1,285 @@
+{
+  "revisionId": "issue179-20261215-factions250",
+  "approvalUrl": "https://github.com/Time-Block-Hero/time-block-hero-unified/issues/179",
+  "previousRevisionId": "issue179-20261208-factions248",
+  "displayIdChanges": [
+    {
+      "uid": "2d4d2da4-9358-485f-a2f5-be712ae86c9e",
+      "previous": "MCC-006",
+      "current": "MCC-030"
+    },
+    {
+      "uid": "3c5008f8-ae14-420a-92c1-a6d29d53ba00",
+      "previous": "MCC-006-UP",
+      "current": "MCC-030-UP"
+    },
+    {
+      "uid": "6c82d274-e2b9-4626-9bab-deb01dd09048",
+      "previous": "MCC-007",
+      "current": "MCC-006"
+    },
+    {
+      "uid": "c1a2c9af-3f22-4f77-993c-c6e4b1732695",
+      "previous": "MCC-008",
+      "current": "MCC-007"
+    },
+    {
+      "uid": "5121261f-8b88-4bb0-b882-717b44188f74",
+      "previous": "MCC-008-01",
+      "current": "MCC-007-01"
+    },
+    {
+      "uid": "8f084b1a-e770-413d-800e-61165fc3b4d9",
+      "previous": "MCC-009",
+      "current": "MCC-028"
+    },
+    {
+      "uid": "7006714f-8f84-45cc-8b58-3972511ded04",
+      "previous": "MCC-009-UP",
+      "current": "MCC-028-UP"
+    },
+    {
+      "uid": "0c3119ed-d309-4a38-b760-1839d8bae416",
+      "previous": "MCC-010",
+      "current": "MCC-008"
+    },
+    {
+      "uid": "274a5d57-9246-4b40-a51a-3bc473e7193b",
+      "previous": "MCC-011",
+      "current": "MCC-009"
+    },
+    {
+      "uid": "21401534-7b13-41d1-a4c4-e52108726727",
+      "previous": "MCC-011-01",
+      "current": "MCC-009-01"
+    },
+    {
+      "uid": "b6326476-ec83-478d-afcd-91b3cec23740",
+      "previous": "MCC-012",
+      "current": "MCC-010"
+    },
+    {
+      "uid": "43588596-cb83-42e9-b6aa-8cc3ea07e6cf",
+      "previous": "MCC-013",
+      "current": "MCC-011"
+    },
+    {
+      "uid": "ad01b613-32a7-422a-a227-6e921ce275c2",
+      "previous": "MCC-014",
+      "current": "MCC-012"
+    },
+    {
+      "uid": "1b818098-53a5-4d54-8fb1-01bcdf9f4785",
+      "previous": "MCC-015",
+      "current": "MCC-013"
+    },
+    {
+      "uid": "a7fd54b2-394a-4158-b732-de3c78300a47",
+      "previous": "MCC-015-UP",
+      "current": "MCC-013-UP"
+    },
+    {
+      "uid": "d06e4b53-ba45-4f1b-9034-7a7d9773bceb",
+      "previous": "MCC-016",
+      "current": "MCC-014"
+    },
+    {
+      "uid": "f8f13fa4-7cfe-499f-8001-2fe39933d6e8",
+      "previous": "MCC-016-UP",
+      "current": "MCC-014-UP"
+    },
+    {
+      "uid": "a1280d89-cace-4754-aa58-d95b005db3d4",
+      "previous": "MCC-017",
+      "current": "MCC-015"
+    },
+    {
+      "uid": "8e3ec16d-c4d8-4328-8aba-8ac50a1c4054",
+      "previous": "MCC-017-UP",
+      "current": "MCC-015-UP"
+    },
+    {
+      "uid": "e5e037be-5663-42c6-8eca-bc1df6ce1793",
+      "previous": "MCC-018",
+      "current": "MCC-016"
+    },
+    {
+      "uid": "32076a26-335a-4023-b92b-f0667b0d8afe",
+      "previous": "MCC-018-UP",
+      "current": "MCC-016-UP"
+    },
+    {
+      "uid": "553b6075-b64c-406e-a156-44ab40f8e0c3",
+      "previous": "MCC-019",
+      "current": "MCC-029"
+    },
+    {
+      "uid": "a7431e74-535a-46fc-ae49-8aec42605e36",
+      "previous": "MCC-019-UP",
+      "current": "MCC-029-UP"
+    },
+    {
+      "uid": "731b9886-bc52-4778-b3ea-3ec7319b5d12",
+      "previous": "MCC-020",
+      "current": "MCC-022"
+    },
+    {
+      "uid": "a532d4a0-7e3c-40b5-9f03-ebf120eeeed3",
+      "previous": "MCC-020-UP",
+      "current": "MCC-022-UP"
+    },
+    {
+      "uid": "74270915-45c5-4390-8f5c-2c9d7f74c11d",
+      "previous": "MCC-021",
+      "current": "MCC-017"
+    },
+    {
+      "uid": "dc739e3d-68e8-49b5-afd8-cd3e9c8e3e47",
+      "previous": "MCC-021-UP",
+      "current": "MCC-017-UP"
+    },
+    {
+      "uid": "0776ec7e-9aaa-4a6a-809b-685e30ee99e6",
+      "previous": "MCC-022",
+      "current": "MCC-018"
+    },
+    {
+      "uid": "7eef8d86-cf9e-48a2-84c2-91717f5f351e",
+      "previous": "MCC-022-UP",
+      "current": "MCC-018-UP"
+    },
+    {
+      "uid": "8dfcf6c3-76f5-4a2d-9a3b-28b6005049f7",
+      "previous": "MCC-023",
+      "current": "MCC-027"
+    },
+    {
+      "uid": "00272657-a7ce-4270-b10a-ca4975fd38e4",
+      "previous": "MCC-023-UP",
+      "current": "MCC-027-UP"
+    },
+    {
+      "uid": "9b5d7254-ddfc-4854-bbcf-00c3f9273fd8",
+      "previous": "MCC-024",
+      "current": "MCC-019"
+    },
+    {
+      "uid": "bdf7df39-7bd9-4b07-843a-e77ff04928ce",
+      "previous": "MCC-024-01",
+      "current": "MCC-019-01"
+    },
+    {
+      "uid": "8fbc1054-ba6d-406c-9629-698db10b91bd",
+      "previous": "MCC-024-01-UP",
+      "current": "MCC-019-01-UP"
+    },
+    {
+      "uid": "065705d3-122e-478a-a7ac-78a8338aac7f",
+      "previous": "MCC-024-UP",
+      "current": "MCC-019-UP"
+    },
+    {
+      "uid": "a2704e86-1144-4fde-bbea-306840e62b10",
+      "previous": "MCC-025",
+      "current": "MCC-020"
+    },
+    {
+      "uid": "2d33a151-418e-441a-8614-d3e4281d5b63",
+      "previous": "MCC-025-01",
+      "current": "MCC-020-01"
+    },
+    {
+      "uid": "f0ffd5f6-9776-4866-8de9-7bca36499e45",
+      "previous": "MCC-025-01-UP",
+      "current": "MCC-020-01-UP"
+    },
+    {
+      "uid": "0299f1ab-5e0a-4e37-96c6-ccf46a69f809",
+      "previous": "MCC-025-UP",
+      "current": "MCC-020-UP"
+    },
+    {
+      "uid": "ec42e0a9-0498-4246-8f58-7ec2e565202a",
+      "previous": "MCC-026",
+      "current": "MCC-021"
+    },
+    {
+      "uid": "634ce9a4-898f-4fee-9149-0b36cd2cef2c",
+      "previous": "MCC-026-01",
+      "current": "MCC-021-01"
+    },
+    {
+      "uid": "effe3532-081d-46a9-9643-eb7c6d13dc24",
+      "previous": "MCC-026-01-UP",
+      "current": "MCC-021-01-UP"
+    },
+    {
+      "uid": "84e65043-3204-4751-bbf9-82b409d92a1b",
+      "previous": "MCC-026-UP",
+      "current": "MCC-021-UP"
+    },
+    {
+      "uid": "675083cf-30bf-49c8-b7bf-d18fe67fe493",
+      "previous": "MCC-027",
+      "current": "MCC-023"
+    },
+    {
+      "uid": "1a5565df-eceb-47ce-8b6c-5d6810b4dd91",
+      "previous": "MCC-027-UP",
+      "current": "MCC-023-UP"
+    },
+    {
+      "uid": "7522e0e5-1fb6-4a32-914d-992aab4e3c62",
+      "previous": "MCC-028",
+      "current": "MCC-024"
+    },
+    {
+      "uid": "47230f7f-d441-4abb-9f6d-3450217db2e5",
+      "previous": "MCC-028-UP",
+      "current": "MCC-024-UP"
+    },
+    {
+      "uid": "ca89907e-39d3-4a97-99e8-f79c2d2a68b6",
+      "previous": "MCC-029",
+      "current": "MCC-025"
+    },
+    {
+      "uid": "4ec83a5a-7627-4ff6-b789-5c393ffb1aff",
+      "previous": "MCC-029-UP",
+      "current": "MCC-025-UP"
+    },
+    {
+      "uid": "93edf25f-e7a5-4630-b9f3-b8d12ff853bc",
+      "previous": "MCC-030",
+      "current": "MCC-026"
+    },
+    {
+      "uid": "962848e2-1e61-4ee9-ba3a-589fa89c0c0f",
+      "previous": "MCC-030-UP",
+      "current": "MCC-026-UP"
+    }
+  ],
+  "addedDesignUids": [
+    "33383037-31cf-4f28-9b8c-022219636461",
+    "3ceab3f3-c57c-4717-89db-eace36bcba16",
+    "7a29c1c6-2559-467c-97d2-e7981134fb1e"
+  ],
+  "admittedUids": [
+    "33383037-31cf-4f28-9b8c-022219636461",
+    "3ceab3f3-c57c-4717-89db-eace36bcba16",
+    "5121261f-8b88-4bb0-b882-717b44188f74",
+    "7a29c1c6-2559-467c-97d2-e7981134fb1e",
+    "c1a2c9af-3f22-4f77-993c-c6e4b1732695",
+    "faba227c-aad4-425d-b905-a7c62f14a94e"
+  ],
+  "retiredPlaytestUids": [
+    "2d4d2da4-9358-485f-a2f5-be712ae86c9e",
+    "3c5008f8-ae14-420a-92c1-a6d29d53ba00",
+    "553b6075-b64c-406e-a156-44ab40f8e0c3",
+    "a7431e74-535a-46fc-ae49-8aec42605e36"
+  ],
+  "directDependencyUids": [
+    "5121261f-8b88-4bb0-b882-717b44188f74",
+    "3ceab3f3-c57c-4717-89db-eace36bcba16"
+  ]
+}

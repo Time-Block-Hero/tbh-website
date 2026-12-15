@@ -1,6 +1,6 @@
 # Rarity-based art direction
 
-Use rarity to scale compositional ambition, narrative density, and finish. Keep every rarity production-ready at the same output resolution and in the same Industrial Sci-Fi Anime style. Lower rarity means a clearer, more economical visual idea—not visibly poor workmanship.
+Use rarity to scale compositional ambition, narrative density, and finish. Keep every rarity production-ready at the same output resolution, with a deliberately chosen medium suited to each card. The user approved broader science-fiction art direction on 2026-11-29: Industrial Sci-Fi Anime, conceptual oil painting, decorative printmaking, and watercolor are available directions; no single reference image is a universal template. Lower rarity means a clearer, more economical visual idea—not visibly poor workmanship.
 
 Rarity never overrides card type. Minions, characters, and creatures still need a recognizable primary subject; spells, tactics, and events still need a readable action, transformation, or process.
 

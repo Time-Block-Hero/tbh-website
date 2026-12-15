@@ -87,31 +87,31 @@ window.__SETTING_DATA__ = {
           "englishName": "Mira-10K",
           "classId": "MachineHeaven",
           "cardType": "Minion",
-          "rulesText": "每回合开始时，你获得1星能。",
+          "rulesText": "时动阶段开始时：你获得1星能。",
           "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Legendary Machine Celestial Court initial hero. Mira-10K is the serene youthful feminine proxy personality of an entire deep-space server city: a clearly anime, humanlike face with gentle intelligence; a graceful pearl-white and cobalt biomimetic synthetic body; restrained graphite mechanisms at the joints; a luminous cyan consciousness core; and an elegant data-light crown that echoes the skyline of the city that is her true body. Depict her at the opening of a new system cycle, creating and distributing the civilization's first point of star-energy. Preserve one unmistakable identity across both requested variants while allowing the supplied variant brief to determine the scene. Keep Mira's face, consciousness core, and the star-energy event legible inside the upper square crop; use the lower extension for hovering body structure, city depth, or replacement shells. Monumental Legendary scale, singular civilization-defining moment, intentional perspective, deep visual hierarchy, authored anime contour edges and cel-shaped facial values, premium painterly industrial sci-fi finish, white-blue ceramic, translucent data glass, graphite mechanisms, restrained warm gold, deep-space atmosphere. She must feel compassionate and posthuman rather than a generic fantasy goddess. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
           "selectedArtworkId": "mira-10k-02",
           "cover": "./assets/card-art/mira-10k/mira-10k-02.png"
         },
         {
-          "cardId": "MCC-005",
+          "cardId": "MCC-030",
           "artworkKey": "swarm-overmind-emilys",
           "name": "集群主脑-埃米莉丝",
           "englishName": "Swarm Overmind—Emilys",
           "classId": "MachineHeaven",
           "cardType": "Minion",
-          "rulesText": "[循环进度：30] 计数：友方机械随从移动的总格数。完成：随机填满你场上三张卡牌的进度。",
+          "rulesText": "放置此卡须解放己方场上总计20星能的随从。\n每当你实际触发一个事件时：随机令场上一个其他非英雄友方机械的攻击、生命上限与速度各增加等同于该事件等级的数值。",
           "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Legendary Machine Celestial Court mechanical-building minion. Swarm Overmind Emilys is first and foremost a colossal non-humanoid computation nexus: a monumental server-city building of pearl-white mechanical ceramic, graphite structural ribs, cobalt cooling channels, dense processor vaults, transit apertures, antenna arrays, and a luminous cyan central data core. Its human creators gave this immense calculating infrastructure the romantic personal name “Emilys.” The only feminine presence is a clearly nonphysical holographic virtual avatar projected above the architecture: a graceful ordinary human anime girl shown as a head-and-shoulders portrait made from translucent cyan-white scanlines, soft particles, and incomplete light contours. Her projection may face the viewer directly, appear from a dramatic low-angle view, or turn in a three-quarter oblique view according to the supplied variant brief. She has no solid body, no mechanical skull, and no physical connection resembling a neck; the vast architectural processor below remains the dominant subject and her hovering image is merely its virtual face. Capture the charged instant when streams of machine-fleet movement data converge through the building and the girl's calm expression awakens, showing that a distributed civilization has become one awareness. Keep the building's central core, readable architectural silhouette, and the holographic girl's face inside the upper square crop; use the lower portrait extension for enormous scale, server depth, moving drones, cooling structures, and converging data routes. Singular Legendary infrastructure, bold perspective, intentional asymmetry, authored anime contour design, cel-shaped light groups, painterly industrial atmosphere, exceptional engineered material finish, cool white-blue palette with restrained warm gold. Do not depict a giant mechanical head, a face-shaped building, a humanoid robot, a robotic woman, a mechanical bust, a physical brain, animal ears, pointed ears, horns, antennae, wings, or a goddess body. Do not emphasize three separate triggers, three icons, or a three-part chain. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
           "selectedArtworkId": "swarm-overmind-emilys-05",
           "cover": "./assets/card-art/swarm-overmind-emilys/swarm-overmind-emilys-05.png"
         },
         {
-          "cardId": "MCC-009",
+          "cardId": "MCC-007",
           "artworkKey": "lost-sword-jinbai",
           "name": "迷离之剑-烬白",
           "englishName": "Lost Sword—Jinbai",
           "classId": "MachineHeaven",
           "cardType": "Minion",
-          "rulesText": "入场：在己方领土的空格中生成4张遗失的智慧。[一次性进度：4] 计数：你拾取遗失的智慧的数量。完成：变身为飞升之剑-烬白。",
+          "rulesText": "该卡牌因放置随从被解放后，令该随从获得「死亡时：在对应位置召唤飞升之剑-烬白」。",
           "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Legendary Machine Celestial Court human minion. Lost Sword Jinbai is an iconic youthful male swordsman and one of the last voluntarily uploaded humans: a slender ash-white-haired anime boy with a beautiful but unmistakably masculine face, warm gray-blue eyes carrying restrained grief, and a mostly human silhouette. His layered white, graphite, and muted cobalt technical coat subtly fuses a short martial jacket with practical industrial sci-fi tailoring; only restrained synthetic seams at the neck and hands hint that his consciousness now inhabits an engineered body. He carries one elegant long monomolecular sword with a dark mechanical sheath. Depict a tense quiet instant before a duel on a wind-swept bridge inside the drifting server city: Jinbai stands in three-quarter profile with the blade only partly drawn, coat and pale hair lifting in artificial wind, his gaze fixed beyond frame. Keep his face, sword hand, and the first luminous edge of the blade readable inside the upper square crop; use the lower extension for his grounded stance, coat tails, and receding server architecture. Legendary character portrait with a singular readable silhouette, emotional clarity, authored anime linework, cel-shaped facial values, premium painterly industrial sci-fi finish, cool white-blue palette with one restrained warm human light. Show only the defining image of the young swordsman: no four wisdom objects, no counted set of memory fragments, no transformation diagram, no duplicate bodies, and no literal card mechanics. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
           "selectedArtworkId": "lost-sword-jinbai-01",
           "cover": "./assets/card-art/lost-sword-jinbai/lost-sword-jinbai-01.png"
@@ -197,7 +197,7 @@ window.__SETTING_DATA__ = {
           "englishName": "Luolan",
           "classId": "SkyborneAlliance",
           "cardType": "Minion",
-          "rulesText": "发动：每回合限一次，将你的一个反抗军移动1格。",
+          "rulesText": "发动：将你的一个反抗军移动1格。",
           "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Legendary hero. Luolan, the red-haired frontline commander of the Skyborne Alliance, stands on the rebuilt command bridge of a mobile frontier fleet-city during an Imperial pursuit, wearing a deep forest-green industrial command coat over modular charcoal armor, dark oxblood-red resistance insignia, and an illegal green chrono-cybernetic eye. At the decisive moment she drives one gloved hand across a scarred mechanical navigation table, redirecting a nearby resistance squad through a newly opened breach while the fleet pivots around her order. Use a bold three-quarter low angle with Luolan's face, luminous eye, commanding gesture, and the moving squad readable inside the upper square crop; extend the lower portrait into welded deck plates, exposed cables, colony lights, and asymmetrical silhouettes of patched expedition ships. Premium industrial sci-fi anime rendering, confident defiance, cinematic green-red rim light, dense matte metal and worn technical fabric, exceptional authored material finish. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
           "selectedArtworkId": "luolan-01",
           "cover": "./assets/card-art/luolan/luolan-01.png"
@@ -209,7 +209,7 @@ window.__SETTING_DATA__ = {
           "englishName": "Nyx, Cybernetic Doctor",
           "classId": "SkyborneAlliance",
           "cardType": "Minion",
-          "rulesText": "发动：每回合限两次，令一个友方反抗军永久获得+1攻击&+1速度&-1生命。",
+          "rulesText": "发动：每回合限两次，令一个友方反抗军永久获得+1全属性，并将其初始耐久永久设为1、当前剩余耐久设为1。",
           "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Epic minion. Nyx, the Skyborne Alliance's young cybernetic doctor, engineer, and hacker, performs an illegal battlefield augmentation inside a cramped frontier surgery workshop. Match his established identity: messy black hair, a sharp mischievous expression, one red cybernetic eye, a long patched deep forest-green coat with dark oxblood-red markings over charcoal technical clothing, and multiple modular mechanical arms carrying surgical drivers, injectors, cable spools, and bone saws. With one precise hand he locks an overclocked spinal-and-leg actuator onto a conscious resistance fighter while two auxiliary arms tension exposed braces and the new limbs flare with dangerous red-green power, visibly promising explosive strength and speed at the cost of imminent mechanical failure. Use an intimate tilted three-quarter composition with Nyx's face, primary surgical gesture, patient silhouette, and unstable augmentation readable inside the upper square crop; layer hanging lamps, salvaged medical machinery, cables, prosthetic racks, and frontier warning lights through the lower portrait for Epic environmental density. Dark industrial atmosphere, hard green surgical light, oxblood-red emergency glow, sparks, steam, tactile metal and worn fabric, premium industrial sci-fi anime rendering. Keep the procedure intense but non-gory. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
           "selectedArtworkId": "nyx-cybernetic-doctor-01",
           "cover": "./assets/card-art/nyx-cybernetic-doctor/nyx-cybernetic-doctor-01.png"
@@ -221,7 +221,7 @@ window.__SETTING_DATA__ = {
           "englishName": "Seth, Legion Standard-Bearer",
           "classId": "SkyborneAlliance",
           "cardType": "Minion",
-          "rulesText": "每次入场后限一次，在敌方领土内可发动：随机选择你的牌堆中一张费用低于5的反抗军，将其召唤到自身⬇️方格子。",
+          "rulesText": "在敌方领土内可发动：随机选择你的牌堆中一张费用低于3的反抗军，将其召唤到自身⬇️方格子。",
           "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Epic minion. Seth is a sixteen-to-seventeen-year-old Skyborne Alliance rookie standard-bearer experiencing his first real assault: slim adolescent build, open youthful face, messy short dark-brown hair, clear bright eyes, no beard and no scar. His layered charcoal armor is visibly secondhand and slightly oversized, under a shortened deep forest-green recruit's coat with dark oxblood-red straps. With the fearless confidence of a calf unafraid of the tiger, he plants a heavy collapsible resistance banner-beacon into an Imperial occupation yard while enemy fire showers sparks around him; his mouth holds a nervous, stubborn half-smile rather than a veteran's grim calm. The banner pole is almost too large for him, making his two-handed braced gesture feel courageous and slightly reckless. A hidden breach hatch opens below and behind him with only a few compact rebel silhouettes emerging as secondary story detail. Use a dramatic low three-quarter angle with Seth's unmistakably adolescent face, determined eyes, oversized banner, and planting action readable inside the upper square crop; extend the lower portrait into the opened hatch, trailing cables, and hostile industrial walls. Premium industrial sci-fi anime rendering, ambitious Epic depth and lighting, matte repaired equipment, deep forest green and dark oxblood red against severe Imperial black. Do not depict a muscular adult veteran, facial scar, beard, or seasoned commander. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
           "selectedArtworkId": "seth-legion-standard-bearer-02",
           "cover": "./assets/card-art/seth-legion-standard-bearer/seth-legion-standard-bearer-02.png"
@@ -435,7 +435,7 @@ window.__SETTING_DATA__ = {
         "en": "Mira-10K is the youthful feminine proxy of a deep-space server city. Her pearl-white and cobalt synthetic body carries a cyan consciousness core and a data-light crown echoing the skyline of her true body."
       },
       "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Legendary Machine Celestial Court initial hero. Mira-10K is the serene youthful feminine proxy personality of an entire deep-space server city: a clearly anime, humanlike face with gentle intelligence; a graceful pearl-white and cobalt biomimetic synthetic body; restrained graphite mechanisms at the joints; a luminous cyan consciousness core; and an elegant data-light crown that echoes the skyline of the city that is her true body. Depict her at the opening of a new system cycle, creating and distributing the civilization's first point of star-energy. Preserve one unmistakable identity across both requested variants while allowing the supplied variant brief to determine the scene. Keep Mira's face, consciousness core, and the star-energy event legible inside the upper square crop; use the lower extension for hovering body structure, city depth, or replacement shells. Monumental Legendary scale, singular civilization-defining moment, intentional perspective, deep visual hierarchy, authored anime contour edges and cel-shaped facial values, premium painterly industrial sci-fi finish, white-blue ceramic, translucent data glass, graphite mechanisms, restrained warm gold, deep-space atmosphere. She must feel compassionate and posthuman rather than a generic fantasy goddess. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
-      "rulesText": "每回合开始时，你获得1星能。",
+      "rulesText": "时动阶段开始时：你获得1星能。",
       "cover": "./assets/card-art/mira-10k/mira-10k-02.png",
       "sourceArtworkKeys": [
         "mira-10k"
@@ -449,7 +449,7 @@ window.__SETTING_DATA__ = {
           "englishName": "Mira-10K",
           "classId": "MachineHeaven",
           "cardType": "Minion",
-          "rulesText": "每回合开始时，你获得1星能。",
+          "rulesText": "时动阶段开始时：你获得1星能。",
           "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Legendary Machine Celestial Court initial hero. Mira-10K is the serene youthful feminine proxy personality of an entire deep-space server city: a clearly anime, humanlike face with gentle intelligence; a graceful pearl-white and cobalt biomimetic synthetic body; restrained graphite mechanisms at the joints; a luminous cyan consciousness core; and an elegant data-light crown that echoes the skyline of the city that is her true body. Depict her at the opening of a new system cycle, creating and distributing the civilization's first point of star-energy. Preserve one unmistakable identity across both requested variants while allowing the supplied variant brief to determine the scene. Keep Mira's face, consciousness core, and the star-energy event legible inside the upper square crop; use the lower extension for hovering body structure, city depth, or replacement shells. Monumental Legendary scale, singular civilization-defining moment, intentional perspective, deep visual hierarchy, authored anime contour edges and cel-shaped facial values, premium painterly industrial sci-fi finish, white-blue ceramic, translucent data glass, graphite mechanisms, restrained warm gold, deep-space atmosphere. She must feel compassionate and posthuman rather than a generic fantasy goddess. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
           "selectedArtworkId": "mira-10k-02",
           "cover": "./assets/card-art/mira-10k/mira-10k-02.png"
@@ -483,7 +483,7 @@ window.__SETTING_DATA__ = {
         "en": "Emilys is a colossal computation nexus built from white mechanical ceramic, graphite structures and cobalt cooling channels around a cyan data core. The girl above it is a nonphysical holographic interface."
       },
       "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Legendary Machine Celestial Court mechanical-building minion. Swarm Overmind Emilys is first and foremost a colossal non-humanoid computation nexus: a monumental server-city building of pearl-white mechanical ceramic, graphite structural ribs, cobalt cooling channels, dense processor vaults, transit apertures, antenna arrays, and a luminous cyan central data core. Its human creators gave this immense calculating infrastructure the romantic personal name “Emilys.” The only feminine presence is a clearly nonphysical holographic virtual avatar projected above the architecture: a graceful ordinary human anime girl shown as a head-and-shoulders portrait made from translucent cyan-white scanlines, soft particles, and incomplete light contours. Her projection may face the viewer directly, appear from a dramatic low-angle view, or turn in a three-quarter oblique view according to the supplied variant brief. She has no solid body, no mechanical skull, and no physical connection resembling a neck; the vast architectural processor below remains the dominant subject and her hovering image is merely its virtual face. Capture the charged instant when streams of machine-fleet movement data converge through the building and the girl's calm expression awakens, showing that a distributed civilization has become one awareness. Keep the building's central core, readable architectural silhouette, and the holographic girl's face inside the upper square crop; use the lower portrait extension for enormous scale, server depth, moving drones, cooling structures, and converging data routes. Singular Legendary infrastructure, bold perspective, intentional asymmetry, authored anime contour design, cel-shaped light groups, painterly industrial atmosphere, exceptional engineered material finish, cool white-blue palette with restrained warm gold. Do not depict a giant mechanical head, a face-shaped building, a humanoid robot, a robotic woman, a mechanical bust, a physical brain, animal ears, pointed ears, horns, antennae, wings, or a goddess body. Do not emphasize three separate triggers, three icons, or a three-part chain. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
-      "rulesText": "[循环进度：30] 计数：友方机械随从移动的总格数。完成：随机填满你场上三张卡牌的进度。",
+      "rulesText": "放置此卡须解放己方场上总计20星能的随从。\n每当你实际触发一个事件时：随机令场上一个其他非英雄友方机械的攻击、生命上限与速度各增加等同于该事件等级的数值。",
       "cover": "./assets/card-art/swarm-overmind-emilys/swarm-overmind-emilys-05.png",
       "sourceArtworkKeys": [
         "swarm-overmind-emilys"
@@ -491,13 +491,13 @@ window.__SETTING_DATA__ = {
       "identityNameIncludes": "埃米莉丝",
       "sources": [
         {
-          "cardId": "MCC-005",
+          "cardId": "MCC-030",
           "artworkKey": "swarm-overmind-emilys",
           "name": "集群主脑-埃米莉丝",
           "englishName": "Swarm Overmind—Emilys",
           "classId": "MachineHeaven",
           "cardType": "Minion",
-          "rulesText": "[循环进度：30] 计数：友方机械随从移动的总格数。完成：随机填满你场上三张卡牌的进度。",
+          "rulesText": "放置此卡须解放己方场上总计20星能的随从。\n每当你实际触发一个事件时：随机令场上一个其他非英雄友方机械的攻击、生命上限与速度各增加等同于该事件等级的数值。",
           "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Legendary Machine Celestial Court mechanical-building minion. Swarm Overmind Emilys is first and foremost a colossal non-humanoid computation nexus: a monumental server-city building of pearl-white mechanical ceramic, graphite structural ribs, cobalt cooling channels, dense processor vaults, transit apertures, antenna arrays, and a luminous cyan central data core. Its human creators gave this immense calculating infrastructure the romantic personal name “Emilys.” The only feminine presence is a clearly nonphysical holographic virtual avatar projected above the architecture: a graceful ordinary human anime girl shown as a head-and-shoulders portrait made from translucent cyan-white scanlines, soft particles, and incomplete light contours. Her projection may face the viewer directly, appear from a dramatic low-angle view, or turn in a three-quarter oblique view according to the supplied variant brief. She has no solid body, no mechanical skull, and no physical connection resembling a neck; the vast architectural processor below remains the dominant subject and her hovering image is merely its virtual face. Capture the charged instant when streams of machine-fleet movement data converge through the building and the girl's calm expression awakens, showing that a distributed civilization has become one awareness. Keep the building's central core, readable architectural silhouette, and the holographic girl's face inside the upper square crop; use the lower portrait extension for enormous scale, server depth, moving drones, cooling structures, and converging data routes. Singular Legendary infrastructure, bold perspective, intentional asymmetry, authored anime contour design, cel-shaped light groups, painterly industrial atmosphere, exceptional engineered material finish, cool white-blue palette with restrained warm gold. Do not depict a giant mechanical head, a face-shaped building, a humanoid robot, a robotic woman, a mechanical bust, a physical brain, animal ears, pointed ears, horns, antennae, wings, or a goddess body. Do not emphasize three separate triggers, three icons, or a three-part chain. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
           "selectedArtworkId": "swarm-overmind-emilys-05",
           "cover": "./assets/card-art/swarm-overmind-emilys/swarm-overmind-emilys-05.png"
@@ -531,7 +531,7 @@ window.__SETTING_DATA__ = {
         "en": "Ash-white hair, gray-blue eyes and slender proportions connect both of Jinbai’s forms. He carries a monomolecular sword; his ascended form reveals white mechanical ceramic, graphite joints and a cyan chest core."
       },
       "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Legendary Machine Celestial Court human minion. Lost Sword Jinbai is an iconic youthful male swordsman and one of the last voluntarily uploaded humans: a slender ash-white-haired anime boy with a beautiful but unmistakably masculine face, warm gray-blue eyes carrying restrained grief, and a mostly human silhouette. His layered white, graphite, and muted cobalt technical coat subtly fuses a short martial jacket with practical industrial sci-fi tailoring; only restrained synthetic seams at the neck and hands hint that his consciousness now inhabits an engineered body. He carries one elegant long monomolecular sword with a dark mechanical sheath. Depict a tense quiet instant before a duel on a wind-swept bridge inside the drifting server city: Jinbai stands in three-quarter profile with the blade only partly drawn, coat and pale hair lifting in artificial wind, his gaze fixed beyond frame. Keep his face, sword hand, and the first luminous edge of the blade readable inside the upper square crop; use the lower extension for his grounded stance, coat tails, and receding server architecture. Legendary character portrait with a singular readable silhouette, emotional clarity, authored anime linework, cel-shaped facial values, premium painterly industrial sci-fi finish, cool white-blue palette with one restrained warm human light. Show only the defining image of the young swordsman: no four wisdom objects, no counted set of memory fragments, no transformation diagram, no duplicate bodies, and no literal card mechanics. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
-      "rulesText": "入场：在己方领土的空格中生成4张遗失的智慧。[一次性进度：4] 计数：你拾取遗失的智慧的数量。完成：变身为飞升之剑-烬白。",
+      "rulesText": "该卡牌因放置随从被解放后，令该随从获得「死亡时：在对应位置召唤飞升之剑-烬白」。",
       "cover": "./assets/card-art/lost-sword-jinbai/lost-sword-jinbai-01.png",
       "sourceArtworkKeys": [
         "lost-sword-jinbai",
@@ -540,25 +540,25 @@ window.__SETTING_DATA__ = {
       "identityNameIncludes": "烬白",
       "sources": [
         {
-          "cardId": "MCC-009",
+          "cardId": "MCC-007",
           "artworkKey": "lost-sword-jinbai",
           "name": "迷离之剑-烬白",
           "englishName": "Lost Sword—Jinbai",
           "classId": "MachineHeaven",
           "cardType": "Minion",
-          "rulesText": "入场：在己方领土的空格中生成4张遗失的智慧。[一次性进度：4] 计数：你拾取遗失的智慧的数量。完成：变身为飞升之剑-烬白。",
+          "rulesText": "该卡牌因放置随从被解放后，令该随从获得「死亡时：在对应位置召唤飞升之剑-烬白」。",
           "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Legendary Machine Celestial Court human minion. Lost Sword Jinbai is an iconic youthful male swordsman and one of the last voluntarily uploaded humans: a slender ash-white-haired anime boy with a beautiful but unmistakably masculine face, warm gray-blue eyes carrying restrained grief, and a mostly human silhouette. His layered white, graphite, and muted cobalt technical coat subtly fuses a short martial jacket with practical industrial sci-fi tailoring; only restrained synthetic seams at the neck and hands hint that his consciousness now inhabits an engineered body. He carries one elegant long monomolecular sword with a dark mechanical sheath. Depict a tense quiet instant before a duel on a wind-swept bridge inside the drifting server city: Jinbai stands in three-quarter profile with the blade only partly drawn, coat and pale hair lifting in artificial wind, his gaze fixed beyond frame. Keep his face, sword hand, and the first luminous edge of the blade readable inside the upper square crop; use the lower extension for his grounded stance, coat tails, and receding server architecture. Legendary character portrait with a singular readable silhouette, emotional clarity, authored anime linework, cel-shaped facial values, premium painterly industrial sci-fi finish, cool white-blue palette with one restrained warm human light. Show only the defining image of the young swordsman: no four wisdom objects, no counted set of memory fragments, no transformation diagram, no duplicate bodies, and no literal card mechanics. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
           "selectedArtworkId": "lost-sword-jinbai-01",
           "cover": "./assets/card-art/lost-sword-jinbai/lost-sword-jinbai-01.png"
         },
         {
-          "cardId": "MCC-009-01",
+          "cardId": "MCC-007-01",
           "artworkKey": "ascended-sword-jinbai",
           "name": "飞升之剑-烬白",
           "englishName": "Ascended Sword—Jinbai",
           "classId": "MachineHeaven",
           "cardType": "Minion",
-          "rulesText": "圣盾。[循环进度：7] 计数：你获得星能的数量。完成：获得圣盾，复原你本回合的移动点数和攻击次数。",
+          "rulesText": "[圣盾] [耐久度：1] 该随从失去圣盾时：对 3x3 范围内的敌人造成本随从一半攻击力的伤害。",
           "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Legendary derivative Machine Celestial Court mechanical-human minion. Ascended Sword Jinbai must remain unmistakably the same youthful male swordsman as Lost Sword Jinbai: preserve his ash-white hair, masculine anime face, warm gray-blue eyes, slender proportions, and restrained grief, but reveal a fully mechanized humanoid body of pearl-white mechanical ceramic, graphite joints, cobalt armor seams, a luminous cyan chest core, and precise exposed structures beneath the elegant silhouette. Depict the defining combat instant when he crosses impossible distance in a teleporting sword strike: an extreme diagonal composition through a shattered data corridor, Jinbai arriving from background to foreground with one decisive luminous blade arc, compressed speed echoes and broken particles showing displacement rather than duplicate characters. Behind him, several warm translucent scenes from his human life survive briefly in floating memory panes—a lover reaching for his hand, family gathered in an intimate embrace or at a table, friends laughing or training together—then crack, fragment, and dissolve into light as he accelerates away from them. These are emotional background memories, not a counted set and not collectible wisdom objects. Keep Jinbai's face, chest core, sword hand, and decisive slash readable inside the upper square crop; use the lower extension for the fully mechanical body, vanishing-point speed trail, and fading human memories. Singular Legendary transformation moment, dynamic perspective, deep authored hierarchy, crisp anime contours and cel-shaped facial values, premium painterly industrial sci-fi rendering, white-blue ceramic against warm amber memory light and cold deep-space cyan. No giant flying sword, no four-part diagram, no literal cards. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
           "selectedArtworkId": "ascended-sword-jinbai-01",
           "cover": "./assets/card-art/ascended-sword-jinbai/ascended-sword-jinbai-01.png"
@@ -736,7 +736,7 @@ window.__SETTING_DATA__ = {
         "en": "The Skyborne Alliance’s red-haired frontline commander wears a glowing green chrono-cybernetic eye. A forest-green command coat, charcoal modular armor and oxblood insignia define her presence aboard a rebuilt command bridge."
       },
       "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Legendary hero. Luolan, the red-haired frontline commander of the Skyborne Alliance, stands on the rebuilt command bridge of a mobile frontier fleet-city during an Imperial pursuit, wearing a deep forest-green industrial command coat over modular charcoal armor, dark oxblood-red resistance insignia, and an illegal green chrono-cybernetic eye. At the decisive moment she drives one gloved hand across a scarred mechanical navigation table, redirecting a nearby resistance squad through a newly opened breach while the fleet pivots around her order. Use a bold three-quarter low angle with Luolan's face, luminous eye, commanding gesture, and the moving squad readable inside the upper square crop; extend the lower portrait into welded deck plates, exposed cables, colony lights, and asymmetrical silhouettes of patched expedition ships. Premium industrial sci-fi anime rendering, confident defiance, cinematic green-red rim light, dense matte metal and worn technical fabric, exceptional authored material finish. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
-      "rulesText": "发动：每回合限一次，将你的一个反抗军移动1格。",
+      "rulesText": "发动：将你的一个反抗军移动1格。",
       "cover": "./assets/card-art/luolan/luolan-01.png",
       "sourceArtworkKeys": [
         "luolan"
@@ -750,7 +750,7 @@ window.__SETTING_DATA__ = {
           "englishName": "Luolan",
           "classId": "SkyborneAlliance",
           "cardType": "Minion",
-          "rulesText": "发动：每回合限一次，将你的一个反抗军移动1格。",
+          "rulesText": "发动：将你的一个反抗军移动1格。",
           "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Legendary hero. Luolan, the red-haired frontline commander of the Skyborne Alliance, stands on the rebuilt command bridge of a mobile frontier fleet-city during an Imperial pursuit, wearing a deep forest-green industrial command coat over modular charcoal armor, dark oxblood-red resistance insignia, and an illegal green chrono-cybernetic eye. At the decisive moment she drives one gloved hand across a scarred mechanical navigation table, redirecting a nearby resistance squad through a newly opened breach while the fleet pivots around her order. Use a bold three-quarter low angle with Luolan's face, luminous eye, commanding gesture, and the moving squad readable inside the upper square crop; extend the lower portrait into welded deck plates, exposed cables, colony lights, and asymmetrical silhouettes of patched expedition ships. Premium industrial sci-fi anime rendering, confident defiance, cinematic green-red rim light, dense matte metal and worn technical fabric, exceptional authored material finish. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
           "selectedArtworkId": "luolan-01",
           "cover": "./assets/card-art/luolan/luolan-01.png"
@@ -784,7 +784,7 @@ window.__SETTING_DATA__ = {
         "en": "The elderly, white-bearded Drake wears a heavily repaired green-and-oxblood command coat. His Rift-Reborn form appears adolescent, with expedition clothing interrupted by causal voids and misaligned biological, ceramic and mechanical fragments."
       },
       "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Legendary minion. The elderly Drake, forgotten founding commander of the Skyborne Alliance and once a legendary frontier adventurer, sits alone in his stripped command chair on an abandoned mobile fleet-city bridge after surrendering leadership. He has a weathered white beard, deep-set unwavering eyes, and a cold severe face; his once-proud deep forest-green and dark oxblood-red command coat still carries old resistance insignia but is frayed, scorched, and heavy with years of field repairs. Use a restrained low three-quarter portrait with Drake's seated silhouette, face, one hand gripping the worn armrest, and ruined coat readable inside the upper square crop. Keep the bridge almost entirely dark: dead consoles, hanging cables, empty crew stations, and a narrow distant rift behind him. A single hard high light crosses his brow, cheekbones, and eyes, carving his stern expression out of the darkness while the rest falls into charcoal shadow. Singular charged stillness, quiet pride, and the sense that he is calmly awaiting one final fatal expedition; premium industrial sci-fi anime rendering, exceptional worn fabric and metal finish. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
-      "rulesText": "当这张牌被移除时：将一张「裂隙惘生德雷克」加入你的额外卡组。",
+      "rulesText": "[一次性箭头] 当这张牌被移除时：下回合开始时，若本牌仍在己方虚空，将其召唤到己方场上一个随机的合法空格；没有合法空格则本次不执行，不顺延。",
       "cover": "./assets/card-art/drake-the-forgotten-commander/drake-the-forgotten-commander-01.png",
       "sourceArtworkKeys": [
         "drake-the-forgotten-commander",
@@ -799,7 +799,7 @@ window.__SETTING_DATA__ = {
           "englishName": "Drake, the Forgotten Commander",
           "classId": "SkyborneAlliance",
           "cardType": "Minion",
-          "rulesText": "当这张牌被移除时：将一张「裂隙惘生德雷克」加入你的额外卡组。",
+          "rulesText": "[一次性箭头] 当这张牌被移除时：下回合开始时，若本牌仍在己方虚空，将其召唤到己方场上一个随机的合法空格；没有合法空格则本次不执行，不顺延。",
           "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Legendary minion. The elderly Drake, forgotten founding commander of the Skyborne Alliance and once a legendary frontier adventurer, sits alone in his stripped command chair on an abandoned mobile fleet-city bridge after surrendering leadership. He has a weathered white beard, deep-set unwavering eyes, and a cold severe face; his once-proud deep forest-green and dark oxblood-red command coat still carries old resistance insignia but is frayed, scorched, and heavy with years of field repairs. Use a restrained low three-quarter portrait with Drake's seated silhouette, face, one hand gripping the worn armrest, and ruined coat readable inside the upper square crop. Keep the bridge almost entirely dark: dead consoles, hanging cables, empty crew stations, and a narrow distant rift behind him. A single hard high light crosses his brow, cheekbones, and eyes, carving his stern expression out of the darkness while the rest falls into charcoal shadow. Singular charged stillness, quiet pride, and the sense that he is calmly awaiting one final fatal expedition; premium industrial sci-fi anime rendering, exceptional worn fabric and metal finish. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
           "selectedArtworkId": "drake-the-forgotten-commander-01",
           "cover": "./assets/card-art/drake-the-forgotten-commander/drake-the-forgotten-commander-01.png"
@@ -811,7 +811,7 @@ window.__SETTING_DATA__ = {
           "englishName": "Rift-Reborn Drake",
           "classId": "SkyborneAlliance",
           "cardType": "Minion",
-          "rulesText": "当友方随从被移除时：获得其效果以及一半的属性（向上取整）。",
+          "rulesText": "当友方反抗军随从被移除时：获得其效果以及一半的属性（向上取整）。\n当这张牌被移除时：下回合开始时，若本牌仍在己方虚空，将其召唤到己方场上一个随机的合法空格；没有合法空格则本次不执行，不顺延。",
           "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Legendary derivative minion. Preserve the established intimate low three-quarter composition of Rift-Reborn Drake: a lost sixteen-to-seventeen-year-old boy fills the upper portrait, looking down in bewildered fear at his own raised hand and ruptured torso inside a damaged frontier-vessel corridor. Retain his youthful angular face, tousled ash-brown hair, gray-green deep-set eyes, slim adolescent frame, deep forest-green expedition-captain coat, dark oxblood-red lining, high collar, map-case straps, and worn brass-like fasteners. Keep the same dramatic foreshortening, recognizable facial identity, hand positions, corridor background, and close-to-medium framing; do not use a distant long shot.\n\nAdd severe but identity-preserving Hollow-Null contradiction. A perfectly lightless causal void has removed part of one cheek, the edge of the nose, and the lower rim of one eye socket; several fragments of the same youthful face occupy slightly incompatible positions, while one intact eye and most of the expression remain recognizable. The facial damage must look like reality missing, not a scar, burn, black makeup, skull exposure, disease, or a clean half-face division. Around the existing missing torso and across both shoulders, arms, waist, and one thigh, show many mutually incompatible material states: wet dark-red biological tissue, pale tendons, displaced ribs and fragments of an older hand; matte cracked ivory ceramic shell plates and splinters; corroded pistons, gears, black cable bundles and ship fasteners; surviving green coat seams and oxblood fabric strips. One biological hand is present while its ceramic forearm lags in another position; a piston joint intersects a living shoulder as both grow and erode; ribs pass through ceramic shell and disconnected fingers skip intermediate motion. Make biological, ceramic, and mechanical fragments visibly distinct and abundant without forming stable cybernetics, armor, or a designed monster anatomy.\n\nUse controlled cold cyan-white edge light to reveal the causal gaps and material differences while keeping his face readable, with charcoal industrial shadows and restrained deep green and oxblood-red accents. Premium industrial sci-fi anime rendering, crisp adolescent facial drawing, hybrid cel-and-painterly surfaces, exceptional Legendary material finish. The causal void must read as absolute missing reality, never black skin, smoke, liquid shadow, or a glowing portal. Avoid a long shot, heroic pose, muscular adult, beard, clean human/monster split, stable biological mutation, tidy cyborg design, generic zombie, readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
           "selectedArtworkId": "rift-reborn-drake-04",
           "cover": "./assets/card-art/rift-reborn-drake/rift-reborn-drake-04.png"
@@ -893,7 +893,7 @@ window.__SETTING_DATA__ = {
         "en": "A young Skyborne Alliance cybernetic doctor, engineer and hacker with messy black hair and one red cybernetic eye. His patched green coat accompanies modular auxiliary arms equipped with surgical and engineering tools."
       },
       "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Epic minion. Nyx, the Skyborne Alliance's young cybernetic doctor, engineer, and hacker, performs an illegal battlefield augmentation inside a cramped frontier surgery workshop. Match his established identity: messy black hair, a sharp mischievous expression, one red cybernetic eye, a long patched deep forest-green coat with dark oxblood-red markings over charcoal technical clothing, and multiple modular mechanical arms carrying surgical drivers, injectors, cable spools, and bone saws. With one precise hand he locks an overclocked spinal-and-leg actuator onto a conscious resistance fighter while two auxiliary arms tension exposed braces and the new limbs flare with dangerous red-green power, visibly promising explosive strength and speed at the cost of imminent mechanical failure. Use an intimate tilted three-quarter composition with Nyx's face, primary surgical gesture, patient silhouette, and unstable augmentation readable inside the upper square crop; layer hanging lamps, salvaged medical machinery, cables, prosthetic racks, and frontier warning lights through the lower portrait for Epic environmental density. Dark industrial atmosphere, hard green surgical light, oxblood-red emergency glow, sparks, steam, tactile metal and worn fabric, premium industrial sci-fi anime rendering. Keep the procedure intense but non-gory. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
-      "rulesText": "发动：每回合限两次，令一个友方反抗军永久获得+1攻击&+1速度&-1生命。",
+      "rulesText": "发动：每回合限两次，令一个友方反抗军永久获得+1全属性，并将其初始耐久永久设为1、当前剩余耐久设为1。",
       "cover": "./assets/card-art/nyx-cybernetic-doctor/nyx-cybernetic-doctor-01.png",
       "sourceArtworkKeys": [
         "nyx-cybernetic-doctor"
@@ -907,7 +907,7 @@ window.__SETTING_DATA__ = {
           "englishName": "Nyx, Cybernetic Doctor",
           "classId": "SkyborneAlliance",
           "cardType": "Minion",
-          "rulesText": "发动：每回合限两次，令一个友方反抗军永久获得+1攻击&+1速度&-1生命。",
+          "rulesText": "发动：每回合限两次，令一个友方反抗军永久获得+1全属性，并将其初始耐久永久设为1、当前剩余耐久设为1。",
           "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Epic minion. Nyx, the Skyborne Alliance's young cybernetic doctor, engineer, and hacker, performs an illegal battlefield augmentation inside a cramped frontier surgery workshop. Match his established identity: messy black hair, a sharp mischievous expression, one red cybernetic eye, a long patched deep forest-green coat with dark oxblood-red markings over charcoal technical clothing, and multiple modular mechanical arms carrying surgical drivers, injectors, cable spools, and bone saws. With one precise hand he locks an overclocked spinal-and-leg actuator onto a conscious resistance fighter while two auxiliary arms tension exposed braces and the new limbs flare with dangerous red-green power, visibly promising explosive strength and speed at the cost of imminent mechanical failure. Use an intimate tilted three-quarter composition with Nyx's face, primary surgical gesture, patient silhouette, and unstable augmentation readable inside the upper square crop; layer hanging lamps, salvaged medical machinery, cables, prosthetic racks, and frontier warning lights through the lower portrait for Epic environmental density. Dark industrial atmosphere, hard green surgical light, oxblood-red emergency glow, sparks, steam, tactile metal and worn fabric, premium industrial sci-fi anime rendering. Keep the procedure intense but non-gory. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
           "selectedArtworkId": "nyx-cybernetic-doctor-01",
           "cover": "./assets/card-art/nyx-cybernetic-doctor/nyx-cybernetic-doctor-01.png"
@@ -941,7 +941,7 @@ window.__SETTING_DATA__ = {
         "en": "Seth is a sixteen-to-seventeen-year-old rookie standard-bearer with a slim build and messy short brown hair. Slightly oversized secondhand armor and a cropped green coat frame him as he braces a heavy folding banner-beacon."
       },
       "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Epic minion. Seth is a sixteen-to-seventeen-year-old Skyborne Alliance rookie standard-bearer experiencing his first real assault: slim adolescent build, open youthful face, messy short dark-brown hair, clear bright eyes, no beard and no scar. His layered charcoal armor is visibly secondhand and slightly oversized, under a shortened deep forest-green recruit's coat with dark oxblood-red straps. With the fearless confidence of a calf unafraid of the tiger, he plants a heavy collapsible resistance banner-beacon into an Imperial occupation yard while enemy fire showers sparks around him; his mouth holds a nervous, stubborn half-smile rather than a veteran's grim calm. The banner pole is almost too large for him, making his two-handed braced gesture feel courageous and slightly reckless. A hidden breach hatch opens below and behind him with only a few compact rebel silhouettes emerging as secondary story detail. Use a dramatic low three-quarter angle with Seth's unmistakably adolescent face, determined eyes, oversized banner, and planting action readable inside the upper square crop; extend the lower portrait into the opened hatch, trailing cables, and hostile industrial walls. Premium industrial sci-fi anime rendering, ambitious Epic depth and lighting, matte repaired equipment, deep forest green and dark oxblood red against severe Imperial black. Do not depict a muscular adult veteran, facial scar, beard, or seasoned commander. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
-      "rulesText": "每次入场后限一次，在敌方领土内可发动：随机选择你的牌堆中一张费用低于5的反抗军，将其召唤到自身⬇️方格子。",
+      "rulesText": "在敌方领土内可发动：随机选择你的牌堆中一张费用低于3的反抗军，将其召唤到自身⬇️方格子。",
       "cover": "./assets/card-art/seth-legion-standard-bearer/seth-legion-standard-bearer-02.png",
       "sourceArtworkKeys": [
         "seth-legion-standard-bearer"
@@ -955,7 +955,7 @@ window.__SETTING_DATA__ = {
           "englishName": "Seth, Legion Standard-Bearer",
           "classId": "SkyborneAlliance",
           "cardType": "Minion",
-          "rulesText": "每次入场后限一次，在敌方领土内可发动：随机选择你的牌堆中一张费用低于5的反抗军，将其召唤到自身⬇️方格子。",
+          "rulesText": "在敌方领土内可发动：随机选择你的牌堆中一张费用低于3的反抗军，将其召唤到自身⬇️方格子。",
           "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Epic minion. Seth is a sixteen-to-seventeen-year-old Skyborne Alliance rookie standard-bearer experiencing his first real assault: slim adolescent build, open youthful face, messy short dark-brown hair, clear bright eyes, no beard and no scar. His layered charcoal armor is visibly secondhand and slightly oversized, under a shortened deep forest-green recruit's coat with dark oxblood-red straps. With the fearless confidence of a calf unafraid of the tiger, he plants a heavy collapsible resistance banner-beacon into an Imperial occupation yard while enemy fire showers sparks around him; his mouth holds a nervous, stubborn half-smile rather than a veteran's grim calm. The banner pole is almost too large for him, making his two-handed braced gesture feel courageous and slightly reckless. A hidden breach hatch opens below and behind him with only a few compact rebel silhouettes emerging as secondary story detail. Use a dramatic low three-quarter angle with Seth's unmistakably adolescent face, determined eyes, oversized banner, and planting action readable inside the upper square crop; extend the lower portrait into the opened hatch, trailing cables, and hostile industrial walls. Premium industrial sci-fi anime rendering, ambitious Epic depth and lighting, matte repaired equipment, deep forest green and dark oxblood red against severe Imperial black. Do not depict a muscular adult veteran, facial scar, beard, or seasoned commander. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
           "selectedArtworkId": "seth-legion-standard-bearer-02",
           "cover": "./assets/card-art/seth-legion-standard-bearer/seth-legion-standard-bearer-02.png"
@@ -1037,7 +1037,7 @@ window.__SETTING_DATA__ = {
         "en": "A tall, powerfully built fleet commander with swept-back white hair and a stern face. Magellan’s white command greatcoat covers a navy uniform and ceramic shoulder armor, accented by gold navigation trim and an asymmetric mantle."
       },
       "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Legendary minion. Interstellar Commander Magellan is a tall, powerfully built adult man with swept-back white hair and a stern weathered face, wearing an iconic white fleet-command greatcoat over layered navy technical uniform, matte ceramic shoulder armor, gloves, gold navigation trim, and a long asymmetric command mantle. At the decisive moment aboard his flagship's panoramic command prow, he points one gloved hand toward the enemy formation while two fallen Space Soldiers reconstitute from cyan archive particles at his upper-left and upper-right flanks, answering his order from the discard. Use a dramatic tilted low-angle composition: Magellan's face, pointing gesture, white silhouette, and both returning soldiers dominate the upper square crop; the lower portrait extension reveals his vast neutral merchant-fleet turning beneath him across a star-filled battlefield, with converging ship trails reinforcing his command line. Singular Legendary storytelling, intentional asymmetry, exceptional material finish, premium industrial sci-fi anime rendering, crisp original facial design, white and navy against deep space, disciplined cyan resurrection light and warm gold rim light. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
-      "rulesText": "发动：每回合限一次，从弃牌堆随机选取最多两个星际佣兵，召唤至其↖️↗️方格子。",
+      "rulesText": "发动：每回合限一次，从牌堆/弃牌堆随机召唤一个费用低于5的军队随从，召唤至其⬆️方格子。",
       "cover": "./assets/card-art/interstellar-commander-magellan/interstellar-commander-magellan-01.png",
       "sourceArtworkKeys": [
         "interstellar-commander-magellan"
@@ -1045,13 +1045,13 @@ window.__SETTING_DATA__ = {
       "identityNameIncludes": "麦哲伦",
       "sources": [
         {
-          "cardId": "FNG-009",
+          "cardId": "FNG-008",
           "artworkKey": "interstellar-commander-magellan",
           "name": "星际司令麦哲伦",
           "englishName": "Interstellar Commander Magellan",
           "classId": "Neutral",
           "cardType": "Minion",
-          "rulesText": "发动：每回合限一次，从弃牌堆随机选取最多两个星际佣兵，召唤至其↖️↗️方格子。",
+          "rulesText": "发动：每回合限一次，从牌堆/弃牌堆随机召唤一个费用低于5的军队随从，召唤至其⬆️方格子。",
           "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Legendary minion. Interstellar Commander Magellan is a tall, powerfully built adult man with swept-back white hair and a stern weathered face, wearing an iconic white fleet-command greatcoat over layered navy technical uniform, matte ceramic shoulder armor, gloves, gold navigation trim, and a long asymmetric command mantle. At the decisive moment aboard his flagship's panoramic command prow, he points one gloved hand toward the enemy formation while two fallen Space Soldiers reconstitute from cyan archive particles at his upper-left and upper-right flanks, answering his order from the discard. Use a dramatic tilted low-angle composition: Magellan's face, pointing gesture, white silhouette, and both returning soldiers dominate the upper square crop; the lower portrait extension reveals his vast neutral merchant-fleet turning beneath him across a star-filled battlefield, with converging ship trails reinforcing his command line. Singular Legendary storytelling, intentional asymmetry, exceptional material finish, premium industrial sci-fi anime rendering, crisp original facial design, white and navy against deep space, disciplined cyan resurrection light and warm gold rim light. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
           "selectedArtworkId": "interstellar-commander-magellan-01",
           "cover": "./assets/card-art/interstellar-commander-magellan/interstellar-commander-magellan-01.png"
@@ -1085,7 +1085,7 @@ window.__SETTING_DATA__ = {
         "en": "A lean adult assassin in dark mirrored sunglasses and an asymmetric charcoal tactical coat. Fitted technical armor, a compact suppressed sidearm and a cyan coordinate beacon define Assassin J’s equipment."
       },
       "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Epic minion. Assassin J, a lean adult killer in dark mirrored sunglasses, stands as the single dominant subject on a rain-slick industrial station roof, wearing a long asymmetric charcoal tactical coat, fitted technical armor, gloves, harnesses, and a compact suppressed sidearm. He has already placed a small cyan coordinate beacon on a distant armored target; a delayed vertical targeting line is beginning to converge around that figure while J turns away with cold certainty. Keep J's face, sunglasses, weapon, beacon gesture, and the doomed target relationship readable inside the upper square crop; use bold perspective, rain, receding gantries and restrained red warning light for layered environmental storytelling. Premium industrial sci-fi anime rendering with crisp facial design, tactile matte materials and cinematic finish. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
-      "rulesText": "入场：选定一个非英雄单位，将其消灭。",
+      "rulesText": "入场：选定一个非英雄单位，在本回合结束时，将其消灭。",
       "cover": "./assets/card-art/delayed-coordinate-cannon/delayed-coordinate-cannon-01.png",
       "sourceArtworkKeys": [
         "delayed-coordinate-cannon"
@@ -1093,13 +1093,13 @@ window.__SETTING_DATA__ = {
       "identityNameIncludes": "刺客-J",
       "sources": [
         {
-          "cardId": "FNG-015",
+          "cardId": "FNG-013",
           "artworkKey": "delayed-coordinate-cannon",
           "name": "刺客-J",
           "englishName": "Delayed Coordinate Cannon",
           "classId": "Neutral",
           "cardType": "Minion",
-          "rulesText": "入场：选定一个非英雄单位，将其消灭。",
+          "rulesText": "入场：选定一个非英雄单位，在本回合结束时，将其消灭。",
           "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Epic minion. Assassin J, a lean adult killer in dark mirrored sunglasses, stands as the single dominant subject on a rain-slick industrial station roof, wearing a long asymmetric charcoal tactical coat, fitted technical armor, gloves, harnesses, and a compact suppressed sidearm. He has already placed a small cyan coordinate beacon on a distant armored target; a delayed vertical targeting line is beginning to converge around that figure while J turns away with cold certainty. Keep J's face, sunglasses, weapon, beacon gesture, and the doomed target relationship readable inside the upper square crop; use bold perspective, rain, receding gantries and restrained red warning light for layered environmental storytelling. Premium industrial sci-fi anime rendering with crisp facial design, tactile matte materials and cinematic finish. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
           "selectedArtworkId": "delayed-coordinate-cannon-01",
           "cover": "./assets/card-art/delayed-coordinate-cannon/delayed-coordinate-cannon-01.png"
@@ -1141,7 +1141,7 @@ window.__SETTING_DATA__ = {
       "identityNameIncludes": "贾格",
       "sources": [
         {
-          "cardId": "FNG-022",
+          "cardId": "FNG-020",
           "artworkKey": "jagg-mad-teleporter",
           "name": "疯狂的传送师-贾格",
           "englishName": "Jagg, Mad Teleporter",
@@ -1181,7 +1181,7 @@ window.__SETTING_DATA__ = {
         "en": "Tiffany is an energetic pink rabbit Avatar with a fully rabbit-shaped head, long ears, teal eyes and rose-pink fur. A cropped courier jacket, utility shorts and a messenger pouch suit her agile silhouette."
       },
       "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Epic minion. “Know-It-All” Tiffany is a petite, energetic young adult pink rabbit Avatar and the unmistakable central subject, joyfully leaping between suspended walkways in the bustling Galactic Merchant Guild. She has a complete anthropomorphic furry rabbit form rather than a human face with animal ears: a clearly nonhuman rabbit cranial silhouette and small muzzle, soft pink nose, enormous expressive ears, bright teal anime-furry eyes, coherent full-body rose-pink fur with cream markings, paw-like hands and feet, powerful digitigrade legs, and a round tail. Her bold subcultural streetwear includes a practical midriff-baring cropped courier jacket and athletic top, high-waisted utility shorts, colorful straps, small information canisters, anatomy-tailored footwear, and a compact messenger pouch. She twists lightly through the air while tossing a useful data prism toward a bewildered newcomer; merchants of several species wave to her from layered stalls and bridges, showing that she knows everyone without stealing focus. Use an ambitious diagonal upward composition with her face, ears, airborne gesture, data prism, and readable rabbit silhouette secured inside the upper square crop; use the lower portrait extension for receding bridges, market lights, banners without writing, and friends below. Epic motion, airy depth, joyful personality, lively cyan-magenta accents against warm industrial metal, cinematic sunlight shafts and premium industrial sci-fi anime rendering. Keep the presentation playful and fashionable rather than sexualized. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
-      "rulesText": "",
+      "rulesText": "[一次性箭头]",
       "cover": "./assets/card-art/know-it-all-tiffany/know-it-all-tiffany-01.png",
       "sourceArtworkKeys": [
         "know-it-all-tiffany"
@@ -1189,13 +1189,13 @@ window.__SETTING_DATA__ = {
       "identityNameIncludes": "蒂芙尼",
       "sources": [
         {
-          "cardId": "FNG-036",
+          "cardId": "FNG-035",
           "artworkKey": "know-it-all-tiffany",
           "name": "「百事通」蒂芙尼",
           "englishName": "Know-It-All Tiffany",
           "classId": "Neutral",
           "cardType": "Minion",
-          "rulesText": "",
+          "rulesText": "[一次性箭头]",
           "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Epic minion. “Know-It-All” Tiffany is a petite, energetic young adult pink rabbit Avatar and the unmistakable central subject, joyfully leaping between suspended walkways in the bustling Galactic Merchant Guild. She has a complete anthropomorphic furry rabbit form rather than a human face with animal ears: a clearly nonhuman rabbit cranial silhouette and small muzzle, soft pink nose, enormous expressive ears, bright teal anime-furry eyes, coherent full-body rose-pink fur with cream markings, paw-like hands and feet, powerful digitigrade legs, and a round tail. Her bold subcultural streetwear includes a practical midriff-baring cropped courier jacket and athletic top, high-waisted utility shorts, colorful straps, small information canisters, anatomy-tailored footwear, and a compact messenger pouch. She twists lightly through the air while tossing a useful data prism toward a bewildered newcomer; merchants of several species wave to her from layered stalls and bridges, showing that she knows everyone without stealing focus. Use an ambitious diagonal upward composition with her face, ears, airborne gesture, data prism, and readable rabbit silhouette secured inside the upper square crop; use the lower portrait extension for receding bridges, market lights, banners without writing, and friends below. Epic motion, airy depth, joyful personality, lively cyan-magenta accents against warm industrial metal, cinematic sunlight shafts and premium industrial sci-fi anime rendering. Keep the presentation playful and fashionable rather than sexualized. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
           "selectedArtworkId": "know-it-all-tiffany-01",
           "cover": "./assets/card-art/know-it-all-tiffany/know-it-all-tiffany-01.png"

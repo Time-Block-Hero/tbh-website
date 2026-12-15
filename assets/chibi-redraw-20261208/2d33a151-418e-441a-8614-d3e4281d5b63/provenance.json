@@ -1,0 +1,12 @@
+{
+  "uid": "2d33a151-418e-441a-8614-d3e4281d5b63",
+  "name": "重装型",
+  "sourcePath": "/Users/jesusmicah/.codex/generated_images/01a25574-28ab-75b1-aecd-d854af847e97/exec-22861278-f4c9-4454-bd83-e151fbb0b187.png",
+  "outputPath": "/Users/jesusmicah/Documents/Time_Block_Hero/.worktrees/chibi-robot-redraw-20261208/assets/chibi-redraw-20261208/2d33a151-418e-441a-8614-d3e4281d5b63/atlas.png",
+  "identityReference": "/Users/jesusmicah/Documents/Time_Block_Hero/.worktrees/faction-content-20261208/assets/card-art/celestial-sprite-bulwark-form/celestial-sprite-bulwark-form-01.png",
+  "tool": "builtin image_gen",
+  "status": "generated",
+  "notes": "Native output copied unchanged; no raster processing. Five actions: idle0-2, move3-5, hit6, attack7, effect8. Pending root import and in-game review.",
+  "sha256": "3521d943bd21513cbca06725b2978ef0bb6168100c43d880cf664cf35cdc510a",
+  "sourceSha256": "3521d943bd21513cbca06725b2978ef0bb6168100c43d880cf664cf35cdc510a"
+}

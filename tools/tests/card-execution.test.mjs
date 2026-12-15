@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
+import { execFileSync } from 'node:child_process';
 import { webcrypto } from 'node:crypto';
 import test from 'node:test';
 import contract from '../../card-design-contract.js';
@@ -20,14 +21,15 @@ const options = { contentId: 'test', contentVersion: 'fixture', artPaths: Object
 const revise = fn => { const copy = structuredClone(current); fn(copy); return copy; };
 const oneCard = () => {
   const d = structuredClone(current); d.cards = [d.cards.find(c => c.rulesText === '' && c.parentUid === null)];
+  d.cards[0].playtestReady = true;
   return d;
 };
-test('schema5 production maps all 147 identities through the reviewed migration and balance revision', () => {
+test('frozen 147-card execution receipts remain reproducible after the schema22 overhaul', () => {
+  const current = JSON.parse(execFileSync('git', ['show', '1ca9a5b938d429ccd375ba75bf9b31ce9cbf2d85:data/cards.json'], {cwd:root}));
   contract.validateDataset(current);
   assert.equal(current.cards.length, 147);
   assert.deepEqual([...current.cards.map(c => c.uid)].sort(), evidence.entries.map(e => e.uid).sort());
   assert.deepEqual(evidence.unresolved, []);
-  validateProductionExecution(current);
   assert.equal(balance.entries.length, 24);
   assert.equal(new Set(balance.entries.map(e => e.uid)).size, 24);
   for (const revision of balance.entries) {
@@ -43,7 +45,13 @@ test('schema5 production maps all 147 identities through the reviewed migration 
     assert.equal(revision.previousDesignHash, previous.designHash, revision.displayId);
     assert.equal(revision.previousExecutionHash, previous.executionHash, revision.displayId);
   }
-  const generated = toAuthoringDocument(current, options);
+  // This assertion certifies historical execution, independent of the new
+  // playtest selection. The actual schema6 selection has dedicated export tests.
+  const legacy = structuredClone(current);
+  legacy.schemaVersion = 5; legacy.sourceSchemaVersion = 5;
+  for (const card of legacy.cards) { delete card.upgradeOfUid; delete card.playtestReady; }
+  validateProductionExecution(legacy);
+  const generated = toAuthoringDocument(legacy, options);
   assert.equal(inheritance.entries.length, 11);
   for (const revision of inheritance.entries) {
     const previous = construction.entries.find(e => e.uid === revision.uid)
@@ -93,7 +101,7 @@ test('schema5 write, dirty export and offline fallback preserve all execution an
   const context = { window: {} }; vm.runInNewContext(buildEditorFallback(root, current, {}), context);
   assert.deepEqual(JSON.parse(JSON.stringify(context.window.__CARD_EDITOR_FALLBACK__.cards)), current);
   const old = structuredClone(current); old.schemaVersion = 4;
-  assert.throws(() => validateWrite(current, old, { type: 'import' }), /Legacy drafts/);
+  assert.throws(() => validateWrite(current, old, { type: 'import' }), /Legacy drafts|require schemaVersion 6/);
   const lost = revise(d => delete d.cards[0].execution);
   assert.throws(() => validateWrite(current, lost, { type: 'edit', uid: current.cards[0].uid }), /execution/);
 });
