@@ -93,7 +93,7 @@ window.__SETTING_DATA__ = {
           "cover": "./assets/card-art/mira-10k/mira-10k-02.png"
         },
         {
-          "cardId": "MCC-006",
+          "cardId": "MCC-030",
           "artworkKey": "swarm-overmind-emilys",
           "name": "集群主脑-埃米莉丝",
           "englishName": "Swarm Overmind—Emilys",
@@ -105,13 +105,13 @@ window.__SETTING_DATA__ = {
           "cover": "./assets/card-art/swarm-overmind-emilys/swarm-overmind-emilys-05.png"
         },
         {
-          "cardId": "MCC-008",
+          "cardId": "MCC-007",
           "artworkKey": "lost-sword-jinbai",
           "name": "迷离之剑-烬白",
           "englishName": "Lost Sword—Jinbai",
           "classId": "MachineHeaven",
           "cardType": "Minion",
-          "rulesText": "入场：在己方领土的空格中生成4张遗失的智慧。[一次性进度：4] 计数：你拾取遗失的智慧的数量。完成：变身为飞升之剑-烬白。",
+          "rulesText": "该卡牌因放置随从被解放后，令该随从获得「死亡时：在对应位置召唤飞升之剑-烬白」。",
           "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Legendary Machine Celestial Court human minion. Lost Sword Jinbai is an iconic youthful male swordsman and one of the last voluntarily uploaded humans: a slender ash-white-haired anime boy with a beautiful but unmistakably masculine face, warm gray-blue eyes carrying restrained grief, and a mostly human silhouette. His layered white, graphite, and muted cobalt technical coat subtly fuses a short martial jacket with practical industrial sci-fi tailoring; only restrained synthetic seams at the neck and hands hint that his consciousness now inhabits an engineered body. He carries one elegant long monomolecular sword with a dark mechanical sheath. Depict a tense quiet instant before a duel on a wind-swept bridge inside the drifting server city: Jinbai stands in three-quarter profile with the blade only partly drawn, coat and pale hair lifting in artificial wind, his gaze fixed beyond frame. Keep his face, sword hand, and the first luminous edge of the blade readable inside the upper square crop; use the lower extension for his grounded stance, coat tails, and receding server architecture. Legendary character portrait with a singular readable silhouette, emotional clarity, authored anime linework, cel-shaped facial values, premium painterly industrial sci-fi finish, cool white-blue palette with one restrained warm human light. Show only the defining image of the young swordsman: no four wisdom objects, no counted set of memory fragments, no transformation diagram, no duplicate bodies, and no literal card mechanics. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
           "selectedArtworkId": "lost-sword-jinbai-01",
           "cover": "./assets/card-art/lost-sword-jinbai/lost-sword-jinbai-01.png"
@@ -491,7 +491,7 @@ window.__SETTING_DATA__ = {
       "identityNameIncludes": "埃米莉丝",
       "sources": [
         {
-          "cardId": "MCC-006",
+          "cardId": "MCC-030",
           "artworkKey": "swarm-overmind-emilys",
           "name": "集群主脑-埃米莉丝",
           "englishName": "Swarm Overmind—Emilys",
@@ -531,7 +531,7 @@ window.__SETTING_DATA__ = {
         "en": "Ash-white hair, gray-blue eyes and slender proportions connect both of Jinbai’s forms. He carries a monomolecular sword; his ascended form reveals white mechanical ceramic, graphite joints and a cyan chest core."
       },
       "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Legendary Machine Celestial Court human minion. Lost Sword Jinbai is an iconic youthful male swordsman and one of the last voluntarily uploaded humans: a slender ash-white-haired anime boy with a beautiful but unmistakably masculine face, warm gray-blue eyes carrying restrained grief, and a mostly human silhouette. His layered white, graphite, and muted cobalt technical coat subtly fuses a short martial jacket with practical industrial sci-fi tailoring; only restrained synthetic seams at the neck and hands hint that his consciousness now inhabits an engineered body. He carries one elegant long monomolecular sword with a dark mechanical sheath. Depict a tense quiet instant before a duel on a wind-swept bridge inside the drifting server city: Jinbai stands in three-quarter profile with the blade only partly drawn, coat and pale hair lifting in artificial wind, his gaze fixed beyond frame. Keep his face, sword hand, and the first luminous edge of the blade readable inside the upper square crop; use the lower extension for his grounded stance, coat tails, and receding server architecture. Legendary character portrait with a singular readable silhouette, emotional clarity, authored anime linework, cel-shaped facial values, premium painterly industrial sci-fi finish, cool white-blue palette with one restrained warm human light. Show only the defining image of the young swordsman: no four wisdom objects, no counted set of memory fragments, no transformation diagram, no duplicate bodies, and no literal card mechanics. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
-      "rulesText": "入场：在己方领土的空格中生成4张遗失的智慧。[一次性进度：4] 计数：你拾取遗失的智慧的数量。完成：变身为飞升之剑-烬白。",
+      "rulesText": "该卡牌因放置随从被解放后，令该随从获得「死亡时：在对应位置召唤飞升之剑-烬白」。",
       "cover": "./assets/card-art/lost-sword-jinbai/lost-sword-jinbai-01.png",
       "sourceArtworkKeys": [
         "lost-sword-jinbai",
@@ -540,25 +540,25 @@ window.__SETTING_DATA__ = {
       "identityNameIncludes": "烬白",
       "sources": [
         {
-          "cardId": "MCC-008",
+          "cardId": "MCC-007",
           "artworkKey": "lost-sword-jinbai",
           "name": "迷离之剑-烬白",
           "englishName": "Lost Sword—Jinbai",
           "classId": "MachineHeaven",
           "cardType": "Minion",
-          "rulesText": "入场：在己方领土的空格中生成4张遗失的智慧。[一次性进度：4] 计数：你拾取遗失的智慧的数量。完成：变身为飞升之剑-烬白。",
+          "rulesText": "该卡牌因放置随从被解放后，令该随从获得「死亡时：在对应位置召唤飞升之剑-烬白」。",
           "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Legendary Machine Celestial Court human minion. Lost Sword Jinbai is an iconic youthful male swordsman and one of the last voluntarily uploaded humans: a slender ash-white-haired anime boy with a beautiful but unmistakably masculine face, warm gray-blue eyes carrying restrained grief, and a mostly human silhouette. His layered white, graphite, and muted cobalt technical coat subtly fuses a short martial jacket with practical industrial sci-fi tailoring; only restrained synthetic seams at the neck and hands hint that his consciousness now inhabits an engineered body. He carries one elegant long monomolecular sword with a dark mechanical sheath. Depict a tense quiet instant before a duel on a wind-swept bridge inside the drifting server city: Jinbai stands in three-quarter profile with the blade only partly drawn, coat and pale hair lifting in artificial wind, his gaze fixed beyond frame. Keep his face, sword hand, and the first luminous edge of the blade readable inside the upper square crop; use the lower extension for his grounded stance, coat tails, and receding server architecture. Legendary character portrait with a singular readable silhouette, emotional clarity, authored anime linework, cel-shaped facial values, premium painterly industrial sci-fi finish, cool white-blue palette with one restrained warm human light. Show only the defining image of the young swordsman: no four wisdom objects, no counted set of memory fragments, no transformation diagram, no duplicate bodies, and no literal card mechanics. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
           "selectedArtworkId": "lost-sword-jinbai-01",
           "cover": "./assets/card-art/lost-sword-jinbai/lost-sword-jinbai-01.png"
         },
         {
-          "cardId": "MCC-008-01",
+          "cardId": "MCC-007-01",
           "artworkKey": "ascended-sword-jinbai",
           "name": "飞升之剑-烬白",
           "englishName": "Ascended Sword—Jinbai",
           "classId": "MachineHeaven",
           "cardType": "Minion",
-          "rulesText": "圣盾。[循环进度：7] 计数：你获得星能的数量。完成：获得圣盾，复原你本回合的移动点数和攻击次数。",
+          "rulesText": "[圣盾] [耐久度：1] 该随从失去圣盾时：对 3x3 范围内的敌人造成本随从一半攻击力的伤害。",
           "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Legendary derivative Machine Celestial Court mechanical-human minion. Ascended Sword Jinbai must remain unmistakably the same youthful male swordsman as Lost Sword Jinbai: preserve his ash-white hair, masculine anime face, warm gray-blue eyes, slender proportions, and restrained grief, but reveal a fully mechanized humanoid body of pearl-white mechanical ceramic, graphite joints, cobalt armor seams, a luminous cyan chest core, and precise exposed structures beneath the elegant silhouette. Depict the defining combat instant when he crosses impossible distance in a teleporting sword strike: an extreme diagonal composition through a shattered data corridor, Jinbai arriving from background to foreground with one decisive luminous blade arc, compressed speed echoes and broken particles showing displacement rather than duplicate characters. Behind him, several warm translucent scenes from his human life survive briefly in floating memory panes—a lover reaching for his hand, family gathered in an intimate embrace or at a table, friends laughing or training together—then crack, fragment, and dissolve into light as he accelerates away from them. These are emotional background memories, not a counted set and not collectible wisdom objects. Keep Jinbai's face, chest core, sword hand, and decisive slash readable inside the upper square crop; use the lower extension for the fully mechanical body, vanishing-point speed trail, and fading human memories. Singular Legendary transformation moment, dynamic perspective, deep authored hierarchy, crisp anime contours and cel-shaped facial values, premium painterly industrial sci-fi rendering, white-blue ceramic against warm amber memory light and cold deep-space cyan. No giant flying sword, no four-part diagram, no literal cards. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
           "selectedArtworkId": "ascended-sword-jinbai-01",
           "cover": "./assets/card-art/ascended-sword-jinbai/ascended-sword-jinbai-01.png"

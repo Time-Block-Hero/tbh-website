@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revisionId": "issue179-20261208-factions248",
+  "revisionId": "issue179-20261215-factions250",
   "approvalUrl": "https://github.com/Time-Block-Hero/time-block-hero-unified/issues/179",
   "status": "DesignApproved_ExecutionNotValidated",
   "identityBridgeSha256": "c71406e41afc37f10d7dc0f02af716f7393680b5a2f8f62f59ad71e5286c4bb7",
@@ -103,6 +103,7 @@
     "31a39860-2008-4581-ada7-1c3de8c8d583",
     "31cfeac0-c5e6-4c80-9319-aa545bd19c82",
     "32076a26-335a-4023-b92b-f0667b0d8afe",
+    "33383037-31cf-4f28-9b8c-022219636461",
     "341ea244-575c-445b-b1a6-ea761c92145f",
     "353fe62e-a917-4f71-933c-c2de12eec7e1",
     "37516551-30e2-46d9-9e16-74d4e48c9fcf",
@@ -115,6 +116,7 @@
     "3c5008f8-ae14-420a-92c1-a6d29d53ba00",
     "3c5e6081-e5c1-4ddf-8ac3-b757b35b4811",
     "3c93df63-a19c-4e99-9794-8a01f62bba32",
+    "3ceab3f3-c57c-4717-89db-eace36bcba16",
     "3d1865c5-b2e7-4003-96d1-07223a482030",
     "3e56ca22-efd1-4cd0-822f-beceb830e41d",
     "3e9dea48-ea0a-43ad-b8fd-a40b866fdf57",
@@ -186,6 +188,7 @@
     "785a20ae-1c6f-4876-8bf2-7df3d436645a",
     "788f870d-9238-41c3-9e98-b2d2fb05cab2",
     "793190df-3f0c-47d3-ba3d-d918f11badd8",
+    "7a29c1c6-2559-467c-97d2-e7981134fb1e",
     "7a4d1b62-bf76-4807-a441-2b778ddd6f01",
     "7b3a2e75-79de-4c35-8bf1-29a4987c8187",
     "7eef8d86-cf9e-48a2-84c2-91717f5f351e",
@@ -355,7 +358,7 @@
     "ff1bbeff-7e7b-4715-99ff-a9f8814359f1",
     "ffb8df23-e4bf-4f4a-b54f-b51049122859"
   ],
-  "previousRevisionId": "issue167-20261129-playtest151",
+  "previousRevisionId": "issue179-20261208-factions248",
   "approvedRetiredCards": [
     {
       "uid": "e9f89f21-41eb-4eb0-9ba6-e2f98572a9d8",

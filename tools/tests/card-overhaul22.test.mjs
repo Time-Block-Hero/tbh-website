@@ -54,21 +54,21 @@ const values=(id,kind)=>nodes(byUid.get(id).execution).filter(n=>n.call?.name===
 const applies=(id,pkg)=>nodes(byUid.get(id).execution).filter(n=>n.apply?.package===pkg).map(n=>n.apply.args);
 const author=()=>toAuthoringDocument(source,{contentId:'test',contentVersion:'overhaul22'});
 
-test('approved identity inventory and bound selection admit exactly 106 originals, 103 upgrades and 39 events',()=>{
- assert.equal(source.cards.length,316);
+test('approved identity inventory and bound selection admit exactly 107 originals, 104 upgrades and 39 events',()=>{
+ assert.equal(source.cards.length,319);
  const bridgeBytes=read('data/card-identity-migration.json');
  validateSourceRevision(read('data/card-design-source-revision.json'),bridgeBytes,JSON.parse(bridgeBytes),source);
- assert.equal(selected.cards.length,248);
- assert.deepEqual(selected.cards.map(c=>c.uid).sort(),JSON.parse(read('tools/tests/fixtures/issue179-playtest248-uids.json')));
+ assert.equal(selected.cards.length,250);
+ assert.deepEqual(selected.cards.map(c=>c.uid).sort(),JSON.parse(read('tools/tests/fixtures/issue179-playtest250-uids.json')));
  assert.deepEqual(selected.cards.filter(c=>c.cardType==='Event').map(c=>c.uid).sort(),Object.values(eventUids).sort());
  const originals=new Map(source.cards.map(c=>[c.uid,c]));
  for(const c of source.cards){
   const ready=(originals.get(c.upgradeOfUid)||c).playtestReady;
   assert.equal(byUid.has(c.uid),ready,c.uid);
  }
- assert.equal(selected.cards.filter(c=>c.upgradeOfUid).length,103);
+ assert.equal(selected.cards.filter(c=>c.upgradeOfUid).length,104);
  assert.equal(selected.cards.filter(c=>c.cardType==='Event').length,39);
- assert.equal(selected.cards.filter(c=>!c.upgradeOfUid&&c.cardType!=='Event').length,106);
+ assert.equal(selected.cards.filter(c=>!c.upgradeOfUid&&c.cardType!=='Event').length,107);
  assert.equal(selected.cards.filter(c=>c.collectable&&c.classId==='Neutral').length,45);
  assert.equal(selected.cards.filter(c=>c.collectionKind==='Hero').length,4);
 });
@@ -283,4 +283,26 @@ test('followup balance edits export matching stats costs and directions',()=>{
  }
  for(const uid of ['ebeba9c4-ca7f-4f5d-813b-a3b144772e97','9e7a1fdc-e866-4dbc-b225-a72f5f431ac0']) assert.equal(cards.get(uid).costAmount,5);
  for(const uid of ['9e4b95f3-d09c-4577-a05d-b8e5612d2d5e','a292ef5b-2dad-4c95-af9a-7819a31491e9']) assert.deepEqual(cards.get(uid).arrows,['E']);
+});
+
+test('December Machine Heaven replacement keeps the dynamic base and the direct sword pair', () => {
+  const design = id => selected.cards.find(card => card.id === id);
+  const sprite = design('MCC-UN-001').execution.properties;
+  assert.equal(sprite.synthesisMaterialCountFromCost, true);
+  assert.equal(sprite.synthesisMaterialCount, undefined);
+  for (const suffix of ['', '-UP']) {
+    for (const id of ['MCC-019-01', 'MCC-020-01', 'MCC-021-01']) {
+      const form = design(id + suffix);
+      assert.equal(form.execution.properties.levelCounterKey, sprite.levelCounterKey);
+      assert.equal(form.execution.properties.synthesisMaterialCountFromCost, undefined);
+    }
+    const sword = design('MCC-007-01' + suffix);
+    assert.equal(sword.durability, 1);
+    const plan = design('MCC-007' + suffix).execution.plans.find(p => p.planId.endsWith(':granted-death:body'));
+    assert.equal(plan.steps[0].apply.args.cardId, sword.uid);
+    assert.equal(design('MCC-029' + suffix), undefined);
+    assert.equal(design('MCC-030' + suffix), undefined);
+  }
+  assert.equal(design('MCC-005').nameKey, '天庭乐师');
+  assert.equal(design('MCC-007').nameKey, '迷离之剑-烬白');
 });

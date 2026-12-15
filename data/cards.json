@@ -35607,7 +35607,7 @@
       "costResource": "Star",
       "costAmount": 4,
       "durability": 0,
-      "rulesText": "时动阶段开始时：在己方领土召唤四只天庭机灵。",
+      "rulesText": "每个玩家的时动阶段开始时：在己方领土召唤两只天庭机灵。",
       "arrows": [
         "NE"
       ],
@@ -35628,7 +35628,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "2815169cf7661d95fa05378905694617efca360f4adef31db647fdeff38344ad",
+        "reviewedDesignHash": "70d0af6e325a5b23854c901f2c5ae0db0b08f6032ea429b1cb6599c55f13539b",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -35699,7 +35699,7 @@
                   "policy": {
                     "kind": "RandomSelect",
                     "min": 0,
-                    "max": 4,
+                    "max": 2,
                     "canCancel": false
                   }
                 }
@@ -35729,7 +35729,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "时动阶段开始时：在己方领土召唤四只天庭机灵。"
+              "rawRulesText": "每个玩家的时动阶段开始时：在己方领土召唤两只天庭机灵。"
             }
           }
         ]
@@ -35746,12 +35746,12 @@
       "rarity": "Rare",
       "collectable": true,
       "costResource": "Star",
-      "costAmount": 5,
+      "costAmount": 3,
       "attack": 0,
       "health": 3,
       "movement": 0,
       "durability": 0,
-      "rulesText": "你的时动阶段开始时：释放战略大师I。",
+      "rulesText": "当你解放场上的随从时：抽一张牌并令其本回合保留。",
       "arrows": [],
       "tribes": [
         "机械",
@@ -35768,12 +35768,12 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "3f6c6315dd07585c55f888b7384c0a6ba0eec3604771ea8e59d5f40dc65d263b",
+        "reviewedDesignHash": "f981abcaa71526b1a78cb8645cd9cdf0c6629447c66a909a8e51a24704820da1",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
           "continuousEffectRefs": [
-            "84ae8db2-69df-4ffb-9010-16d3551eda58:phase-start"
+            "84ae8db2-69df-4ffb-9010-16d3551eda58:release"
           ],
           "abilityRefs": [],
           "quantitizedCardTags": [],
@@ -35784,11 +35784,10 @@
         "abilities": [],
         "continuousEffects": [
           {
-            "id": "84ae8db2-69df-4ffb-9010-16d3551eda58:phase-start",
+            "id": "84ae8db2-69df-4ffb-9010-16d3551eda58:release",
             "lifetime": "WhileHostInBattlefield",
             "activeCondition": {
-              "type": "PhaseIs",
-              "phase": "TimeMove"
+              "type": "Always"
             },
             "affectedScope": {
               "query": "Self",
@@ -35797,18 +35796,23 @@
             "contributions": [
               {
                 "type": "TriggeredEffect",
-                "contributionId": "84ae8db2-69df-4ffb-9010-16d3551eda58:phase-start:contribution",
+                "contributionId": "84ae8db2-69df-4ffb-9010-16d3551eda58:release:contribution",
                 "triggeredEffect": {
-                  "id": "84ae8db2-69df-4ffb-9010-16d3551eda58:phase-start:trigger",
+                  "id": "84ae8db2-69df-4ffb-9010-16d3551eda58:release:trigger",
                   "trigger": {
                     "type": "Passive",
-                    "eventKind": "PhaseStarted",
+                    "eventKind": "CardDiscarded",
                     "subject": "Self",
                     "listenScope": "Friendly",
                     "priority": 0,
-                    "filters": []
+                    "filters": [
+                      {
+                        "kind": "TransitionReason",
+                        "reason": "SacrificeCost"
+                      }
+                    ]
                   },
-                  "bodyPlanRef": "84ae8db2-69df-4ffb-9010-16d3551eda58:phase-start:body",
+                  "bodyPlanRef": "84ae8db2-69df-4ffb-9010-16d3551eda58:release:body",
                   "executionTiming": "Slow"
                 }
               }
@@ -35817,21 +35821,22 @@
         ],
         "plans": [
           {
+            "planId": "84ae8db2-69df-4ffb-9010-16d3551eda58:release:body",
             "planVersion": 1,
-            "planId": "84ae8db2-69df-4ffb-9010-16d3551eda58:phase-start:body",
             "steps": [
               {
-                "elementId": "resolve-strategy",
+                "elementId": "draw-retained",
                 "apply": {
-                  "package": "ResolveEvent",
+                  "package": "DrawCards",
                   "args": {
-                    "event": "68896fec-dc48-4207-9cd2-a1884bfabb6b"
+                    "amount": 1,
+                    "retainedLifetime": "UntilEndOfTurn"
                   }
                 }
               }
             ],
             "annotations": {
-              "rawRulesText": "你的时动阶段开始时：释放战略大师I。"
+              "rawRulesText": "当你解放场上的随从时：抽一张牌并令其本回合保留。"
             }
           }
         ]
@@ -35848,12 +35853,12 @@
       "rarity": "Rare",
       "collectable": false,
       "costResource": "Star",
-      "costAmount": 5,
+      "costAmount": 3,
       "attack": 0,
       "health": 3,
       "movement": 0,
       "durability": 0,
-      "rulesText": "购买阶段开始时：释放战略大师II。",
+      "rulesText": "当你解放场上的随从时：抽两张牌并令其本回合保留。",
       "arrows": [],
       "tribes": [
         "机械",
@@ -35869,12 +35874,12 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "34a7011a4859da02df062c58315169c12c46b2c947250b390922a169b912b3f8",
+        "reviewedDesignHash": "19ddb9aabedc42a69e2a637fc34aac4635594b691845f492ba110d6a0dafedbb",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
           "continuousEffectRefs": [
-            "4b0e0c7d-edfc-43b4-90a5-c0afe78fb955:phase-start"
+            "4b0e0c7d-edfc-43b4-90a5-c0afe78fb955:release"
           ],
           "abilityRefs": [],
           "quantitizedCardTags": [],
@@ -35885,11 +35890,10 @@
         "abilities": [],
         "continuousEffects": [
           {
-            "id": "4b0e0c7d-edfc-43b4-90a5-c0afe78fb955:phase-start",
+            "id": "4b0e0c7d-edfc-43b4-90a5-c0afe78fb955:release",
             "lifetime": "WhileHostInBattlefield",
             "activeCondition": {
-              "type": "PhaseIs",
-              "phase": "Shop"
+              "type": "Always"
             },
             "affectedScope": {
               "query": "Self",
@@ -35898,18 +35902,23 @@
             "contributions": [
               {
                 "type": "TriggeredEffect",
-                "contributionId": "4b0e0c7d-edfc-43b4-90a5-c0afe78fb955:phase-start:contribution",
+                "contributionId": "4b0e0c7d-edfc-43b4-90a5-c0afe78fb955:release:contribution",
                 "triggeredEffect": {
-                  "id": "4b0e0c7d-edfc-43b4-90a5-c0afe78fb955:phase-start:trigger",
+                  "id": "4b0e0c7d-edfc-43b4-90a5-c0afe78fb955:release:trigger",
                   "trigger": {
                     "type": "Passive",
-                    "eventKind": "PhaseStarted",
+                    "eventKind": "CardDiscarded",
                     "subject": "Self",
-                    "listenScope": "Self",
+                    "listenScope": "Friendly",
                     "priority": 0,
-                    "filters": []
+                    "filters": [
+                      {
+                        "kind": "TransitionReason",
+                        "reason": "SacrificeCost"
+                      }
+                    ]
                   },
-                  "bodyPlanRef": "4b0e0c7d-edfc-43b4-90a5-c0afe78fb955:phase-start:body",
+                  "bodyPlanRef": "4b0e0c7d-edfc-43b4-90a5-c0afe78fb955:release:body",
                   "executionTiming": "Slow"
                 }
               }
@@ -35918,21 +35927,22 @@
         ],
         "plans": [
           {
+            "planId": "4b0e0c7d-edfc-43b4-90a5-c0afe78fb955:release:body",
             "planVersion": 1,
-            "planId": "4b0e0c7d-edfc-43b4-90a5-c0afe78fb955:phase-start:body",
             "steps": [
               {
-                "elementId": "resolve-strategy",
+                "elementId": "draw-retained",
                 "apply": {
-                  "package": "ResolveEvent",
+                  "package": "DrawCards",
                   "args": {
-                    "event": "8fe52927-b733-43ee-b2e2-2d933b0a41d7"
+                    "amount": 2,
+                    "retainedLifetime": "UntilEndOfTurn"
                   }
                 }
               }
             ],
             "annotations": {
-              "rawRulesText": "购买阶段开始时：释放战略大师II。"
+              "rawRulesText": "当你解放场上的随从时：抽两张牌并令其本回合保留。"
             }
           }
         ]
@@ -36036,14 +36046,12 @@
       "collectable": true,
       "costResource": "Star",
       "costAmount": 6,
-      "attack": 4,
-      "health": 6,
-      "movement": 3,
+      "attack": 3,
+      "health": 5,
+      "movement": 1,
       "durability": 0,
-      "rulesText": "[循环进度：4] 计数：你发动或触发与本卡不同名的卡牌效果的次数。完成：为行动点不满的友方随从随机恢复总计2点行动点。",
-      "arrows": [
-        "NE"
-      ],
+      "rulesText": "放置此卡须解放己方场上总计6星能的随从。\n光环：场上的己方机械拥有+1速度，星能消耗大于5的拥有+2速度。",
+      "arrows": [],
       "tribes": [
         "机械"
       ],
@@ -36058,47 +36066,120 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "457ca06d8940b8f0bf66d625a2d499e5e0af3bdb3dd67ee335b12fe71f3b3ab4",
+        "reviewedDesignHash": "6f6bee44eb87542eb30888691c3c94900723a99d7978d955ab97bcb3b2fa670c",
         "properties": {
           "constructionTarget": null,
-          "runtimeSupportNote": null,
-          "upgradeToCardId": null,
           "upgradeToCardIds": [],
-          "placeCost": null,
-          "arrowRules": [],
-          "quantitizedCardTags": [],
-          "continuousEffectRefs": [],
-          "grantableContinuousEffectRefs": [],
+          "continuousEffectRefs": [
+            "faba227c-aad4-425d-b905-a7c62f14a94e:speed",
+            "faba227c-aad4-425d-b905-a7c62f14a94e:high-cost-speed"
+          ],
           "abilityRefs": [],
-          "progressEffects": [
-            {
-              "id": "faba227c-aad4-425d-b905-a7c62f14a94e:progress",
-              "originalTarget": 4,
-              "mode": "Repeat",
-              "eventKind": "EffectActivated",
-              "countMode": "Occurrences",
-              "relation": "Controller",
-              "sourceCardNameRelation": "DifferentName",
-              "completionBodyPlanRef": "faba227c-aad4-425d-b905-a7c62f14a94e:progress:body"
-            }
-          ]
+          "quantitizedCardTags": [],
+          "arrowRules": [],
+          "placeCost": {
+            "requiredArrowCount": 1,
+            "preparationPlanRef": "faba227c-aad4-425d-b905-a7c62f14a94e:placement:prepare",
+            "costPlanRef": "faba227c-aad4-425d-b905-a7c62f14a94e:placement:cost"
+          },
+          "progressEffects": []
         },
         "keywordTags": [],
         "arrowMode": "Permanent",
         "abilities": [],
-        "continuousEffects": [],
+        "continuousEffects": [
+          {
+            "id": "faba227c-aad4-425d-b905-a7c62f14a94e:speed",
+            "lifetime": "WhileHostInBattlefield",
+            "activeCondition": {
+              "type": "Always"
+            },
+            "affectedScope": {
+              "query": "Battlefield",
+              "filters": [
+                {
+                  "field": "controller",
+                  "op": "Equals",
+                  "value": "HostController"
+                },
+                {
+                  "field": "cardType",
+                  "op": "Equals",
+                  "value": "Minion"
+                },
+                {
+                  "field": "tribes",
+                  "op": "Contains",
+                  "value": "机械"
+                }
+              ]
+            },
+            "contributions": [
+              {
+                "contributionId": "faba227c-aad4-425d-b905-a7c62f14a94e:speed:contribution",
+                "type": "StatModifier",
+                "stat": "Move",
+                "operation": "Add",
+                "value": 1,
+                "modifierLayer": "Modifier"
+              }
+            ]
+          },
+          {
+            "id": "faba227c-aad4-425d-b905-a7c62f14a94e:high-cost-speed",
+            "lifetime": "WhileHostInBattlefield",
+            "activeCondition": {
+              "type": "Always"
+            },
+            "affectedScope": {
+              "query": "Battlefield",
+              "filters": [
+                {
+                  "field": "controller",
+                  "op": "Equals",
+                  "value": "HostController"
+                },
+                {
+                  "field": "cardType",
+                  "op": "Equals",
+                  "value": "Minion"
+                },
+                {
+                  "field": "tribes",
+                  "op": "Contains",
+                  "value": "机械"
+                },
+                {
+                  "field": "originalCost",
+                  "op": "GreaterThan",
+                  "value": 5
+                }
+              ]
+            },
+            "contributions": [
+              {
+                "contributionId": "faba227c-aad4-425d-b905-a7c62f14a94e:high-cost-speed:contribution",
+                "type": "StatModifier",
+                "stat": "Move",
+                "operation": "Add",
+                "value": 1,
+                "modifierLayer": "Modifier"
+              }
+            ]
+          }
+        ],
         "plans": [
           {
             "planVersion": 1,
-            "planId": "faba227c-aad4-425d-b905-a7c62f14a94e:progress:body",
+            "planId": "faba227c-aad4-425d-b905-a7c62f14a94e:placement:prepare",
             "steps": [
               {
-                "elementId": "allocate-movement",
+                "elementId": "select-sacrifices",
                 "select": {
-                  "saveAs": "allocation",
-                  "valueType": "Allocation",
+                  "saveAs": "sacrifices",
+                  "valueType": "Card",
                   "scope": {
-                    "query": "FriendlyEntities",
+                    "query": "FriendlyBattlefieldCards",
                     "filters": [
                       {
                         "field": "cardType",
@@ -36106,55 +36187,67 @@
                         "value": "Minion"
                       },
                       {
-                        "field": "hasMissingMovement",
+                        "field": "isHero",
                         "op": "Equals",
-                        "value": true
+                        "value": false
                       }
                     ]
                   },
                   "policy": {
-                    "kind": "RandomSelect",
-                    "min": 0,
+                    "kind": "PlayerSelect",
+                    "min": 1,
                     "max": 98,
-                    "allocationTotal": {
-                      "call": {
-                        "name": "EffectValue",
-                        "args": [
-                          2
-                        ],
-                        "metadata": {
-                          "kind": "Attribute"
-                        }
-                      }
-                    },
-                    "allocationCapacity": "MissingMovement"
-                  }
-                }
-              },
-              {
-                "elementId": "restore-allocated",
-                "apply": {
-                  "package": "ModifyUnitAttribute",
-                  "args": {
-                    "target": "$allocation",
-                    "attribute": "RemainingMovement",
-                    "operation": "Add",
-                    "amount": 1
+                    "canCancel": true,
+                    "minimumTotalCost": 6
                   }
                 }
               }
             ],
             "annotations": {
-              "rawRulesText": "[循环进度：4] 计数：你发动或触发与本卡不同名的卡牌效果的次数。完成：为行动点不满的友方随从随机恢复总计2点行动点。"
+              "rawRulesText": "放置此卡须解放己方场上总计6星能的随从。\n光环：场上的己方机械拥有+1速度，星能消耗大于5的拥有+2速度。",
+              "exports": [
+                "sacrifices"
+              ],
+              "semanticRole": "ActivationPreparation"
+            }
+          },
+          {
+            "planVersion": 1,
+            "planId": "faba227c-aad4-425d-b905-a7c62f14a94e:placement:cost",
+            "steps": [
+              {
+                "elementId": "pay-sacrifices",
+                "apply": {
+                  "package": "CostPayment",
+                  "args": {
+                    "components": [
+                      {
+                        "kind": "SacrificeCards",
+                        "cards": "$sacrifices",
+                        "minimumTotalCost": 6
+                      }
+                    ]
+                  },
+                  "failurePolicy": "AbortPlan",
+                  "cancelPolicy": "AbortPlan"
+                }
+              }
+            ],
+            "annotations": {
+              "rawRulesText": "放置此卡须解放己方场上总计6星能的随从。\n光环：场上的己方机械拥有+1速度，星能消耗大于5的拥有+2速度。",
+              "inputs": [
+                "sacrifices"
+              ],
+              "semanticRole": "CostPlan"
             }
           }
         ]
       },
       "upgradeOfUid": null,
-      "playtestReady": false
+      "playtestReady": true
     },
     {
-      "id": "MCC-006",
+      "id": "MCC-030",
       "nameKey": "集群主脑-埃米莉丝",
       "englishName": "Swarm Overmind—Emilys",
       "cardType": "Minion",
@@ -36436,10 +36529,10 @@
         ]
       },
       "upgradeOfUid": null,
-      "playtestReady": true
+      "playtestReady": false
     },
     {
-      "id": "MCC-006-UP",
+      "id": "MCC-030-UP",
       "nameKey": "集群主脑-埃米莉丝",
       "englishName": "Swarm Overmind—Emilys Upgraded",
       "cardType": "Minion",
@@ -36737,10 +36830,10 @@
         ]
       },
       "upgradeOfUid": "2d4d2da4-9358-485f-a2f5-be712ae86c9e",
-      "playtestReady": true
+      "playtestReady": false
     },
     {
-      "id": "MCC-007",
+      "id": "MCC-006",
       "nameKey": "超越进制",
       "englishName": "Beyond the Radix",
       "cardType": "Spell",
@@ -36843,7 +36936,7 @@
       "playtestReady": false
     },
     {
-      "id": "MCC-008",
+      "id": "MCC-007",
       "nameKey": "迷离之剑-烬白",
       "englishName": "Lost Sword—Jinbai",
       "cardType": "Minion",
@@ -36853,10 +36946,8 @@
       "costResource": "Star",
       "costAmount": 8,
       "durability": 0,
-      "rulesText": "入场：在己方领土的空格中生成4张遗失的智慧。[一次性进度：4] 计数：你拾取遗失的智慧的数量。完成：变身为飞升之剑-烬白。",
-      "arrows": [
-        "E"
-      ],
+      "rulesText": "该卡牌因放置随从被解放后，令该随从获得「死亡时：在对应位置召唤飞升之剑-烬白」。",
+      "arrows": [],
       "tags": [],
       "artPath": "CardArt/card_080",
       "artworkKey": "lost-sword-jinbai",
@@ -36864,8 +36955,8 @@
       "artDescriptionNeedsPolish": false,
       "artRequest": 0,
       "attack": 5,
-      "health": 8,
-      "movement": 5,
+      "health": 5,
+      "movement": 4,
       "tribes": [
         "人类"
       ],
@@ -36874,39 +36965,23 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "9700809057e70e7b15b66749ce46afd8edcb20ae0ba816a919bf49b7658a2429",
+        "reviewedDesignHash": "a0246b8b78c0063c2f9079ad3de73a328378990e8a1fd6c567536c7f5776bd1e",
         "properties": {
           "constructionTarget": null,
-          "runtimeSupportNote": null,
-          "upgradeToCardId": null,
           "upgradeToCardIds": [],
-          "placeCost": null,
-          "arrowRules": [],
-          "quantitizedCardTags": [],
           "continuousEffectRefs": [
-            "c1a2c9af-3f22-4f77-993c-c6e4b1732695:entry"
+            "c1a2c9af-3f22-4f77-993c-c6e4b1732695:sacrifice"
           ],
-          "grantableContinuousEffectRefs": [],
           "abilityRefs": [],
-          "progressEffects": [
-            {
-              "id": "c1a2c9af-3f22-4f77-993c-c6e4b1732695:progress",
-              "originalTarget": 4,
-              "mode": "Once",
-              "eventKind": "PickupCollected",
-              "countMode": "Occurrences",
-              "relation": "FriendlySource",
-              "cardDefinitionId": "094e7c7a-25de-48b2-8df1-b2c47f5b90ea",
-              "completionBodyPlanRef": "c1a2c9af-3f22-4f77-993c-c6e4b1732695:progress:body"
-            }
-          ]
+          "quantitizedCardTags": [],
+          "arrowRules": []
         },
         "keywordTags": [],
         "arrowMode": "Permanent",
         "abilities": [],
         "continuousEffects": [
           {
-            "id": "c1a2c9af-3f22-4f77-993c-c6e4b1732695:entry",
+            "id": "c1a2c9af-3f22-4f77-993c-c6e4b1732695:sacrifice",
             "lifetime": "WhileHostInBattlefield",
             "activeCondition": {
               "type": "Always"
@@ -36918,19 +36993,19 @@
             "contributions": [
               {
                 "type": "TriggeredEffect",
-                "contributionId": "c1a2c9af-3f22-4f77-993c-c6e4b1732695:entry:contribution",
+                "contributionId": "c1a2c9af-3f22-4f77-993c-c6e4b1732695:sacrifice:contribution",
                 "triggeredEffect": {
-                  "id": "c1a2c9af-3f22-4f77-993c-c6e4b1732695:entry:trigger",
+                  "id": "c1a2c9af-3f22-4f77-993c-c6e4b1732695:sacrifice:trigger",
                   "trigger": {
                     "type": "Passive",
-                    "eventKind": "CardPlaced",
+                    "eventKind": "PlacementSacrificed",
                     "subject": "Self",
                     "listenScope": "Self",
-                    "controllerRole": "Subject",
                     "priority": 0,
                     "filters": []
                   },
-                  "bodyPlanRef": "c1a2c9af-3f22-4f77-993c-c6e4b1732695:entry:body"
+                  "bodyPlanRef": "c1a2c9af-3f22-4f77-993c-c6e4b1732695:sacrifice:body",
+                  "executionTiming": "Slow"
                 }
               }
             ]
@@ -36938,93 +37013,54 @@
         ],
         "plans": [
           {
+            "planId": "c1a2c9af-3f22-4f77-993c-c6e4b1732695:sacrifice:body",
             "planVersion": 1,
-            "planId": "c1a2c9af-3f22-4f77-993c-c6e4b1732695:entry:body",
             "steps": [
               {
-                "elementId": "empty-territory",
-                "select": {
-                  "saveAs": "grids",
-                  "valueType": "Grid",
-                  "scope": {
-                    "query": "TerritoryGrids",
-                    "filters": [
-                      {
-                        "field": "isVisibleUnitSlotEmpty",
-                        "op": "Equals",
-                        "value": true
-                      },
-                      {
-                        "field": "canSummonCard",
-                        "op": "Equals",
-                        "value": "094e7c7a-25de-48b2-8df1-b2c47f5b90ea"
-                      }
-                    ],
-                    "relation": "Friendly"
-                  },
-                  "policy": {
-                    "kind": "RandomSelect",
-                    "min": 0,
-                    "max": 4,
-                    "canCancel": false
-                  },
-                  "cancelPolicy": "Continue"
-                }
-              },
-              {
-                "elementId": "spawn-wisdom",
-                "forEach": {
-                  "values": {
-                    "var": "grids"
-                  },
-                  "as": "grid",
-                  "body": [
-                    {
-                      "elementId": "create-wisdom",
-                      "apply": {
-                        "package": "CreateCard",
-                        "args": {
-                          "cardId": "094e7c7a-25de-48b2-8df1-b2c47f5b90ea",
-                          "destinationZone": "Battlefield",
-                          "destinationGrid": "$grid",
-                          "quantity": 1
-                        }
-                      }
-                    }
-                  ]
-                }
-              }
-            ],
-            "annotations": {
-              "rawRulesText": "入场：在己方领土的空格中生成4张遗失的智慧。[一次性进度：4] 计数：你拾取遗失的智慧的数量。完成：变身为飞升之剑-烬白。"
-            }
-          },
-          {
-            "planVersion": 1,
-            "planId": "c1a2c9af-3f22-4f77-993c-c6e4b1732695:progress:body",
-            "steps": [
-              {
-                "elementId": "ascend",
+                "elementId": "grant-death",
                 "apply": {
-                  "package": "FormShift",
+                  "package": "GrantTriggeredEffect",
                   "args": {
-                    "target": "Source",
-                    "toCard": "5121261f-8b88-4bb0-b882-717b44188f74"
+                    "target": "$event.target",
+                    "id": "c1a2c9af-3f22-4f77-993c-c6e4b1732695:granted-death",
+                    "eventKind": "UnitDied",
+                    "bodyPlanRef": "c1a2c9af-3f22-4f77-993c-c6e4b1732695:granted-death:body"
                   }
                 }
               }
             ],
             "annotations": {
-              "rawRulesText": "入场：在己方领土的空格中生成4张遗失的智慧。[一次性进度：4] 计数：你拾取遗失的智慧的数量。完成：变身为飞升之剑-烬白。"
+              "rawRulesText": "该卡牌因放置随从被解放后，令该随从获得「死亡时：在对应位置召唤飞升之剑-烬白」。"
+            }
+          },
+          {
+            "planId": "c1a2c9af-3f22-4f77-993c-c6e4b1732695:granted-death:body",
+            "planVersion": 1,
+            "steps": [
+              {
+                "elementId": "summon",
+                "apply": {
+                  "package": "CreateCard",
+                  "args": {
+                    "cardId": "5121261f-8b88-4bb0-b882-717b44188f74",
+                    "destinationZone": "Battlefield",
+                    "destinationGrid": "$event.death.grid",
+                    "quantity": 1
+                  }
+                }
+              }
+            ],
+            "annotations": {
+              "rawRulesText": "该卡牌因放置随从被解放后，令该随从获得「死亡时：在对应位置召唤飞升之剑-烬白」。"
             }
           }
         ]
       },
       "upgradeOfUid": null,
-      "playtestReady": false
+      "playtestReady": true
     },
     {
-      "id": "MCC-008-01",
+      "id": "MCC-007-01",
       "nameKey": "飞升之剑-烬白",
       "englishName": "Ascended Sword—Jinbai",
       "cardType": "Minion",
@@ -37033,8 +37069,8 @@
       "collectable": false,
       "costResource": "Star",
       "costAmount": 8,
-      "durability": 0,
-      "rulesText": "圣盾。[循环进度：7] 计数：你获得星能的数量。完成：获得圣盾，复原你本回合的移动点数和攻击次数。",
+      "durability": 1,
+      "rulesText": "[圣盾] [耐久度：1] 该随从失去圣盾时：对 3x3 范围内的敌人造成本随从一半攻击力的伤害。",
       "arrows": [
         "NW"
       ],
@@ -37044,9 +37080,9 @@
       "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Legendary derivative Machine Celestial Court mechanical-human minion. Ascended Sword Jinbai must remain unmistakably the same youthful male swordsman as Lost Sword Jinbai: preserve his ash-white hair, masculine anime face, warm gray-blue eyes, slender proportions, and restrained grief, but reveal a fully mechanized humanoid body of pearl-white mechanical ceramic, graphite joints, cobalt armor seams, a luminous cyan chest core, and precise exposed structures beneath the elegant silhouette. Depict the defining combat instant when he crosses impossible distance in a teleporting sword strike: an extreme diagonal composition through a shattered data corridor, Jinbai arriving from background to foreground with one decisive luminous blade arc, compressed speed echoes and broken particles showing displacement rather than duplicate characters. Behind him, several warm translucent scenes from his human life survive briefly in floating memory panes—a lover reaching for his hand, family gathered in an intimate embrace or at a table, friends laughing or training together—then crack, fragment, and dissolve into light as he accelerates away from them. These are emotional background memories, not a counted set and not collectible wisdom objects. Keep Jinbai's face, chest core, sword hand, and decisive slash readable inside the upper square crop; use the lower extension for the fully mechanical body, vanishing-point speed trail, and fading human memories. Singular Legendary transformation moment, dynamic perspective, deep authored hierarchy, crisp anime contours and cel-shaped facial values, premium painterly industrial sci-fi rendering, white-blue ceramic against warm amber memory light and cold deep-space cyan. No giant flying sword, no four-part diagram, no literal cards. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
       "artDescriptionNeedsPolish": false,
       "artRequest": 0,
-      "attack": 7,
-      "health": 8,
-      "movement": 5,
+      "attack": 5,
+      "health": 5,
+      "movement": 4,
       "tribes": [
         "机械",
         "人类"
@@ -37056,88 +37092,146 @@
       "collectionKind": "Token",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "f6a2defe67d20ad00e8020bac6fab1971b8ec5a97717e0337704a66ef0af2e2e",
+        "reviewedDesignHash": "d7a4d7adbde03657823510efb5d59ff5ac0769c8e9f00f49b99ba08283b06742",
         "properties": {
           "constructionTarget": null,
-          "runtimeSupportNote": null,
-          "upgradeToCardId": null,
           "upgradeToCardIds": [],
-          "placeCost": null,
-          "arrowRules": [],
-          "quantitizedCardTags": [],
-          "continuousEffectRefs": [],
-          "grantableContinuousEffectRefs": [],
+          "continuousEffectRefs": [
+            "5121261f-8b88-4bb0-b882-717b44188f74:shield-loss"
+          ],
           "abilityRefs": [],
-          "progressEffects": [
-            {
-              "id": "5121261f-8b88-4bb0-b882-717b44188f74:progress",
-              "originalTarget": 7,
-              "mode": "Repeat",
-              "eventKind": "ResourceChanged",
-              "countMode": "PositiveAmount",
-              "relation": "Controller",
-              "resource": "Star",
-              "completionBodyPlanRef": "5121261f-8b88-4bb0-b882-717b44188f74:progress:body"
-            }
-          ]
+          "quantitizedCardTags": [],
+          "arrowRules": []
         },
         "keywordTags": [
           "DivineShield"
         ],
         "arrowMode": "Permanent",
         "abilities": [],
-        "continuousEffects": [],
+        "continuousEffects": [
+          {
+            "id": "5121261f-8b88-4bb0-b882-717b44188f74:shield-loss",
+            "lifetime": "WhileHostInBattlefield",
+            "activeCondition": {
+              "type": "Always"
+            },
+            "affectedScope": {
+              "query": "Self",
+              "host": "Host"
+            },
+            "contributions": [
+              {
+                "type": "TriggeredEffect",
+                "contributionId": "5121261f-8b88-4bb0-b882-717b44188f74:shield-loss:contribution",
+                "triggeredEffect": {
+                  "id": "5121261f-8b88-4bb0-b882-717b44188f74:shield-loss:trigger",
+                  "trigger": {
+                    "type": "Passive",
+                    "eventKind": "StatusRemoved",
+                    "subject": "Self",
+                    "listenScope": "Self",
+                    "priority": 0,
+                    "filters": [
+                      {
+                        "kind": "StatusId",
+                        "statusId": "DivineShield"
+                      }
+                    ]
+                  },
+                  "bodyPlanRef": "5121261f-8b88-4bb0-b882-717b44188f74:shield-loss:body"
+                }
+              }
+            ]
+          }
+        ],
         "plans": [
           {
             "planVersion": 1,
-            "planId": "5121261f-8b88-4bb0-b882-717b44188f74:progress:body",
+            "planId": "5121261f-8b88-4bb0-b882-717b44188f74:shield-loss:body",
             "steps": [
               {
-                "elementId": "restore-shield",
-                "apply": {
-                  "package": "AddStatus",
-                  "args": {
-                    "target": "Source",
-                    "status": "DivineShield"
+                "elementId": "select-targets",
+                "select": {
+                  "saveAs": "targets",
+                  "valueType": "Entity",
+                  "scope": {
+                    "query": "Rectangular",
+                    "width": 3,
+                    "height": 3,
+                    "filters": [
+                      {
+                        "field": "controller",
+                        "op": "IsOpponentOf",
+                        "value": "SourceController"
+                      },
+                      {
+                        "field": "cardType",
+                        "op": "Equals",
+                        "value": "Minion"
+                      }
+                    ]
+                  },
+                  "policy": {
+                    "kind": "All",
+                    "min": 0,
+                    "max": 98,
+                    "canCancel": false
                   }
                 }
               },
               {
-                "elementId": "restore-movement",
+                "elementId": "damage-nearby",
                 "apply": {
-                  "package": "ModifyUnitAttribute",
+                  "package": "DamageBatch",
                   "args": {
-                    "target": "Source",
-                    "attribute": "RemainingMovement",
-                    "operation": "Restore",
-                    "amount": 0
-                  }
-                }
-              },
-              {
-                "elementId": "restore-attacks",
-                "apply": {
-                  "package": "ModifyUnitAttribute",
-                  "args": {
-                    "target": "Source",
-                    "attribute": "RemainingAttacks",
-                    "operation": "Restore",
-                    "amount": 0
+                    "targets": "$targets",
+                    "amount": {
+                      "call": {
+                        "name": "EffectValue",
+                        "args": [
+                          {
+                            "call": {
+                              "name": "FloorDiv",
+                              "args": [
+                                {
+                                  "call": {
+                                    "name": "CardAttribute",
+                                    "args": [
+                                      {
+                                        "var": "source"
+                                      }
+                                    ],
+                                    "metadata": {
+                                      "stat": "Attack"
+                                    }
+                                  }
+                                },
+                                2
+                              ]
+                            }
+                          }
+                        ],
+                        "metadata": {
+                          "kind": "Damage"
+                        }
+                      }
+                    },
+                    "damageType": "Effect"
                   }
                 }
               }
             ],
             "annotations": {
-              "rawRulesText": "圣盾。[循环进度：7] 计数：你获得星能的数量。完成：获得圣盾，复原你本回合的移动点数和攻击次数。"
+              "rawRulesText": "[圣盾] [耐久度：1] 该随从失去圣盾时：对 3x3 范围内的敌人造成本随从一半攻击力的伤害。"
             }
           }
         ]
       },
       "upgradeOfUid": null,
-      "playtestReady": false
+      "playtestReady": true
     },
     {
-      "id": "MCC-009",
+      "id": "MCC-028",
       "nameKey": "借时蜉蝣",
       "englishName": "Borrowed-Time Mayfly",
       "cardType": "Minion",
@@ -37147,10 +37241,10 @@
       "costResource": "Star",
       "costAmount": 4,
       "attack": 2,
-      "health": 4,
+      "health": 2,
       "movement": 2,
       "durability": 0,
-      "rulesText": "消耗2点生命以发动：依次触发一个相邻友方随从的全部时动阶段开始效果，再触发其全部时动阶段结束效果。",
+      "rulesText": "发动：选择一个生命值恰好为2的随从，其生命值-2，生成一张借时蜉蝣置于你的牌堆顶。",
       "arrows": [],
       "tribes": [
         "奇兽"
@@ -37166,7 +37260,7 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "c19da797e0c8f0cf4208fe406b5849f257e0da03620fad60eb9844004c9532d3",
+        "reviewedDesignHash": "8f280bd623934d1c30cc31bf47a7c770e1204a88f7830c4470feb1a3cfcd256e",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -37191,16 +37285,7 @@
               "window": "Turn",
               "maxActivations": 1
             },
-            "preparationPlanRef": "8f084b1a-e770-413d-800e-61165fc3b4d9:activate:prepare",
-            "cost": {
-              "components": [
-                {
-                  "kind": "PayHealth",
-                  "entity": "Source",
-                  "amount": 2
-                }
-              ]
-            }
+            "preparationPlanRef": "8f084b1a-e770-413d-800e-61165fc3b4d9:activate:prepare"
           }
         ],
         "continuousEffects": [],
@@ -37210,19 +37295,32 @@
             "planId": "8f084b1a-e770-413d-800e-61165fc3b4d9:activate:body",
             "steps": [
               {
-                "elementId": "trigger-target-phases",
+                "elementId": "lose-health",
                 "apply": {
-                  "package": "TriggerPhaseEffects",
+                  "package": "ModifyUnitAttribute",
                   "args": {
                     "target": "$target",
-                    "phase": "TimeMove",
-                    "boundaries": "StartThenEnd"
+                    "attribute": "Health",
+                    "operation": "Subtract",
+                    "amount": 2
+                  }
+                }
+              },
+              {
+                "elementId": "create-top",
+                "apply": {
+                  "package": "CreateCard",
+                  "args": {
+                    "cardId": "8f084b1a-e770-413d-800e-61165fc3b4d9",
+                    "destinationZone": "DrawPile",
+                    "destinationPosition": "Top",
+                    "quantity": 1
                   }
                 }
               }
             ],
             "annotations": {
-              "rawRulesText": "消耗2点生命以发动：依次触发一个相邻友方随从的全部时动阶段开始效果，再触发其全部时动阶段结束效果。",
+              "rawRulesText": "发动：选择一个生命值恰好为2的随从，其生命值-2，生成一张借时蜉蝣置于你的牌堆顶。",
               "inputs": [
                 "target"
               ]
@@ -37238,10 +37336,7 @@
                   "saveAs": "target",
                   "valueType": "Entity",
                   "scope": {
-                    "query": "Distance",
-                    "origin": "$source",
-                    "maxDistance": 1,
-                    "exclude": "$source",
+                    "query": "BattlefieldEntities",
                     "filters": [
                       {
                         "field": "cardType",
@@ -37249,9 +37344,9 @@
                         "value": "Minion"
                       },
                       {
-                        "field": "controller",
+                        "field": "currentHealth",
                         "op": "Equals",
-                        "value": "SourceController"
+                        "value": 2
                       }
                     ]
                   },
@@ -37265,7 +37360,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "消耗2点生命以发动：依次触发一个相邻友方随从的全部时动阶段开始效果，再触发其全部时动阶段结束效果。",
+              "rawRulesText": "发动：选择一个生命值恰好为2的随从，其生命值-2，生成一张借时蜉蝣置于你的牌堆顶。",
               "exports": [
                 "target"
               ],
@@ -37278,7 +37373,7 @@
       "playtestReady": true
     },
     {
-      "id": "MCC-009-UP",
+      "id": "MCC-028-UP",
       "nameKey": "借时蜉蝣",
       "englishName": "Borrowed-Time Mayfly Upgraded",
       "cardType": "Minion",
@@ -37287,11 +37382,11 @@
       "collectable": false,
       "costResource": "Star",
       "costAmount": 4,
-      "attack": 2,
-      "health": 6,
+      "attack": 4,
+      "health": 4,
       "movement": 4,
       "durability": 0,
-      "rulesText": "每回合限两次，消耗2点生命以发动：依次触发一个相邻友方随从的全部时动阶段开始效果，再触发其全部时动阶段结束效果。",
+      "rulesText": "发动：选择一个随从，令其生命值-4。",
       "arrows": [],
       "tribes": [
         "奇兽"
@@ -37306,7 +37401,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "674fe701de43299404829097d2961e73e1705afefea7d750296bfc98084c8980",
+        "reviewedDesignHash": "c082083827dbfb033cb96f67a8724133cfbaa3592e94247e761275209c93efbb",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -37329,18 +37424,9 @@
             "bodyPlanRef": "7006714f-8f84-45cc-8b58-3972511ded04:activate:body",
             "usage": {
               "window": "Turn",
-              "maxActivations": 2
+              "maxActivations": 1
             },
-            "preparationPlanRef": "7006714f-8f84-45cc-8b58-3972511ded04:activate:prepare",
-            "cost": {
-              "components": [
-                {
-                  "kind": "PayHealth",
-                  "entity": "Source",
-                  "amount": 2
-                }
-              ]
-            }
+            "preparationPlanRef": "7006714f-8f84-45cc-8b58-3972511ded04:activate:prepare"
           }
         ],
         "continuousEffects": [],
@@ -37350,19 +37436,20 @@
             "planId": "7006714f-8f84-45cc-8b58-3972511ded04:activate:body",
             "steps": [
               {
-                "elementId": "trigger-target-phases",
+                "elementId": "lose-health",
                 "apply": {
-                  "package": "TriggerPhaseEffects",
+                  "package": "ModifyUnitAttribute",
                   "args": {
                     "target": "$target",
-                    "phase": "TimeMove",
-                    "boundaries": "StartThenEnd"
+                    "attribute": "Health",
+                    "operation": "Subtract",
+                    "amount": 4
                   }
                 }
               }
             ],
             "annotations": {
-              "rawRulesText": "每回合限两次，消耗2点生命以发动：依次触发一个相邻友方随从的全部时动阶段开始效果，再触发其全部时动阶段结束效果。",
+              "rawRulesText": "发动：选择一个随从，令其生命值-4。",
               "inputs": [
                 "target"
               ]
@@ -37378,20 +37465,12 @@
                   "saveAs": "target",
                   "valueType": "Entity",
                   "scope": {
-                    "query": "Distance",
-                    "origin": "$source",
-                    "maxDistance": 1,
-                    "exclude": "$source",
+                    "query": "BattlefieldEntities",
                     "filters": [
                       {
                         "field": "cardType",
                         "op": "Equals",
                         "value": "Minion"
-                      },
-                      {
-                        "field": "controller",
-                        "op": "Equals",
-                        "value": "SourceController"
                       }
                     ]
                   },
@@ -37405,7 +37484,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "每回合限两次，消耗2点生命以发动：依次触发一个相邻友方随从的全部时动阶段开始效果，再触发其全部时动阶段结束效果。",
+              "rawRulesText": "发动：选择一个随从，令其生命值-4。",
               "exports": [
                 "target"
               ],
@@ -37418,7 +37497,7 @@
       "playtestReady": true
     },
     {
-      "id": "MCC-010",
+      "id": "MCC-008",
       "nameKey": "天使-阵线统御官",
       "englishName": "Angel—Frontline Commander",
       "cardType": "Minion",
@@ -37559,7 +37638,7 @@
       "playtestReady": false
     },
     {
-      "id": "MCC-011",
+      "id": "MCC-009",
       "nameKey": "蜂群无人机",
       "englishName": "Swarm Drone",
       "cardType": "Minion",
@@ -37707,7 +37786,7 @@
       "playtestReady": false
     },
     {
-      "id": "MCC-011-01",
+      "id": "MCC-009-01",
       "nameKey": "蜂群无人机幻影",
       "englishName": "Swarm Drone Phantom",
       "cardType": "Minion",
@@ -37760,7 +37839,7 @@
       "playtestReady": false
     },
     {
-      "id": "MCC-012",
+      "id": "MCC-010",
       "nameKey": "天使-家园守护者",
       "englishName": "Angel—Home Guardian",
       "cardType": "Minion",
@@ -37893,7 +37972,7 @@
       "playtestReady": false
     },
     {
-      "id": "MCC-013",
+      "id": "MCC-011",
       "nameKey": "星加速",
       "englishName": "Stellar Acceleration",
       "cardType": "Spell",
@@ -38043,7 +38122,7 @@
       "playtestReady": false
     },
     {
-      "id": "MCC-014",
+      "id": "MCC-012",
       "nameKey": "防御弹幕",
       "englishName": "Defensive Barrage",
       "cardType": "Spell",
@@ -38210,7 +38289,7 @@
       "playtestReady": false
     },
     {
-      "id": "MCC-015",
+      "id": "MCC-013",
       "nameKey": "星能循环模块",
       "englishName": "Star-Energy Recirculation Module",
       "cardType": "Minion",
@@ -38223,7 +38302,7 @@
       "health": 3,
       "movement": 0,
       "durability": 0,
-      "rulesText": "[一次性箭头] 当你升级卡牌时：按被升级牌原版原始费用对应的三连奖励等级，触发「星之予」。",
+      "rulesText": "[一次性箭头] 每当你累计消耗8点星能：你获得1点星能。",
       "arrows": [
         "SW"
       ],
@@ -38242,13 +38321,11 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "6cc913f88f71f95b04e1885ab4ba53fe5e570e2594420375170b8515f807228e",
+        "reviewedDesignHash": "f6c08a7813d6f0d8decd7bfb8cfa28dbed2bf6f11a3d06d0e049ee05c159148e",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
-          "continuousEffectRefs": [
-            "1b818098-53a5-4d54-8fb1-01bcdf9f4785:upgraded"
-          ],
+          "continuousEffectRefs": [],
           "abilityRefs": [],
           "quantitizedCardTags": [],
           "arrowRules": [
@@ -38257,138 +38334,42 @@
               "kind": "Consumable",
               "layers": 1
             }
+          ],
+          "progressEffects": [
+            {
+              "id": "1b818098-53a5-4d54-8fb1-01bcdf9f4785:spend",
+              "originalTarget": 8,
+              "mode": "Repeat",
+              "eventKind": "ResourceChanged",
+              "countMode": "NegativeAmount",
+              "relation": "Controller",
+              "resource": "Star",
+              "completionBodyPlanRef": "1b818098-53a5-4d54-8fb1-01bcdf9f4785:spend:body"
+            }
           ]
         },
         "keywordTags": [],
         "arrowMode": "OneTime",
         "abilities": [],
-        "continuousEffects": [
-          {
-            "id": "1b818098-53a5-4d54-8fb1-01bcdf9f4785:upgraded",
-            "lifetime": "WhileHostInBattlefield",
-            "activeCondition": {
-              "type": "Always"
-            },
-            "affectedScope": {
-              "query": "Self",
-              "host": "Host"
-            },
-            "contributions": [
-              {
-                "type": "TriggeredEffect",
-                "contributionId": "1b818098-53a5-4d54-8fb1-01bcdf9f4785:upgraded:contribution",
-                "triggeredEffect": {
-                  "id": "1b818098-53a5-4d54-8fb1-01bcdf9f4785:upgraded:trigger",
-                  "trigger": {
-                    "type": "Passive",
-                    "eventKind": "CardUpgraded",
-                    "subject": "Self",
-                    "listenScope": "Friendly",
-                    "priority": 0,
-                    "filters": []
-                  },
-                  "bodyPlanRef": "1b818098-53a5-4d54-8fb1-01bcdf9f4785:upgraded:body",
-                  "executionTiming": "Slow"
-                }
-              }
-            ]
-          }
-        ],
+        "continuousEffects": [],
         "plans": [
           {
+            "planId": "1b818098-53a5-4d54-8fb1-01bcdf9f4785:spend:body",
             "planVersion": 1,
-            "planId": "1b818098-53a5-4d54-8fb1-01bcdf9f4785:upgraded:body",
             "steps": [
               {
-                "elementId": "gift-tier-0",
-                "if": {
-                  "condition": {
-                    "less": [
-                      {
-                        "var": "event.upgradeOriginalCost"
-                      },
-                      3
-                    ]
-                  },
-                  "then": [
-                    {
-                      "elementId": "resolve-gift-0",
-                      "apply": {
-                        "package": "ResolveEvent",
-                        "args": {
-                          "event": "8ead8093-b6b8-410e-8205-eb63d84e8510"
-                        }
-                      }
-                    }
-                  ],
-                  "else": [
-                    {
-                      "elementId": "gift-tier-1",
-                      "if": {
-                        "condition": {
-                          "less": [
-                            {
-                              "var": "event.upgradeOriginalCost"
-                            },
-                            6
-                          ]
-                        },
-                        "then": [
-                          {
-                            "elementId": "resolve-gift-1",
-                            "apply": {
-                              "package": "ResolveEvent",
-                              "args": {
-                                "event": "e18883e3-aef2-40f7-8536-a16f327aab2c"
-                              }
-                            }
-                          }
-                        ],
-                        "else": [
-                          {
-                            "elementId": "gift-tier-2",
-                            "if": {
-                              "condition": {
-                                "less": [
-                                  {
-                                    "var": "event.upgradeOriginalCost"
-                                  },
-                                  9
-                                ]
-                              },
-                              "then": [
-                                {
-                                  "elementId": "resolve-gift-2",
-                                  "apply": {
-                                    "package": "ResolveEvent",
-                                    "args": {
-                                      "event": "18a4ed18-36fe-42cb-8b04-3f605b45cd3d"
-                                    }
-                                  }
-                                }
-                              ],
-                              "else": [
-                                {
-                                  "elementId": "resolve-gift-3",
-                                  "apply": {
-                                    "package": "ResolveEvent",
-                                    "args": {
-                                      "event": "3e9dea48-ea0a-43ad-b8fd-a40b866fdf57"
-                                    }
-                                  }
-                                }
-                              ]
-                            }
-                          }
-                        ]
-                      }
-                    }
-                  ]
+                "elementId": "recover-star",
+                "apply": {
+                  "package": "GainResource",
+                  "args": {
+                    "resource": "Star",
+                    "amount": 1
+                  }
                 }
               }
             ],
             "annotations": {
-              "rawRulesText": "[一次性箭头] 当你升级卡牌时：按被升级牌原版原始费用对应的三连奖励等级，触发「星之予」。"
+              "rawRulesText": "[一次性箭头] 每当你累计消耗8点星能：你获得1点星能。"
             }
           }
         ]
@@ -38397,7 +38378,7 @@
       "playtestReady": true
     },
     {
-      "id": "MCC-015-UP",
+      "id": "MCC-013-UP",
       "nameKey": "星能循环模块",
       "englishName": "Star-Energy Recirculation Module Upgraded",
       "cardType": "Minion",
@@ -38410,7 +38391,7 @@
       "health": 6,
       "movement": 0,
       "durability": 0,
-      "rulesText": "当你升级卡牌时：按被升级牌原版原始费用对应的三连奖励等级提高一级，触发「星之予」，最高为IV。",
+      "rulesText": "每当你累计消耗6点星能：你获得1点星能。",
       "arrows": [
         "SW"
       ],
@@ -38428,147 +38409,49 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "45e887f2ecadfc5343089b87db8cba7c14ffe0bbe74deea21535219a00ee28ec",
+        "reviewedDesignHash": "8f5f38220313220478e08607c3531a5992d220e92d86dd42244f2fe5111ea587",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
-          "continuousEffectRefs": [
-            "a7fd54b2-394a-4158-b732-de3c78300a47:upgraded"
-          ],
+          "continuousEffectRefs": [],
           "abilityRefs": [],
           "quantitizedCardTags": [],
-          "arrowRules": []
+          "arrowRules": [],
+          "progressEffects": [
+            {
+              "id": "a7fd54b2-394a-4158-b732-de3c78300a47:spend",
+              "originalTarget": 6,
+              "mode": "Repeat",
+              "eventKind": "ResourceChanged",
+              "countMode": "NegativeAmount",
+              "relation": "Controller",
+              "resource": "Star",
+              "completionBodyPlanRef": "a7fd54b2-394a-4158-b732-de3c78300a47:spend:body"
+            }
+          ]
         },
         "keywordTags": [],
         "arrowMode": "Permanent",
         "abilities": [],
-        "continuousEffects": [
-          {
-            "id": "a7fd54b2-394a-4158-b732-de3c78300a47:upgraded",
-            "lifetime": "WhileHostInBattlefield",
-            "activeCondition": {
-              "type": "Always"
-            },
-            "affectedScope": {
-              "query": "Self",
-              "host": "Host"
-            },
-            "contributions": [
-              {
-                "type": "TriggeredEffect",
-                "contributionId": "a7fd54b2-394a-4158-b732-de3c78300a47:upgraded:contribution",
-                "triggeredEffect": {
-                  "id": "a7fd54b2-394a-4158-b732-de3c78300a47:upgraded:trigger",
-                  "trigger": {
-                    "type": "Passive",
-                    "eventKind": "CardUpgraded",
-                    "subject": "Self",
-                    "listenScope": "Friendly",
-                    "priority": 0,
-                    "filters": []
-                  },
-                  "bodyPlanRef": "a7fd54b2-394a-4158-b732-de3c78300a47:upgraded:body",
-                  "executionTiming": "Slow"
-                }
-              }
-            ]
-          }
-        ],
+        "continuousEffects": [],
         "plans": [
           {
+            "planId": "a7fd54b2-394a-4158-b732-de3c78300a47:spend:body",
             "planVersion": 1,
-            "planId": "a7fd54b2-394a-4158-b732-de3c78300a47:upgraded:body",
             "steps": [
               {
-                "elementId": "gift-tier-0",
-                "if": {
-                  "condition": {
-                    "less": [
-                      {
-                        "var": "event.upgradeOriginalCost"
-                      },
-                      3
-                    ]
-                  },
-                  "then": [
-                    {
-                      "elementId": "resolve-gift-0",
-                      "apply": {
-                        "package": "ResolveEvent",
-                        "args": {
-                          "event": "e18883e3-aef2-40f7-8536-a16f327aab2c"
-                        }
-                      }
-                    }
-                  ],
-                  "else": [
-                    {
-                      "elementId": "gift-tier-1",
-                      "if": {
-                        "condition": {
-                          "less": [
-                            {
-                              "var": "event.upgradeOriginalCost"
-                            },
-                            6
-                          ]
-                        },
-                        "then": [
-                          {
-                            "elementId": "resolve-gift-1",
-                            "apply": {
-                              "package": "ResolveEvent",
-                              "args": {
-                                "event": "18a4ed18-36fe-42cb-8b04-3f605b45cd3d"
-                              }
-                            }
-                          }
-                        ],
-                        "else": [
-                          {
-                            "elementId": "gift-tier-2",
-                            "if": {
-                              "condition": {
-                                "less": [
-                                  {
-                                    "var": "event.upgradeOriginalCost"
-                                  },
-                                  9
-                                ]
-                              },
-                              "then": [
-                                {
-                                  "elementId": "resolve-gift-2",
-                                  "apply": {
-                                    "package": "ResolveEvent",
-                                    "args": {
-                                      "event": "3e9dea48-ea0a-43ad-b8fd-a40b866fdf57"
-                                    }
-                                  }
-                                }
-                              ],
-                              "else": [
-                                {
-                                  "elementId": "resolve-gift-3",
-                                  "apply": {
-                                    "package": "ResolveEvent",
-                                    "args": {
-                                      "event": "3e9dea48-ea0a-43ad-b8fd-a40b866fdf57"
-                                    }
-                                  }
-                                }
-                              ]
-                            }
-                          }
-                        ]
-                      }
-                    }
-                  ]
+                "elementId": "recover-star",
+                "apply": {
+                  "package": "GainResource",
+                  "args": {
+                    "resource": "Star",
+                    "amount": 1
+                  }
                 }
               }
             ],
             "annotations": {
-              "rawRulesText": "当你升级卡牌时：按被升级牌原版原始费用对应的三连奖励等级提高一级，触发「星之予」，最高为IV。"
+              "rawRulesText": "每当你累计消耗6点星能：你获得1点星能。"
             }
           }
         ]
@@ -38577,7 +38460,7 @@
       "playtestReady": true
     },
     {
-      "id": "MCC-016",
+      "id": "MCC-014",
       "nameKey": "星核超载",
       "englishName": "Star-Core Overload",
       "cardType": "Spell",
@@ -38772,7 +38655,7 @@
       "playtestReady": true
     },
     {
-      "id": "MCC-017",
+      "id": "MCC-015",
       "nameKey": "机宝启动！",
       "englishName": "Sprite Boot Sequence",
       "cardType": "Spell",
@@ -38909,7 +38792,7 @@
       }
     },
     {
-      "id": "MCC-017-UP",
+      "id": "MCC-015-UP",
       "nameKey": "机宝启动！",
       "englishName": "",
       "cardType": "Spell",
@@ -39046,7 +38929,7 @@
       }
     },
     {
-      "id": "MCC-018",
+      "id": "MCC-016",
       "nameKey": "Multi-Agent 男巫",
       "englishName": "Multi-Agent Warlock",
       "cardType": "Minion",
@@ -39193,7 +39076,7 @@
       }
     },
     {
-      "id": "MCC-018-UP",
+      "id": "MCC-016-UP",
       "nameKey": "Multi-Agent 男巫",
       "englishName": "",
       "cardType": "Minion",
@@ -39339,7 +39222,7 @@
       }
     },
     {
-      "id": "MCC-019",
+      "id": "MCC-029",
       "nameKey": "Scaling Law",
       "englishName": "Scaling Law",
       "cardType": "Spell",
@@ -39347,7 +39230,7 @@
       "rarity": "Epic",
       "collectable": true,
       "upgradeOfUid": null,
-      "playtestReady": true,
+      "playtestReady": false,
       "costResource": "Star",
       "costAmount": 6,
       "durability": 0,
@@ -39470,7 +39353,7 @@
       }
     },
     {
-      "id": "MCC-019-UP",
+      "id": "MCC-029-UP",
       "nameKey": "Scaling Law",
       "englishName": "",
       "cardType": "Spell",
@@ -39478,7 +39361,7 @@
       "rarity": "Epic",
       "collectable": false,
       "upgradeOfUid": "553b6075-b64c-406e-a156-44ab40f8e0c3",
-      "playtestReady": true,
+      "playtestReady": false,
       "costResource": "Star",
       "costAmount": 6,
       "durability": 0,
@@ -39600,7 +39483,7 @@
       }
     },
     {
-      "id": "MCC-020",
+      "id": "MCC-022",
       "nameKey": "星光开悟者",
       "englishName": "Angel—Starlight Enlightener",
       "cardType": "Minion",
@@ -39609,11 +39492,11 @@
       "collectable": true,
       "costResource": "Star",
       "costAmount": 5,
-      "attack": 3,
+      "attack": 5,
       "health": 6,
       "movement": 5,
       "durability": 0,
-      "rulesText": "放置此卡须解放己方场上总计5星能的随从。\n每当该随从移动累计5步：你获得2星能。",
+      "rulesText": "放置此卡须解放己方场上总计5星能的随从。该单位移动时可以忽略卡牌的阻挡。",
       "arrows": [],
       "tribes": [
         "机械"
@@ -39629,11 +39512,13 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "a07207d3127f9ca816155ed038e80eb79873f33b4b8069dc6a66955429eba798",
+        "reviewedDesignHash": "943a85255ca3977f2639a51a5695de1a8989830abc76291e086b40fca6557fa4",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
-          "continuousEffectRefs": [],
+          "continuousEffectRefs": [
+            "731b9886-bc52-4778-b3ea-3ec7319b5d12:traverse"
+          ],
           "abilityRefs": [],
           "quantitizedCardTags": [],
           "arrowRules": [],
@@ -39642,22 +39527,31 @@
             "preparationPlanRef": "731b9886-bc52-4778-b3ea-3ec7319b5d12:placement:prepare",
             "costPlanRef": "731b9886-bc52-4778-b3ea-3ec7319b5d12:placement:cost"
           },
-          "progressEffects": [
-            {
-              "id": "731b9886-bc52-4778-b3ea-3ec7319b5d12:movement-progress",
-              "originalTarget": 5,
-              "mode": "Repeat",
-              "eventKind": "UnitMoved",
-              "countMode": "MovementSteps",
-              "relation": "SelfTarget",
-              "completionBodyPlanRef": "731b9886-bc52-4778-b3ea-3ec7319b5d12:movement-reward"
-            }
-          ]
+          "progressEffects": []
         },
         "keywordTags": [],
         "arrowMode": "Permanent",
         "abilities": [],
-        "continuousEffects": [],
+        "continuousEffects": [
+          {
+            "id": "731b9886-bc52-4778-b3ea-3ec7319b5d12:traverse",
+            "lifetime": "WhileHostInBattlefield",
+            "activeCondition": {
+              "type": "Always"
+            },
+            "affectedScope": {
+              "query": "Self",
+              "host": "Host"
+            },
+            "contributions": [
+              {
+                "contributionId": "731b9886-bc52-4778-b3ea-3ec7319b5d12:traverse:contribution",
+                "type": "MovementRule",
+                "rule": "IgnoreCardBlockers"
+              }
+            ]
+          }
+        ],
         "plans": [
           {
             "planVersion": 1,
@@ -39694,7 +39588,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "放置此卡须解放己方场上总计5星能的随从。\n每当该随从移动累计5步：你获得2星能。",
+              "rawRulesText": "放置此卡须解放己方场上总计5星能的随从。该单位移动时可以忽略卡牌的阻挡。",
               "exports": [
                 "sacrifices"
               ],
@@ -39724,40 +39618,11 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "放置此卡须解放己方场上总计5星能的随从。\n每当该随从移动累计5步：你获得2星能。",
+              "rawRulesText": "放置此卡须解放己方场上总计5星能的随从。该单位移动时可以忽略卡牌的阻挡。",
               "inputs": [
                 "sacrifices"
               ],
               "semanticRole": "CostPlan"
-            }
-          },
-          {
-            "planVersion": 1,
-            "planId": "731b9886-bc52-4778-b3ea-3ec7319b5d12:movement-reward",
-            "steps": [
-              {
-                "elementId": "gain-star",
-                "apply": {
-                  "package": "GainResource",
-                  "args": {
-                    "resource": "Star",
-                    "amount": {
-                      "call": {
-                        "name": "EffectValue",
-                        "args": [
-                          2
-                        ],
-                        "metadata": {
-                          "kind": "Star"
-                        }
-                      }
-                    }
-                  }
-                }
-              }
-            ],
-            "annotations": {
-              "rawRulesText": "放置此卡须解放己方场上总计5星能的随从。\n每当该随从移动累计5步：你获得2星能。"
             }
           }
         ]
@@ -39766,7 +39631,7 @@
       "playtestReady": true
     },
     {
-      "id": "MCC-020-UP",
+      "id": "MCC-022-UP",
       "nameKey": "天使-星光开悟者",
       "englishName": "Angel—Starlight Enlightener Upgraded",
       "cardType": "Minion",
@@ -39775,11 +39640,11 @@
       "collectable": false,
       "costResource": "Star",
       "costAmount": 5,
-      "attack": 5,
+      "attack": 8,
       "health": 8,
       "movement": 7,
       "durability": 0,
-      "rulesText": "放置此卡须解放己方场上总计5星能的随从。\n每当该随从移动累计5步：你获得2星能。",
+      "rulesText": "放置此卡须解放己方场上总计5星能的随从。该单位移动时可以忽略卡牌的阻挡。",
       "arrows": [],
       "tribes": [
         "机械",
@@ -39795,11 +39660,13 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "11b724b0370a0919e171b00cbf3f8b837022bb3357173da46087ace86f577fd4",
+        "reviewedDesignHash": "b2cf7e021e8de4b7c8b050ab4ed1ad8cd0f8b5cb9f3b52af34e32cd79c3d5941",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
-          "continuousEffectRefs": [],
+          "continuousEffectRefs": [
+            "a532d4a0-7e3c-40b5-9f03-ebf120eeeed3:traverse"
+          ],
           "abilityRefs": [],
           "quantitizedCardTags": [],
           "arrowRules": [],
@@ -39808,22 +39675,31 @@
             "preparationPlanRef": "a532d4a0-7e3c-40b5-9f03-ebf120eeeed3:placement:prepare",
             "costPlanRef": "a532d4a0-7e3c-40b5-9f03-ebf120eeeed3:placement:cost"
           },
-          "progressEffects": [
-            {
-              "id": "a532d4a0-7e3c-40b5-9f03-ebf120eeeed3:movement-progress",
-              "originalTarget": 5,
-              "mode": "Repeat",
-              "eventKind": "UnitMoved",
-              "countMode": "MovementSteps",
-              "relation": "SelfTarget",
-              "completionBodyPlanRef": "a532d4a0-7e3c-40b5-9f03-ebf120eeeed3:movement-reward"
-            }
-          ]
+          "progressEffects": []
         },
         "keywordTags": [],
         "arrowMode": "Permanent",
         "abilities": [],
-        "continuousEffects": [],
+        "continuousEffects": [
+          {
+            "id": "a532d4a0-7e3c-40b5-9f03-ebf120eeeed3:traverse",
+            "lifetime": "WhileHostInBattlefield",
+            "activeCondition": {
+              "type": "Always"
+            },
+            "affectedScope": {
+              "query": "Self",
+              "host": "Host"
+            },
+            "contributions": [
+              {
+                "contributionId": "a532d4a0-7e3c-40b5-9f03-ebf120eeeed3:traverse:contribution",
+                "type": "MovementRule",
+                "rule": "IgnoreCardBlockers"
+              }
+            ]
+          }
+        ],
         "plans": [
           {
             "planVersion": 1,
@@ -39860,7 +39736,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "放置此卡须解放己方场上总计5星能的随从。\n每当该随从移动累计5步：你获得2星能。",
+              "rawRulesText": "放置此卡须解放己方场上总计5星能的随从。该单位移动时可以忽略卡牌的阻挡。",
               "exports": [
                 "sacrifices"
               ],
@@ -39890,40 +39766,11 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "放置此卡须解放己方场上总计5星能的随从。\n每当该随从移动累计5步：你获得2星能。",
+              "rawRulesText": "放置此卡须解放己方场上总计5星能的随从。该单位移动时可以忽略卡牌的阻挡。",
               "inputs": [
                 "sacrifices"
               ],
               "semanticRole": "CostPlan"
-            }
-          },
-          {
-            "planVersion": 1,
-            "planId": "a532d4a0-7e3c-40b5-9f03-ebf120eeeed3:movement-reward",
-            "steps": [
-              {
-                "elementId": "gain-star",
-                "apply": {
-                  "package": "GainResource",
-                  "args": {
-                    "resource": "Star",
-                    "amount": {
-                      "call": {
-                        "name": "EffectValue",
-                        "args": [
-                          2
-                        ],
-                        "metadata": {
-                          "kind": "Star"
-                        }
-                      }
-                    }
-                  }
-                }
-              }
-            ],
-            "annotations": {
-              "rawRulesText": "放置此卡须解放己方场上总计5星能的随从。\n每当该随从移动累计5步：你获得2星能。"
             }
           }
         ]
@@ -39932,7 +39779,7 @@
       "playtestReady": true
     },
     {
-      "id": "MCC-021",
+      "id": "MCC-017",
       "nameKey": "机活！",
       "englishName": "Machine Reawakening",
       "cardType": "Spell",
@@ -40213,7 +40060,7 @@
       }
     },
     {
-      "id": "MCC-021-UP",
+      "id": "MCC-017-UP",
       "nameKey": "机活！",
       "englishName": "Machine Reawakening Upgraded",
       "cardType": "Spell",
@@ -40493,7 +40340,7 @@
       }
     },
     {
-      "id": "MCC-022",
+      "id": "MCC-018",
       "nameKey": "矿机宿命",
       "englishName": "A Miners Last Light",
       "cardType": "Spell",
@@ -40505,7 +40352,7 @@
       "costResource": "Star",
       "costAmount": 4,
       "durability": 0,
-      "rulesText": "入场：选择并解放场上一个友方机械，获得等同于目标自身等级一半的星能。",
+      "rulesText": "发动：选择并解放场上一个友方机械，获得等同于目标自身等级一半的星能。",
       "arrows": [
         "NE"
       ],
@@ -40520,57 +40367,39 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "a71037cd2383be83afa503a9f837570dfffe52d19e79f71240a91ade13cf0db8",
+        "reviewedDesignHash": "7d68d073a5a893f945970b05d6d1766576f22278d343abffc76df7f1dfa45fbd",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
-          "continuousEffectRefs": [
-            "0776ec7e-9aaa-4a6a-809b-685e30ee99e6:entry"
+          "continuousEffectRefs": [],
+          "abilityRefs": [
+            "0776ec7e-9aaa-4a6a-809b-685e30ee99e6:activate"
           ],
-          "abilityRefs": [],
           "quantitizedCardTags": [],
           "arrowRules": []
         },
         "keywordTags": [],
         "arrowMode": "Permanent",
-        "abilities": [],
-        "continuousEffects": [
+        "abilities": [
           {
-            "id": "0776ec7e-9aaa-4a6a-809b-685e30ee99e6:entry",
-            "lifetime": "WhileHostInBattlefield",
-            "activeCondition": {
-              "type": "Always"
+            "id": "0776ec7e-9aaa-4a6a-809b-685e30ee99e6:activate",
+            "kind": "Activated",
+            "allowedPhases": [
+              "TimeMove"
+            ],
+            "bodyPlanRef": "0776ec7e-9aaa-4a6a-809b-685e30ee99e6:activate:body",
+            "usage": {
+              "window": "Turn",
+              "maxActivations": 1
             },
-            "affectedScope": {
-              "query": "Self",
-              "host": "Host"
-            },
-            "contributions": [
-              {
-                "type": "TriggeredEffect",
-                "contributionId": "0776ec7e-9aaa-4a6a-809b-685e30ee99e6:entry:contribution",
-                "triggeredEffect": {
-                  "id": "0776ec7e-9aaa-4a6a-809b-685e30ee99e6:entry:trigger",
-                  "trigger": {
-                    "type": "Passive",
-                    "eventKind": "CardPlaced",
-                    "subject": "Self",
-                    "listenScope": "Self",
-                    "priority": 0,
-                    "filters": []
-                  },
-                  "bodyPlanRef": "0776ec7e-9aaa-4a6a-809b-685e30ee99e6:entry:body",
-                  "executionTiming": "Slow",
-                  "preparationPlanRef": "0776ec7e-9aaa-4a6a-809b-685e30ee99e6:entry:prepare"
-                }
-              }
-            ]
+            "preparationPlanRef": "0776ec7e-9aaa-4a6a-809b-685e30ee99e6:activate:prepare"
           }
         ],
+        "continuousEffects": [],
         "plans": [
           {
             "planVersion": 1,
-            "planId": "0776ec7e-9aaa-4a6a-809b-685e30ee99e6:entry:body",
+            "planId": "0776ec7e-9aaa-4a6a-809b-685e30ee99e6:activate:body",
             "steps": [
               {
                 "elementId": "bind-levelValue",
@@ -40607,7 +40436,9 @@
                     "destinationOwner": "SourceController",
                     "destinationZone": "DiscardPile",
                     "reason": "SacrificeCost"
-                  }
+                  },
+                  "failurePolicy": "AbortPlan",
+                  "cancelPolicy": "AbortPlan"
                 }
               },
               {
@@ -40634,7 +40465,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "入场：选择并解放场上一个友方机械，获得等同于目标自身等级一半的星能。",
+              "rawRulesText": "发动：选择并解放场上一个友方机械，获得等同于目标自身等级一半的星能。",
               "inputs": [
                 "target"
               ]
@@ -40642,7 +40473,7 @@
           },
           {
             "planVersion": 1,
-            "planId": "0776ec7e-9aaa-4a6a-809b-685e30ee99e6:entry:prepare",
+            "planId": "0776ec7e-9aaa-4a6a-809b-685e30ee99e6:activate:prepare",
             "steps": [
               {
                 "elementId": "select-target",
@@ -40679,7 +40510,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "入场：选择并解放场上一个友方机械，获得等同于目标自身等级一半的星能。",
+              "rawRulesText": "发动：选择并解放场上一个友方机械，获得等同于目标自身等级一半的星能。",
               "exports": [
                 "target"
               ],
@@ -40690,7 +40521,7 @@
       }
     },
     {
-      "id": "MCC-022-UP",
+      "id": "MCC-018-UP",
       "nameKey": "矿机宿命",
       "englishName": "",
       "cardType": "Spell",
@@ -40702,7 +40533,7 @@
       "costResource": "Star",
       "costAmount": 4,
       "durability": 0,
-      "rulesText": "入场：选择场上一个友方机械，将其献祭，获得等同于目标自身等级的星能。",
+      "rulesText": "发动：选择场上一个友方机械，将其献祭，获得等同于目标自身等级的星能。",
       "arrows": [
         "NE"
       ],
@@ -40716,57 +40547,39 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "b032941045f5b4ef19e599a3f3ee7895af64288c41cc008185237e1d94e8f84e",
+        "reviewedDesignHash": "11bf14eba02663ef66d3a7de2701c22fb619e839bb6abeddf770ec5cde0df3ca",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
-          "continuousEffectRefs": [
-            "7eef8d86-cf9e-48a2-84c2-91717f5f351e:entry"
+          "continuousEffectRefs": [],
+          "abilityRefs": [
+            "7eef8d86-cf9e-48a2-84c2-91717f5f351e:activate"
           ],
-          "abilityRefs": [],
           "quantitizedCardTags": [],
           "arrowRules": []
         },
         "keywordTags": [],
         "arrowMode": "Permanent",
-        "abilities": [],
-        "continuousEffects": [
+        "abilities": [
           {
-            "id": "7eef8d86-cf9e-48a2-84c2-91717f5f351e:entry",
-            "lifetime": "WhileHostInBattlefield",
-            "activeCondition": {
-              "type": "Always"
+            "id": "7eef8d86-cf9e-48a2-84c2-91717f5f351e:activate",
+            "kind": "Activated",
+            "allowedPhases": [
+              "TimeMove"
+            ],
+            "bodyPlanRef": "7eef8d86-cf9e-48a2-84c2-91717f5f351e:activate:body",
+            "usage": {
+              "window": "Turn",
+              "maxActivations": 1
             },
-            "affectedScope": {
-              "query": "Self",
-              "host": "Host"
-            },
-            "contributions": [
-              {
-                "type": "TriggeredEffect",
-                "contributionId": "7eef8d86-cf9e-48a2-84c2-91717f5f351e:entry:contribution",
-                "triggeredEffect": {
-                  "id": "7eef8d86-cf9e-48a2-84c2-91717f5f351e:entry:trigger",
-                  "trigger": {
-                    "type": "Passive",
-                    "eventKind": "CardPlaced",
-                    "subject": "Self",
-                    "listenScope": "Self",
-                    "priority": 0,
-                    "filters": []
-                  },
-                  "bodyPlanRef": "7eef8d86-cf9e-48a2-84c2-91717f5f351e:entry:body",
-                  "executionTiming": "Slow",
-                  "preparationPlanRef": "7eef8d86-cf9e-48a2-84c2-91717f5f351e:entry:prepare"
-                }
-              }
-            ]
+            "preparationPlanRef": "7eef8d86-cf9e-48a2-84c2-91717f5f351e:activate:prepare"
           }
         ],
+        "continuousEffects": [],
         "plans": [
           {
             "planVersion": 1,
-            "planId": "7eef8d86-cf9e-48a2-84c2-91717f5f351e:entry:body",
+            "planId": "7eef8d86-cf9e-48a2-84c2-91717f5f351e:activate:body",
             "steps": [
               {
                 "elementId": "bind-levelValue",
@@ -40795,7 +40608,9 @@
                     "destinationOwner": "SourceController",
                     "destinationZone": "DiscardPile",
                     "reason": "SacrificeCost"
-                  }
+                  },
+                  "failurePolicy": "AbortPlan",
+                  "cancelPolicy": "AbortPlan"
                 }
               },
               {
@@ -40822,7 +40637,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "入场：选择场上一个友方机械，将其献祭，获得等同于目标自身等级的星能。",
+              "rawRulesText": "发动：选择场上一个友方机械，将其献祭，获得等同于目标自身等级的星能。",
               "inputs": [
                 "target"
               ]
@@ -40830,7 +40645,7 @@
           },
           {
             "planVersion": 1,
-            "planId": "7eef8d86-cf9e-48a2-84c2-91717f5f351e:entry:prepare",
+            "planId": "7eef8d86-cf9e-48a2-84c2-91717f5f351e:activate:prepare",
             "steps": [
               {
                 "elementId": "select-target",
@@ -40867,7 +40682,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "入场：选择场上一个友方机械，将其献祭，获得等同于目标自身等级的星能。",
+              "rawRulesText": "发动：选择场上一个友方机械，将其献祭，获得等同于目标自身等级的星能。",
               "exports": [
                 "target"
               ],
@@ -40878,7 +40693,7 @@
       }
     },
     {
-      "id": "MCC-023",
+      "id": "MCC-027",
       "nameKey": "爆裂蒸馏",
       "englishName": "Burst Distillation",
       "cardType": "Spell",
@@ -40888,9 +40703,9 @@
       "upgradeOfUid": null,
       "playtestReady": true,
       "costResource": "Star",
-      "costAmount": 9,
+      "costAmount": 8,
       "durability": 0,
-      "rulesText": "入场：解放场上一个友方机械以发动，召唤数量等同于目标自身等级1/4的天庭机灵。",
+      "rulesText": "入场：召唤等同于当前天庭机灵星能消耗一半数量的天庭机灵，本局对战内，天庭机灵的星能消耗-1。",
       "arrows": [
         "N"
       ],
@@ -40905,7 +40720,7 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "0d059f3a2957c2c47df26fc7ef32d64f8f2232460ea4ca43b009284439c4aabd",
+        "reviewedDesignHash": "64f4ec06fb04187f433cbf59ab73ac59165dba711fb011fa7f2a4e47d02c553c",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -40945,9 +40760,7 @@
                     "filters": []
                   },
                   "bodyPlanRef": "8dfcf6c3-76f5-4a2d-9a3b-28b6005049f7:entry:body",
-                  "executionTiming": "Slow",
-                  "preparationPlanRef": "8dfcf6c3-76f5-4a2d-9a3b-28b6005049f7:entry:prepare",
-                  "costPlanRef": "8dfcf6c3-76f5-4a2d-9a3b-28b6005049f7:entry:cost"
+                  "executionTiming": "Slow"
                 }
               }
             ]
@@ -40978,7 +40791,21 @@
                     "kind": "RandomSelect",
                     "min": 0,
                     "max": {
-                      "var": "levelValue"
+                      "call": {
+                        "name": "FloorDiv",
+                        "args": [
+                          {
+                            "call": {
+                              "name": "PlayerCounter",
+                              "args": [],
+                              "metadata": {
+                                "key": "celestial-sprite-level"
+                              }
+                            }
+                          },
+                          2
+                        ]
+                      }
                     },
                     "canCancel": false
                   }
@@ -41006,122 +40833,51 @@
                     }
                   ]
                 }
-              }
-            ],
-            "annotations": {
-              "rawRulesText": "入场：解放场上一个友方机械以发动，召唤数量等同于目标自身等级1/4的天庭机灵。",
-              "inputs": [
-                "levelValue"
-              ]
-            }
-          },
-          {
-            "planVersion": 1,
-            "planId": "8dfcf6c3-76f5-4a2d-9a3b-28b6005049f7:entry:prepare",
-            "steps": [
+              },
               {
-                "elementId": "select-target",
-                "select": {
-                  "saveAs": "target",
-                  "valueType": "Card",
-                  "scope": {
-                    "query": "FriendlyBattlefieldCards",
-                    "filters": [
-                      {
-                        "field": "cardType",
-                        "op": "Equals",
-                        "value": "Minion"
-                      },
-                      {
-                        "field": "tribes",
-                        "op": "Contains",
-                        "value": "机械"
-                      },
-                      {
-                        "field": "isHero",
-                        "op": "Equals",
-                        "value": false
-                      }
-                    ]
-                  },
-                  "policy": {
-                    "kind": "PlayerSelect",
-                    "min": 1,
-                    "max": 1,
-                    "canCancel": false
-                  }
-                }
-              }
-            ],
-            "annotations": {
-              "rawRulesText": "入场：解放场上一个友方机械以发动，召唤数量等同于目标自身等级1/4的天庭机灵。",
-              "exports": [
-                "target"
-              ],
-              "semanticRole": "ActivationPreparation"
-            }
-          },
-          {
-            "planVersion": 1,
-            "planId": "8dfcf6c3-76f5-4a2d-9a3b-28b6005049f7:entry:cost",
-            "steps": [
-              {
-                "elementId": "bind-levelValue",
-                "let": {
-                  "saveAs": "levelValue",
-                  "value": {
-                    "call": {
-                      "name": "FloorDiv",
-                      "args": [
-                        {
-                          "call": {
-                            "name": "CardLevel",
-                            "args": [
-                              {
-                                "var": "target"
-                              }
-                            ]
+                "elementId": "reduce-sprite-cost",
+                "apply": {
+                  "package": "ChangePlayerCounter",
+                  "args": {
+                    "key": "celestial-sprite-level",
+                    "amount": {
+                      "call": {
+                        "name": "Multiply",
+                        "args": [
+                          -1,
+                          {
+                            "call": {
+                              "name": "Min",
+                              "args": [
+                                {
+                                  "call": {
+                                    "name": "PlayerCounter",
+                                    "args": [],
+                                    "metadata": {
+                                      "key": "celestial-sprite-level"
+                                    }
+                                  }
+                                },
+                                1
+                              ]
+                            }
                           }
-                        },
-                        4
-                      ]
+                        ]
+                      }
                     }
                   }
                 }
-              },
-              {
-                "elementId": "sacrifice-target",
-                "apply": {
-                  "package": "TransferCard",
-                  "args": {
-                    "card": "$target",
-                    "requiredSourceZone": "Battlefield",
-                    "requiredSourceOwner": "SourceController",
-                    "destinationOwner": "SourceController",
-                    "destinationZone": "DiscardPile",
-                    "reason": "SacrificeCost"
-                  },
-                  "failurePolicy": "AbortPlan",
-                  "cancelPolicy": "AbortPlan"
-                }
               }
             ],
             "annotations": {
-              "rawRulesText": "入场：解放场上一个友方机械以发动，召唤数量等同于目标自身等级1/4的天庭机灵。",
-              "semanticRole": "CostPlan",
-              "inputs": [
-                "target"
-              ],
-              "exports": [
-                "levelValue"
-              ]
+              "rawRulesText": "入场：召唤等同于当前天庭机灵星能消耗一半数量的天庭机灵，本局对战内，天庭机灵的星能消耗-1。"
             }
           }
         ]
       }
     },
     {
-      "id": "MCC-023-UP",
+      "id": "MCC-027-UP",
       "nameKey": "爆裂蒸馏",
       "englishName": "",
       "cardType": "Spell",
@@ -41131,9 +40887,9 @@
       "upgradeOfUid": "8dfcf6c3-76f5-4a2d-9a3b-28b6005049f7",
       "playtestReady": true,
       "costResource": "Star",
-      "costAmount": 9,
+      "costAmount": 8,
       "durability": 0,
-      "rulesText": "入场：解放场上一个友方机械以发动，召唤数量等同于目标自身等级一半的天庭机灵。",
+      "rulesText": "入场：召唤等同于当前天庭机灵星能消耗数量的天庭机灵，本局对战内，天庭机灵的星能消耗-2。",
       "arrows": [
         "N"
       ],
@@ -41147,7 +40903,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "167cef3a86376dca1ab2f040767f132aefa8092e559ebf5aee10e850e1737b06",
+        "reviewedDesignHash": "15a7da3e435b7bc678955efdf4be1c76d9dc5e6541f5f72fb2da025d8d26648a",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -41187,9 +40943,7 @@
                     "filters": []
                   },
                   "bodyPlanRef": "00272657-a7ce-4270-b10a-ca4975fd38e4:entry:body",
-                  "executionTiming": "Slow",
-                  "preparationPlanRef": "00272657-a7ce-4270-b10a-ca4975fd38e4:entry:prepare",
-                  "costPlanRef": "00272657-a7ce-4270-b10a-ca4975fd38e4:entry:cost"
+                  "executionTiming": "Slow"
                 }
               }
             ]
@@ -41220,7 +40974,13 @@
                     "kind": "RandomSelect",
                     "min": 0,
                     "max": {
-                      "var": "levelValue"
+                      "call": {
+                        "name": "PlayerCounter",
+                        "args": [],
+                        "metadata": {
+                          "key": "celestial-sprite-level"
+                        }
+                      }
                     },
                     "canCancel": false
                   }
@@ -41248,122 +41008,51 @@
                     }
                   ]
                 }
-              }
-            ],
-            "annotations": {
-              "rawRulesText": "入场：解放场上一个友方机械以发动，召唤数量等同于目标自身等级一半的天庭机灵。",
-              "inputs": [
-                "levelValue"
-              ]
-            }
-          },
-          {
-            "planVersion": 1,
-            "planId": "00272657-a7ce-4270-b10a-ca4975fd38e4:entry:prepare",
-            "steps": [
+              },
               {
-                "elementId": "select-target",
-                "select": {
-                  "saveAs": "target",
-                  "valueType": "Card",
-                  "scope": {
-                    "query": "FriendlyBattlefieldCards",
-                    "filters": [
-                      {
-                        "field": "cardType",
-                        "op": "Equals",
-                        "value": "Minion"
-                      },
-                      {
-                        "field": "tribes",
-                        "op": "Contains",
-                        "value": "机械"
-                      },
-                      {
-                        "field": "isHero",
-                        "op": "Equals",
-                        "value": false
-                      }
-                    ]
-                  },
-                  "policy": {
-                    "kind": "PlayerSelect",
-                    "min": 1,
-                    "max": 1,
-                    "canCancel": false
-                  }
-                }
-              }
-            ],
-            "annotations": {
-              "rawRulesText": "入场：解放场上一个友方机械以发动，召唤数量等同于目标自身等级一半的天庭机灵。",
-              "exports": [
-                "target"
-              ],
-              "semanticRole": "ActivationPreparation"
-            }
-          },
-          {
-            "planVersion": 1,
-            "planId": "00272657-a7ce-4270-b10a-ca4975fd38e4:entry:cost",
-            "steps": [
-              {
-                "elementId": "bind-levelValue",
-                "let": {
-                  "saveAs": "levelValue",
-                  "value": {
-                    "call": {
-                      "name": "FloorDiv",
-                      "args": [
-                        {
-                          "call": {
-                            "name": "CardLevel",
-                            "args": [
-                              {
-                                "var": "target"
-                              }
-                            ]
+                "elementId": "reduce-sprite-cost",
+                "apply": {
+                  "package": "ChangePlayerCounter",
+                  "args": {
+                    "key": "celestial-sprite-level",
+                    "amount": {
+                      "call": {
+                        "name": "Multiply",
+                        "args": [
+                          -1,
+                          {
+                            "call": {
+                              "name": "Min",
+                              "args": [
+                                {
+                                  "call": {
+                                    "name": "PlayerCounter",
+                                    "args": [],
+                                    "metadata": {
+                                      "key": "celestial-sprite-level"
+                                    }
+                                  }
+                                },
+                                2
+                              ]
+                            }
                           }
-                        },
-                        2
-                      ]
+                        ]
+                      }
                     }
                   }
                 }
-              },
-              {
-                "elementId": "sacrifice-target",
-                "apply": {
-                  "package": "TransferCard",
-                  "args": {
-                    "card": "$target",
-                    "requiredSourceZone": "Battlefield",
-                    "requiredSourceOwner": "SourceController",
-                    "destinationOwner": "SourceController",
-                    "destinationZone": "DiscardPile",
-                    "reason": "SacrificeCost"
-                  },
-                  "failurePolicy": "AbortPlan",
-                  "cancelPolicy": "AbortPlan"
-                }
               }
             ],
             "annotations": {
-              "rawRulesText": "入场：解放场上一个友方机械以发动，召唤数量等同于目标自身等级一半的天庭机灵。",
-              "semanticRole": "CostPlan",
-              "inputs": [
-                "target"
-              ],
-              "exports": [
-                "levelValue"
-              ]
+              "rawRulesText": "入场：召唤等同于当前天庭机灵星能消耗数量的天庭机灵，本局对战内，天庭机灵的星能消耗-2。"
             }
           }
         ]
       }
     },
     {
-      "id": "MCC-024",
+      "id": "MCC-019",
       "nameKey": "强袭改造",
       "englishName": "Assault Retrofit",
       "cardType": "Spell",
@@ -41488,7 +41177,7 @@
       }
     },
     {
-      "id": "MCC-024-01",
+      "id": "MCC-019-01",
       "nameKey": "天庭机灵-强袭型",
       "englishName": "Celestial Sprite Assault Form",
       "cardType": "Minion",
@@ -41500,10 +41189,8 @@
       "costResource": "Star",
       "costAmount": 0,
       "durability": 0,
-      "rulesText": "本随从的攻击和速度等同于其等级的一半。",
-      "arrows": [
-        "SW"
-      ],
+      "rulesText": "本随从的攻击和速度等同于其星能消耗。",
+      "arrows": [],
       "tags": [],
       "artPath": "",
       "artworkKey": "celestial-sprite-assault-form",
@@ -41515,7 +41202,7 @@
       "collectionKind": "Token",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "2704b7b4b572c64734d3ab49845e0b71afb7d237c260d9c0533ab82386b945ff",
+        "reviewedDesignHash": "f9009e6abbeed360c09fc43508326a1bd6792ad62b6b54d88dd2f8631a3f5ff2",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -41554,7 +41241,7 @@
                 "stat": "Attack",
                 "operation": "Set",
                 "value": 1,
-                "valueDenominator": 2,
+                "valueDenominator": 1,
                 "modifierLayer": "Characteristic",
                 "valueSource": {
                   "kind": "AffectedCardLevel"
@@ -41566,7 +41253,7 @@
                 "stat": "Move",
                 "operation": "Set",
                 "value": 1,
-                "valueDenominator": 2,
+                "valueDenominator": 1,
                 "modifierLayer": "Characteristic",
                 "valueSource": {
                   "kind": "AffectedCardLevel"
@@ -41586,7 +41273,7 @@
       ]
     },
     {
-      "id": "MCC-024-01-UP",
+      "id": "MCC-019-01-UP",
       "nameKey": "天庭机灵-强袭型",
       "englishName": "",
       "cardType": "Minion",
@@ -41598,10 +41285,8 @@
       "costResource": "Star",
       "costAmount": 0,
       "durability": 0,
-      "rulesText": "本随从的攻击和速度等同于其等级。",
-      "arrows": [
-        "SW"
-      ],
+      "rulesText": "本随从的攻击和速度等同于其星能消耗。每回合可攻击两次。",
+      "arrows": [],
       "tags": [],
       "artworkKey": "",
       "artDescription": "",
@@ -41612,7 +41297,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "d7f185336d84c4fa814825a7e3c1cbac8576b8b03c41e00bfb1c13f5fc533b50",
+        "reviewedDesignHash": "dd1cb79f0ce26be24517d0d5722960734e2324c19cf9e25e237b3825e1c6be2a",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -41624,6 +41309,10 @@
             {
               "tag": "CelestialSprite",
               "amount": 1
+            },
+            {
+              "tag": "AttacksPerTurn",
+              "amount": 2
             }
           ],
           "arrowRules": [],
@@ -41676,14 +41365,14 @@
         "plans": []
       },
       "attack": 1,
-      "health": 2,
+      "health": 4,
       "movement": 1,
       "tribes": [
         "机械"
       ]
     },
     {
-      "id": "MCC-024-UP",
+      "id": "MCC-019-UP",
       "nameKey": "强袭改造",
       "englishName": "",
       "cardType": "Spell",
@@ -41807,7 +41496,7 @@
       }
     },
     {
-      "id": "MCC-025",
+      "id": "MCC-020",
       "nameKey": "重装改造",
       "englishName": "Bulwark Retrofit",
       "cardType": "Spell",
@@ -41932,7 +41621,7 @@
       }
     },
     {
-      "id": "MCC-025-01",
+      "id": "MCC-020-01",
       "nameKey": "天庭机灵-重装型",
       "englishName": "Celestial Sprite Bulwark Form",
       "cardType": "Minion",
@@ -41944,10 +41633,8 @@
       "costResource": "Star",
       "costAmount": 0,
       "durability": 0,
-      "rulesText": "时动阶段结束时：随机为友方随从分配总计等于该随从等级一半的护甲。",
-      "arrows": [
-        "SE"
-      ],
+      "rulesText": "[护甲：X] 时动阶段开始时：随机为友方随从分配总计X点护甲。X等于该随从星能消耗的一半。",
+      "arrows": [],
       "tags": [],
       "artPath": "",
       "artworkKey": "celestial-sprite-bulwark-form",
@@ -41959,7 +41646,7 @@
       "collectionKind": "Token",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "93ae899b21bb14f9c8c9075d7bf1bbbe211205eba4d3a6b2103a025d11d8dfdc",
+        "reviewedDesignHash": "c9e7aecfbd256722da35a56dc2f8ca14c64b27bf0a1b29928289b5fce44de532",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -41971,6 +41658,10 @@
             {
               "tag": "CelestialSprite",
               "amount": 1
+            },
+            {
+              "tag": "InitialArmorCostDivisor",
+              "amount": 2
             }
           ],
           "arrowRules": [],
@@ -42001,7 +41692,7 @@
                   "id": "2d33a151-418e-441a-8614-d3e4281d5b63:armor:trigger",
                   "trigger": {
                     "type": "Passive",
-                    "eventKind": "PhaseEnded",
+                    "eventKind": "PhaseStarted",
                     "subject": "Self",
                     "listenScope": "Self",
                     "priority": 0,
@@ -42111,20 +41802,20 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "时动阶段结束时：随机为友方随从分配总计等于该随从等级一半的护甲。"
+              "rawRulesText": "[护甲：X] 时动阶段开始时：随机为友方随从分配总计X点护甲。X等于该随从星能消耗的一半。"
             }
           }
         ]
       },
-      "attack": 1,
-      "health": 1,
+      "attack": 2,
+      "health": 2,
       "movement": 2,
       "tribes": [
         "机械"
       ]
     },
     {
-      "id": "MCC-025-01-UP",
+      "id": "MCC-020-01-UP",
       "nameKey": "天庭机灵-重装型",
       "englishName": "",
       "cardType": "Minion",
@@ -42136,10 +41827,8 @@
       "costResource": "Star",
       "costAmount": 0,
       "durability": 0,
-      "rulesText": "时动阶段结束时：随机为友方随从分配总计等于该随从等级的护甲。",
-      "arrows": [
-        "SE"
-      ],
+      "rulesText": "[护甲：X] 时动阶段开始时：随机为友方随从分配总计X点护甲。X等于该随从的星能消耗。",
+      "arrows": [],
       "tags": [],
       "artworkKey": "",
       "artDescription": "",
@@ -42150,7 +41839,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "a37fddebe4033a9a59a9fd2ae16da9dfc741910fc98a5247decf249d7123356c",
+        "reviewedDesignHash": "8f6f40e67d550862bac4bcbad539d0759e0ed878dea359b1ede857a7ae8e7e63",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -42161,6 +41850,10 @@
           "quantitizedCardTags": [
             {
               "tag": "CelestialSprite",
+              "amount": 1
+            },
+            {
+              "tag": "InitialArmorCostDivisor",
               "amount": 1
             }
           ],
@@ -42192,7 +41885,7 @@
                   "id": "f0ffd5f6-9776-4866-8de9-7bca36499e45:armor:trigger",
                   "trigger": {
                     "type": "Passive",
-                    "eventKind": "PhaseEnded",
+                    "eventKind": "PhaseStarted",
                     "subject": "Self",
                     "listenScope": "Self",
                     "priority": 0,
@@ -42286,20 +41979,20 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "时动阶段结束时：随机为友方随从分配总计等于该随从等级的护甲。"
+              "rawRulesText": "[护甲：X] 时动阶段开始时：随机为友方随从分配总计X点护甲。X等于该随从的星能消耗。"
             }
           }
         ]
       },
-      "attack": 1,
-      "health": 1,
-      "movement": 2,
+      "attack": 4,
+      "health": 4,
+      "movement": 3,
       "tribes": [
         "机械"
       ]
     },
     {
-      "id": "MCC-025-UP",
+      "id": "MCC-020-UP",
       "nameKey": "重装改造",
       "englishName": "",
       "cardType": "Spell",
@@ -42423,7 +42116,7 @@
       }
     },
     {
-      "id": "MCC-026",
+      "id": "MCC-021",
       "nameKey": "统御改造",
       "englishName": "Command Retrofit",
       "cardType": "Spell",
@@ -42436,7 +42129,9 @@
       "costAmount": 6,
       "durability": 0,
       "rulesText": "发动：将己方场上的一个基础型「天庭机灵」（普通或升级形态）变形为「天庭机灵-统御型」。",
-      "arrows": [],
+      "arrows": [
+        "NE"
+      ],
       "tags": [],
       "artPath": "",
       "artworkKey": "command-retrofit",
@@ -42448,7 +42143,7 @@
       "collectionKind": "Collectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "561bfc59ae0177c959c4bd2b101126bf7d47c47af08c5653baaf3a1adeea75fd",
+        "reviewedDesignHash": "20d40f146aaef59447cd348ed57c96279828792fe5113bb7c765ce982f0241ed",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -42546,7 +42241,7 @@
       }
     },
     {
-      "id": "MCC-026-01",
+      "id": "MCC-021-01",
       "nameKey": "天庭机灵-统御型",
       "englishName": "Celestial Sprite Command Form",
       "cardType": "Minion",
@@ -42558,7 +42253,7 @@
       "costResource": "Star",
       "costAmount": 0,
       "durability": 0,
-      "rulesText": "光环：该随从3x3范围内的友方非英雄机械随从获得等同于该随从等级一半的全属性。",
+      "rulesText": "光环：该随从3x3范围内的其他友方非英雄机械随从获得等同于该随从等级四分之一的全属性。",
       "arrows": [],
       "tags": [],
       "artPath": "",
@@ -42571,7 +42266,7 @@
       "collectionKind": "Token",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "8d532c7f27429d851cd0be9b2755478fc0e954a8c460c33442be7eaa7521f6cb",
+        "reviewedDesignHash": "f47be4f0cdcc9fde04d1dc24d5da1c504efcd1b04611c9dd18c609a2d734cc96",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -42625,7 +42320,8 @@
                   "op": "Equals",
                   "value": false
                 }
-              ]
+              ],
+              "excludeHost": true
             },
             "contributions": [
               {
@@ -42633,7 +42329,7 @@
                 "stat": "Attack",
                 "operation": "Add",
                 "value": 1,
-                "valueDenominator": 2,
+                "valueDenominator": 4,
                 "modifierLayer": "Modifier",
                 "valueSource": {
                   "kind": "SourceCardLevel"
@@ -42645,7 +42341,7 @@
                 "stat": "Health",
                 "operation": "Add",
                 "value": 1,
-                "valueDenominator": 2,
+                "valueDenominator": 4,
                 "modifierLayer": "Modifier",
                 "valueSource": {
                   "kind": "SourceCardLevel"
@@ -42657,7 +42353,7 @@
                 "stat": "Move",
                 "operation": "Add",
                 "value": 1,
-                "valueDenominator": 2,
+                "valueDenominator": 4,
                 "modifierLayer": "Modifier",
                 "valueSource": {
                   "kind": "SourceCardLevel"
@@ -42677,7 +42373,7 @@
       ]
     },
     {
-      "id": "MCC-026-01-UP",
+      "id": "MCC-021-01-UP",
       "nameKey": "天庭机灵-统御型",
       "englishName": "",
       "cardType": "Minion",
@@ -42689,7 +42385,7 @@
       "costResource": "Star",
       "costAmount": 0,
       "durability": 0,
-      "rulesText": "光环：该随从3x3范围内的友方非英雄机械随从获得等同于该随从等级的全属性。",
+      "rulesText": "光环：该随从3x3范围内的其他友方非英雄机械随从获得等同于该随从等级一半的全属性。",
       "arrows": [],
       "tags": [],
       "artworkKey": "",
@@ -42701,7 +42397,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "12ad2147b5da55c7042a3bb1ae106d7b0391aacbab680db7557ca7a563b82093",
+        "reviewedDesignHash": "dc321ff237466a25c0f5187c5aef7da470f28dd251e65450fdd6ced9d9718f6f",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -42755,7 +42451,8 @@
                   "op": "Equals",
                   "value": false
                 }
-              ]
+              ],
+              "excludeHost": true
             },
             "contributions": [
               {
@@ -42763,7 +42460,7 @@
                 "stat": "Attack",
                 "operation": "Add",
                 "value": 1,
-                "valueDenominator": 1,
+                "valueDenominator": 2,
                 "modifierLayer": "Modifier",
                 "valueSource": {
                   "kind": "SourceCardLevel"
@@ -42775,7 +42472,7 @@
                 "stat": "Health",
                 "operation": "Add",
                 "value": 1,
-                "valueDenominator": 1,
+                "valueDenominator": 2,
                 "modifierLayer": "Modifier",
                 "valueSource": {
                   "kind": "SourceCardLevel"
@@ -42787,7 +42484,7 @@
                 "stat": "Move",
                 "operation": "Add",
                 "value": 1,
-                "valueDenominator": 1,
+                "valueDenominator": 2,
                 "modifierLayer": "Modifier",
                 "valueSource": {
                   "kind": "SourceCardLevel"
@@ -42799,15 +42496,15 @@
         ],
         "plans": []
       },
-      "attack": 1,
-      "health": 1,
-      "movement": 1,
+      "attack": 2,
+      "health": 2,
+      "movement": 2,
       "tribes": [
         "机械"
       ]
     },
     {
-      "id": "MCC-026-UP",
+      "id": "MCC-021-UP",
       "nameKey": "统御改造",
       "englishName": "",
       "cardType": "Spell",
@@ -42820,7 +42517,9 @@
       "costAmount": 6,
       "durability": 0,
       "rulesText": "发动：将己方场上的一个基础型「天庭机灵」（普通或升级形态）变形为升级版「天庭机灵-统御型」。",
-      "arrows": [],
+      "arrows": [
+        "NE"
+      ],
       "tags": [],
       "artworkKey": "",
       "artDescription": "",
@@ -42831,7 +42530,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "e5fa180faf25c2dc894ac3c819a35f0d2d8521685d80110dc63a79c58da8859f",
+        "reviewedDesignHash": "6755d6ffd804d0f187cc54981585fe3e7c5d903341ce06c4392dcc1cea8a0b0f",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -42929,7 +42628,7 @@
       }
     },
     {
-      "id": "MCC-027",
+      "id": "MCC-023",
       "nameKey": "战斗天使-炮台巡游者",
       "englishName": "Upper Angel—Turret Roamer",
       "cardType": "Minion",
@@ -43166,7 +42865,7 @@
       "playtestReady": true
     },
     {
-      "id": "MCC-027-UP",
+      "id": "MCC-023-UP",
       "nameKey": "上位天使-炮台巡游者",
       "englishName": "Upper Angel—Turret Roamer Upgraded",
       "cardType": "Minion",
@@ -43402,7 +43101,7 @@
       "playtestReady": true
     },
     {
-      "id": "MCC-028",
+      "id": "MCC-024",
       "nameKey": "上位天使-神谕者",
       "englishName": "Upper Angel—Oracle",
       "cardType": "Minion",
@@ -43562,7 +43261,7 @@
       "playtestReady": true
     },
     {
-      "id": "MCC-028-UP",
+      "id": "MCC-024-UP",
       "nameKey": "上位天使-神谕者",
       "englishName": "Upper Angel—Oracle Upgraded",
       "cardType": "Minion",
@@ -43721,7 +43420,7 @@
       "playtestReady": true
     },
     {
-      "id": "MCC-029",
+      "id": "MCC-025",
       "nameKey": "数据天使-阿尔比零",
       "englishName": "Albi Zero Data Angel",
       "cardType": "Minion",
@@ -43925,7 +43624,7 @@
       }
     },
     {
-      "id": "MCC-029-UP",
+      "id": "MCC-025-UP",
       "nameKey": "数据天使-阿尔比零",
       "englishName": "",
       "cardType": "Minion",
@@ -44128,7 +43827,7 @@
       }
     },
     {
-      "id": "MCC-030",
+      "id": "MCC-026",
       "nameKey": "「导师」",
       "englishName": "The Mentor",
       "cardType": "Minion",
@@ -44329,7 +44028,7 @@
       }
     },
     {
-      "id": "MCC-030-UP",
+      "id": "MCC-026-UP",
       "nameKey": "「导师」",
       "englishName": "",
       "cardType": "Minion",
@@ -44546,7 +44245,7 @@
       "health": 1,
       "movement": 1,
       "durability": 0,
-      "rulesText": "本随从需要四张同名卡才能合成升级。",
+      "rulesText": "本随从需要X+1张同名卡才能合成升级，X为其星能消耗。",
       "arrows": [],
       "tribes": [
         "机械"
@@ -44562,7 +44261,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "e4cc4d98d8583fa8efd8b243f23f3551365eeaf1a9a817151f5f7ccce333f9e6",
+        "reviewedDesignHash": "604888d51486eaa1badf7f2b8ea9ff465b3dd658f747bd5a813dbaca15c95c21",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -44575,8 +44274,8 @@
             }
           ],
           "arrowRules": [],
-          "synthesisMaterialCount": 4,
-          "levelCounterKey": "celestial-sprite-level"
+          "levelCounterKey": "celestial-sprite-level",
+          "synthesisMaterialCountFromCost": true
         },
         "keywordTags": [
           "CelestialSprite",
@@ -44604,7 +44303,7 @@
       "health": 1,
       "movement": 1,
       "durability": 0,
-      "rulesText": "合成此卡时：变为天庭机灵普通版，本局游戏中，你的天庭机灵的等级永久+1。",
+      "rulesText": "合成此卡时：变为天庭机灵普通版，本局游戏中，你的天庭机灵的星能消耗永久+1。",
       "arrows": [],
       "tribes": [
         "机械"
@@ -44619,7 +44318,7 @@
       "collectionKind": "NonCollectible",
       "execution": {
         "runtimeSupport": "Implemented",
-        "reviewedDesignHash": "dfe04937384f7a427464c2838a6745f30ea811768a4817ebd9008cb6591f2ca7",
+        "reviewedDesignHash": "189943af44067594a433b6256ec460c09364e9d3b63d57cd8822da06c0661db0",
         "properties": {
           "constructionTarget": null,
           "upgradeToCardIds": [],
@@ -44634,7 +44333,6 @@
             }
           ],
           "arrowRules": [],
-          "synthesisMaterialCount": 4,
           "levelCounterKey": "celestial-sprite-level"
         },
         "keywordTags": [
@@ -44703,7 +44401,7 @@
               }
             ],
             "annotations": {
-              "rawRulesText": "合成此卡时：变为天庭机灵普通版，本局游戏中，你的天庭机灵的等级永久+1。"
+              "rawRulesText": "合成此卡时：变为天庭机灵普通版，本局游戏中，你的天庭机灵的星能消耗永久+1。"
             }
           }
         ]
@@ -46007,7 +45705,7 @@
       "playtestReady": true
     },
     {
-      "id": "MCC-016-UP",
+      "id": "MCC-014-UP",
       "nameKey": "星核超载",
       "englishName": "Star-Core Overload Upgraded",
       "cardType": "Spell",
@@ -46198,6 +45896,500 @@
         ]
       },
       "upgradeOfUid": "d06e4b53-ba45-4f1b-9034-7a7d9773bceb",
+      "playtestReady": true
+    },
+    {
+      "id": "MCC-005-UP",
+      "nameKey": "天庭乐师",
+      "englishName": "Celestial Court Musician Upgraded",
+      "cardType": "Minion",
+      "classId": "MachineHeaven",
+      "rarity": "Rare",
+      "collectable": false,
+      "costResource": "Star",
+      "costAmount": 6,
+      "attack": 5,
+      "health": 8,
+      "movement": 1,
+      "durability": 0,
+      "rulesText": "放置此卡须解放己方场上总计6星能的随从。\n光环：场上的己方机械拥有+2速度，星能消耗大于5的拥有+4速度。",
+      "arrows": [],
+      "tribes": [
+        "机械"
+      ],
+      "tags": [],
+      "artworkKey": "celestial-court-musician-upgraded",
+      "artDescription": "",
+      "artDescriptionNeedsPolish": true,
+      "artRequest": 0,
+      "uid": "33383037-31cf-4f28-9b8c-022219636461",
+      "parentUid": null,
+      "collectionKind": "NonCollectible",
+      "execution": {
+        "runtimeSupport": "Implemented",
+        "reviewedDesignHash": "9720e89cd35630b4141722361d71c2427f4418c47700468892d6b45f03014b7e",
+        "properties": {
+          "constructionTarget": null,
+          "upgradeToCardIds": [],
+          "continuousEffectRefs": [
+            "33383037-31cf-4f28-9b8c-022219636461:speed",
+            "33383037-31cf-4f28-9b8c-022219636461:high-cost-speed"
+          ],
+          "abilityRefs": [],
+          "quantitizedCardTags": [],
+          "arrowRules": [],
+          "placeCost": {
+            "requiredArrowCount": 1,
+            "preparationPlanRef": "33383037-31cf-4f28-9b8c-022219636461:placement:prepare",
+            "costPlanRef": "33383037-31cf-4f28-9b8c-022219636461:placement:cost"
+          },
+          "progressEffects": []
+        },
+        "keywordTags": [],
+        "arrowMode": "Permanent",
+        "abilities": [],
+        "continuousEffects": [
+          {
+            "id": "33383037-31cf-4f28-9b8c-022219636461:speed",
+            "lifetime": "WhileHostInBattlefield",
+            "activeCondition": {
+              "type": "Always"
+            },
+            "affectedScope": {
+              "query": "Battlefield",
+              "filters": [
+                {
+                  "field": "controller",
+                  "op": "Equals",
+                  "value": "HostController"
+                },
+                {
+                  "field": "cardType",
+                  "op": "Equals",
+                  "value": "Minion"
+                },
+                {
+                  "field": "tribes",
+                  "op": "Contains",
+                  "value": "机械"
+                }
+              ]
+            },
+            "contributions": [
+              {
+                "contributionId": "33383037-31cf-4f28-9b8c-022219636461:speed:contribution",
+                "type": "StatModifier",
+                "stat": "Move",
+                "operation": "Add",
+                "value": 2,
+                "modifierLayer": "Modifier"
+              }
+            ]
+          },
+          {
+            "id": "33383037-31cf-4f28-9b8c-022219636461:high-cost-speed",
+            "lifetime": "WhileHostInBattlefield",
+            "activeCondition": {
+              "type": "Always"
+            },
+            "affectedScope": {
+              "query": "Battlefield",
+              "filters": [
+                {
+                  "field": "controller",
+                  "op": "Equals",
+                  "value": "HostController"
+                },
+                {
+                  "field": "cardType",
+                  "op": "Equals",
+                  "value": "Minion"
+                },
+                {
+                  "field": "tribes",
+                  "op": "Contains",
+                  "value": "机械"
+                },
+                {
+                  "field": "originalCost",
+                  "op": "GreaterThan",
+                  "value": 5
+                }
+              ]
+            },
+            "contributions": [
+              {
+                "contributionId": "33383037-31cf-4f28-9b8c-022219636461:high-cost-speed:contribution",
+                "type": "StatModifier",
+                "stat": "Move",
+                "operation": "Add",
+                "value": 2,
+                "modifierLayer": "Modifier"
+              }
+            ]
+          }
+        ],
+        "plans": [
+          {
+            "planVersion": 1,
+            "planId": "33383037-31cf-4f28-9b8c-022219636461:placement:prepare",
+            "steps": [
+              {
+                "elementId": "select-sacrifices",
+                "select": {
+                  "saveAs": "sacrifices",
+                  "valueType": "Card",
+                  "scope": {
+                    "query": "FriendlyBattlefieldCards",
+                    "filters": [
+                      {
+                        "field": "cardType",
+                        "op": "Equals",
+                        "value": "Minion"
+                      },
+                      {
+                        "field": "isHero",
+                        "op": "Equals",
+                        "value": false
+                      }
+                    ]
+                  },
+                  "policy": {
+                    "kind": "PlayerSelect",
+                    "min": 1,
+                    "max": 98,
+                    "canCancel": true,
+                    "minimumTotalCost": 6
+                  }
+                }
+              }
+            ],
+            "annotations": {
+              "rawRulesText": "放置此卡须解放己方场上总计6星能的随从。\n光环：场上的己方机械拥有+2速度，星能消耗大于5的拥有+4速度。",
+              "exports": [
+                "sacrifices"
+              ],
+              "semanticRole": "ActivationPreparation"
+            }
+          },
+          {
+            "planVersion": 1,
+            "planId": "33383037-31cf-4f28-9b8c-022219636461:placement:cost",
+            "steps": [
+              {
+                "elementId": "pay-sacrifices",
+                "apply": {
+                  "package": "CostPayment",
+                  "args": {
+                    "components": [
+                      {
+                        "kind": "SacrificeCards",
+                        "cards": "$sacrifices",
+                        "minimumTotalCost": 6
+                      }
+                    ]
+                  },
+                  "failurePolicy": "AbortPlan",
+                  "cancelPolicy": "AbortPlan"
+                }
+              }
+            ],
+            "annotations": {
+              "rawRulesText": "放置此卡须解放己方场上总计6星能的随从。\n光环：场上的己方机械拥有+2速度，星能消耗大于5的拥有+4速度。",
+              "inputs": [
+                "sacrifices"
+              ],
+              "semanticRole": "CostPlan"
+            }
+          }
+        ]
+      },
+      "upgradeOfUid": "faba227c-aad4-425d-b905-a7c62f14a94e",
+      "playtestReady": true
+    },
+    {
+      "id": "MCC-007-01-UP",
+      "nameKey": "飞升之剑-烬白",
+      "englishName": "Ascended Sword—Jinbai Upgraded",
+      "cardType": "Minion",
+      "classId": "MachineHeaven",
+      "rarity": "Legendary",
+      "collectable": false,
+      "costResource": "Star",
+      "costAmount": 8,
+      "durability": 1,
+      "rulesText": "[圣盾] [耐久度：1] 该随从失去圣盾时：对 3x3 范围内的敌人造成本随从攻击力的伤害。",
+      "arrows": [
+        "NW"
+      ],
+      "tags": [],
+      "artworkKey": "ascended-sword-jinbai-upgraded",
+      "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Legendary derivative Machine Celestial Court mechanical-human minion. Ascended Sword Jinbai must remain unmistakably the same youthful male swordsman as Lost Sword Jinbai: preserve his ash-white hair, masculine anime face, warm gray-blue eyes, slender proportions, and restrained grief, but reveal a fully mechanized humanoid body of pearl-white mechanical ceramic, graphite joints, cobalt armor seams, a luminous cyan chest core, and precise exposed structures beneath the elegant silhouette. Depict the defining combat instant when he crosses impossible distance in a teleporting sword strike: an extreme diagonal composition through a shattered data corridor, Jinbai arriving from background to foreground with one decisive luminous blade arc, compressed speed echoes and broken particles showing displacement rather than duplicate characters. Behind him, several warm translucent scenes from his human life survive briefly in floating memory panes—a lover reaching for his hand, family gathered in an intimate embrace or at a table, friends laughing or training together—then crack, fragment, and dissolve into light as he accelerates away from them. These are emotional background memories, not a counted set and not collectible wisdom objects. Keep Jinbai's face, chest core, sword hand, and decisive slash readable inside the upper square crop; use the lower extension for the fully mechanical body, vanishing-point speed trail, and fading human memories. Singular Legendary transformation moment, dynamic perspective, deep authored hierarchy, crisp anime contours and cel-shaped facial values, premium painterly industrial sci-fi rendering, white-blue ceramic against warm amber memory light and cold deep-space cyan. No giant flying sword, no four-part diagram, no literal cards. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
+      "artDescriptionNeedsPolish": false,
+      "artRequest": 0,
+      "attack": 8,
+      "health": 8,
+      "movement": 6,
+      "tribes": [
+        "机械",
+        "人类"
+      ],
+      "uid": "3ceab3f3-c57c-4717-89db-eace36bcba16",
+      "parentUid": null,
+      "collectionKind": "NonCollectible",
+      "execution": {
+        "runtimeSupport": "Implemented",
+        "reviewedDesignHash": "4a32e82d2a6df8de13c293197bbf9679fb5c20e5ec571e77e80ce62c1ed64408",
+        "properties": {
+          "constructionTarget": null,
+          "upgradeToCardIds": [],
+          "continuousEffectRefs": [
+            "3ceab3f3-c57c-4717-89db-eace36bcba16:shield-loss"
+          ],
+          "abilityRefs": [],
+          "quantitizedCardTags": [],
+          "arrowRules": []
+        },
+        "keywordTags": [
+          "DivineShield"
+        ],
+        "arrowMode": "Permanent",
+        "abilities": [],
+        "continuousEffects": [
+          {
+            "id": "3ceab3f3-c57c-4717-89db-eace36bcba16:shield-loss",
+            "lifetime": "WhileHostInBattlefield",
+            "activeCondition": {
+              "type": "Always"
+            },
+            "affectedScope": {
+              "query": "Self",
+              "host": "Host"
+            },
+            "contributions": [
+              {
+                "type": "TriggeredEffect",
+                "contributionId": "3ceab3f3-c57c-4717-89db-eace36bcba16:shield-loss:contribution",
+                "triggeredEffect": {
+                  "id": "3ceab3f3-c57c-4717-89db-eace36bcba16:shield-loss:trigger",
+                  "trigger": {
+                    "type": "Passive",
+                    "eventKind": "StatusRemoved",
+                    "subject": "Self",
+                    "listenScope": "Self",
+                    "priority": 0,
+                    "filters": [
+                      {
+                        "kind": "StatusId",
+                        "statusId": "DivineShield"
+                      }
+                    ]
+                  },
+                  "bodyPlanRef": "3ceab3f3-c57c-4717-89db-eace36bcba16:shield-loss:body"
+                }
+              }
+            ]
+          }
+        ],
+        "plans": [
+          {
+            "planVersion": 1,
+            "planId": "3ceab3f3-c57c-4717-89db-eace36bcba16:shield-loss:body",
+            "steps": [
+              {
+                "elementId": "select-targets",
+                "select": {
+                  "saveAs": "targets",
+                  "valueType": "Entity",
+                  "scope": {
+                    "query": "Rectangular",
+                    "width": 3,
+                    "height": 3,
+                    "filters": [
+                      {
+                        "field": "controller",
+                        "op": "IsOpponentOf",
+                        "value": "SourceController"
+                      },
+                      {
+                        "field": "cardType",
+                        "op": "Equals",
+                        "value": "Minion"
+                      }
+                    ]
+                  },
+                  "policy": {
+                    "kind": "All",
+                    "min": 0,
+                    "max": 98,
+                    "canCancel": false
+                  }
+                }
+              },
+              {
+                "elementId": "damage-nearby",
+                "apply": {
+                  "package": "DamageBatch",
+                  "args": {
+                    "targets": "$targets",
+                    "amount": {
+                      "call": {
+                        "name": "EffectValue",
+                        "args": [
+                          {
+                            "call": {
+                              "name": "CardAttribute",
+                              "args": [
+                                {
+                                  "var": "source"
+                                }
+                              ],
+                              "metadata": {
+                                "stat": "Attack"
+                              }
+                            }
+                          }
+                        ],
+                        "metadata": {
+                          "kind": "Damage"
+                        }
+                      }
+                    },
+                    "damageType": "Effect"
+                  }
+                }
+              }
+            ],
+            "annotations": {
+              "rawRulesText": "[圣盾] [耐久度：1] 该随从失去圣盾时：对 3x3 范围内的敌人造成本随从攻击力的伤害。"
+            }
+          }
+        ]
+      },
+      "upgradeOfUid": "5121261f-8b88-4bb0-b882-717b44188f74",
+      "playtestReady": true
+    },
+    {
+      "id": "MCC-007-UP",
+      "nameKey": "迷离之剑-烬白",
+      "englishName": "Lost Sword—Jinbai Upgraded",
+      "cardType": "Minion",
+      "classId": "MachineHeaven",
+      "rarity": "Legendary",
+      "collectable": false,
+      "costResource": "Star",
+      "costAmount": 8,
+      "durability": 0,
+      "rulesText": "该卡牌因放置随从被解放后，令该随从获得「死亡时：在对应位置召唤升级版飞升之剑-烬白」。",
+      "arrows": [],
+      "tags": [],
+      "artworkKey": "lost-sword-jinbai-upgraded",
+      "artDescription": "Standalone vertical game artwork for Time-Block Hero, portrait 5:8 composition, Legendary Machine Celestial Court human minion. Lost Sword Jinbai is an iconic youthful male swordsman and one of the last voluntarily uploaded humans: a slender ash-white-haired anime boy with a beautiful but unmistakably masculine face, warm gray-blue eyes carrying restrained grief, and a mostly human silhouette. His layered white, graphite, and muted cobalt technical coat subtly fuses a short martial jacket with practical industrial sci-fi tailoring; only restrained synthetic seams at the neck and hands hint that his consciousness now inhabits an engineered body. He carries one elegant long monomolecular sword with a dark mechanical sheath. Depict a tense quiet instant before a duel on a wind-swept bridge inside the drifting server city: Jinbai stands in three-quarter profile with the blade only partly drawn, coat and pale hair lifting in artificial wind, his gaze fixed beyond frame. Keep his face, sword hand, and the first luminous edge of the blade readable inside the upper square crop; use the lower extension for his grounded stance, coat tails, and receding server architecture. Legendary character portrait with a singular readable silhouette, emotional clarity, authored anime linework, cel-shaped facial values, premium painterly industrial sci-fi finish, cool white-blue palette with one restrained warm human light. Show only the defining image of the young swordsman: no four wisdom objects, no counted set of memory fragments, no transformation diagram, no duplicate bodies, and no literal card mechanics. Artwork only; no readable text, logo, watermark, UI, card frame, decorative border, arrows, cost, or stat icons.",
+      "artDescriptionNeedsPolish": false,
+      "artRequest": 0,
+      "attack": 8,
+      "health": 8,
+      "movement": 6,
+      "tribes": [
+        "人类"
+      ],
+      "uid": "7a29c1c6-2559-467c-97d2-e7981134fb1e",
+      "parentUid": null,
+      "collectionKind": "NonCollectible",
+      "execution": {
+        "runtimeSupport": "Implemented",
+        "reviewedDesignHash": "7f643561a3ed3722c807a580db3e71858f86758ec688620107d9919382b8052d",
+        "properties": {
+          "constructionTarget": null,
+          "upgradeToCardIds": [],
+          "continuousEffectRefs": [
+            "7a29c1c6-2559-467c-97d2-e7981134fb1e:sacrifice"
+          ],
+          "abilityRefs": [],
+          "quantitizedCardTags": [],
+          "arrowRules": []
+        },
+        "keywordTags": [],
+        "arrowMode": "Permanent",
+        "abilities": [],
+        "continuousEffects": [
+          {
+            "id": "7a29c1c6-2559-467c-97d2-e7981134fb1e:sacrifice",
+            "lifetime": "WhileHostInBattlefield",
+            "activeCondition": {
+              "type": "Always"
+            },
+            "affectedScope": {
+              "query": "Self",
+              "host": "Host"
+            },
+            "contributions": [
+              {
+                "type": "TriggeredEffect",
+                "contributionId": "7a29c1c6-2559-467c-97d2-e7981134fb1e:sacrifice:contribution",
+                "triggeredEffect": {
+                  "id": "7a29c1c6-2559-467c-97d2-e7981134fb1e:sacrifice:trigger",
+                  "trigger": {
+                    "type": "Passive",
+                    "eventKind": "PlacementSacrificed",
+                    "subject": "Self",
+                    "listenScope": "Self",
+                    "priority": 0,
+                    "filters": []
+                  },
+                  "bodyPlanRef": "7a29c1c6-2559-467c-97d2-e7981134fb1e:sacrifice:body",
+                  "executionTiming": "Slow"
+                }
+              }
+            ]
+          }
+        ],
+        "plans": [
+          {
+            "planId": "7a29c1c6-2559-467c-97d2-e7981134fb1e:sacrifice:body",
+            "planVersion": 1,
+            "steps": [
+              {
+                "elementId": "grant-death",
+                "apply": {
+                  "package": "GrantTriggeredEffect",
+                  "args": {
+                    "target": "$event.target",
+                    "id": "7a29c1c6-2559-467c-97d2-e7981134fb1e:granted-death",
+                    "eventKind": "UnitDied",
+                    "bodyPlanRef": "7a29c1c6-2559-467c-97d2-e7981134fb1e:granted-death:body"
+                  }
+                }
+              }
+            ],
+            "annotations": {
+              "rawRulesText": "该卡牌因放置随从被解放后，令该随从获得「死亡时：在对应位置召唤升级版飞升之剑-烬白」。"
+            }
+          },
+          {
+            "planId": "7a29c1c6-2559-467c-97d2-e7981134fb1e:granted-death:body",
+            "planVersion": 1,
+            "steps": [
+              {
+                "elementId": "summon",
+                "apply": {
+                  "package": "CreateCard",
+                  "args": {
+                    "cardId": "3ceab3f3-c57c-4717-89db-eace36bcba16",
+                    "destinationZone": "Battlefield",
+                    "destinationGrid": "$event.death.grid",
+                    "quantity": 1
+                  }
+                }
+              }
+            ],
+            "annotations": {
+              "rawRulesText": "该卡牌因放置随从被解放后，令该随从获得「死亡时：在对应位置召唤升级版飞升之剑-烬白」。"
+            }
+          }
+        ]
+      },
+      "upgradeOfUid": "c1a2c9af-3f22-4f77-993c-c6e4b1732695",
       "playtestReady": true
     }
   ],
@@ -46932,7 +47124,7 @@
         "src": "./assets/card-art/mira-10k/mira-10k-02.png"
       }
     ],
-    "MCC-009": [
+    "MCC-028": [
       {
         "id": "borrowed-time-mayfly-01",
         "src": "./assets/card-art/borrowed-time-mayfly/borrowed-time-mayfly-01.png"
@@ -46940,29 +47132,29 @@
     ],
     "MCC-009-01": [
       {
-        "id": "ascended-sword-jinbai-01",
-        "src": "./assets/card-art/ascended-sword-jinbai/ascended-sword-jinbai-01.png"
+        "id": "swarm-drone-phantom-01",
+        "src": "./assets/card-art/swarm-drone-phantom/swarm-drone-phantom-01.png"
       }
     ],
-    "MCC-014": [
+    "MCC-012": [
       {
         "id": "defensive-barrage-01",
         "src": "./assets/card-art/defensive-barrage/defensive-barrage-01.png"
       }
     ],
-    "MCC-015": [
+    "MCC-013": [
       {
         "id": "star-energy-recirculation-module-01",
         "src": "./assets/card-art/star-energy-recirculation-module/star-energy-recirculation-module-01.png"
       }
     ],
-    "MCC-016": [
+    "MCC-014": [
       {
         "id": "star-core-overload-01",
         "src": "./assets/card-art/star-core-overload/star-core-overload-01.png"
       }
     ],
-    "MCC-017": [
+    "MCC-015": [
       {
         "id": "sprite-boot-sequence-01",
         "src": "./assets/card-art/sprite-boot-sequence/sprite-boot-sequence-01.png"
@@ -46972,19 +47164,19 @@
         "src": "./assets/card-art/sprite-boot-sequence/sprite-boot-sequence-02.png"
       }
     ],
-    "MCC-018": [
+    "MCC-016": [
       {
         "id": "multi-agent-warlock-01",
         "src": "./assets/card-art/multi-agent-warlock/multi-agent-warlock-01.png"
       }
     ],
-    "MCC-019": [
+    "MCC-029": [
       {
         "id": "scaling-law-01",
         "src": "./assets/card-art/scaling-law/scaling-law-01.png"
       }
     ],
-    "MCC-020": [
+    "MCC-022": [
       {
         "id": "angel-starlight-enlightener-01",
         "src": "./assets/card-art/angel-starlight-enlightener/angel-starlight-enlightener-01.png"
@@ -47022,7 +47214,7 @@
         "src": "./assets/card-art/celestial-mcp-nexus/celestial-mcp-nexus-01.png"
       }
     ],
-    "MCC-006": [
+    "MCC-030": [
       {
         "id": "swarm-overmind-emilys-05",
         "src": "./assets/card-art/swarm-overmind-emilys/swarm-overmind-emilys-05.png"
@@ -47036,31 +47228,31 @@
         "src": "./assets/card-art/swarm-overmind-emilys/swarm-overmind-emilys-07.png"
       }
     ],
-    "MCC-007": [
+    "MCC-006": [
       {
         "id": "beyond-the-radix-01",
         "src": "./assets/card-art/beyond-the-radix/beyond-the-radix-01.png"
       }
     ],
-    "MCC-008": [
+    "MCC-007": [
       {
         "id": "lost-sword-jinbai-01",
         "src": "./assets/card-art/lost-sword-jinbai/lost-sword-jinbai-01.png"
       }
     ],
-    "MCC-010": [
+    "MCC-008": [
       {
         "id": "angel-frontline-commander-02",
         "src": "./assets/card-art/angel-frontline-commander/angel-frontline-commander-02.png"
       }
     ],
-    "MCC-011": [
+    "MCC-009": [
       {
         "id": "swarm-drone-01",
         "src": "./assets/card-art/swarm-drone/swarm-drone-01.png"
       }
     ],
-    "MCC-012": [
+    "MCC-010": [
       {
         "id": "angel-home-guardian-01",
         "src": "./assets/card-art/angel-home-guardian/angel-home-guardian-01.png"
@@ -47528,19 +47720,13 @@
         "src": "./assets/card-art/aggregate-of-longing/aggregate-of-longing-01.png"
       }
     ],
-    "MCC-008-01": [
+    "MCC-007-01": [
       {
         "id": "ascended-sword-jinbai-01",
         "src": "./assets/card-art/ascended-sword-jinbai/ascended-sword-jinbai-01.png"
       }
     ],
-    "MCC-011-01": [
-      {
-        "id": "swarm-drone-phantom-01",
-        "src": "./assets/card-art/swarm-drone-phantom/swarm-drone-phantom-01.png"
-      }
-    ],
-    "MCC-021": [
+    "MCC-017": [
       {
         "id": "machine-reawakening-01",
         "src": "./assets/card-art/machine-reawakening/machine-reawakening-01.png"
@@ -47550,19 +47736,19 @@
         "src": "./assets/card-art/machine-reawakening/machine-reawakening-02.png"
       }
     ],
-    "MCC-022": [
+    "MCC-018": [
       {
         "id": "a-miners-last-light-01",
         "src": "./assets/card-art/a-miners-last-light/a-miners-last-light-01.png"
       }
     ],
-    "MCC-023": [
+    "MCC-027": [
       {
         "id": "burst-distillation-01",
         "src": "./assets/card-art/burst-distillation/burst-distillation-01.png"
       }
     ],
-    "MCC-024": [
+    "MCC-019": [
       {
         "id": "assault-retrofit-01",
         "src": "./assets/card-art/assault-retrofit/assault-retrofit-01.png"
@@ -47576,13 +47762,13 @@
         "src": "./assets/card-art/assault-retrofit/assault-retrofit-03.png"
       }
     ],
-    "MCC-024-01": [
+    "MCC-019-01": [
       {
         "id": "celestial-sprite-assault-form-01",
         "src": "./assets/card-art/celestial-sprite-assault-form/celestial-sprite-assault-form-01.png"
       }
     ],
-    "MCC-025": [
+    "MCC-020": [
       {
         "id": "bulwark-retrofit-01",
         "src": "./assets/card-art/bulwark-retrofit/bulwark-retrofit-01.png"
@@ -47596,13 +47782,13 @@
         "src": "./assets/card-art/bulwark-retrofit/bulwark-retrofit-03.png"
       }
     ],
-    "MCC-025-01": [
+    "MCC-020-01": [
       {
         "id": "celestial-sprite-bulwark-form-01",
         "src": "./assets/card-art/celestial-sprite-bulwark-form/celestial-sprite-bulwark-form-01.png"
       }
     ],
-    "MCC-026": [
+    "MCC-021": [
       {
         "id": "command-retrofit-01",
         "src": "./assets/card-art/command-retrofit/command-retrofit-01.png"
@@ -47616,13 +47802,13 @@
         "src": "./assets/card-art/command-retrofit/command-retrofit-03.png"
       }
     ],
-    "MCC-026-01": [
+    "MCC-021-01": [
       {
         "id": "celestial-sprite-command-form-01",
         "src": "./assets/card-art/celestial-sprite-command-form/celestial-sprite-command-form-01.png"
       }
     ],
-    "MCC-027": [
+    "MCC-023": [
       {
         "id": "upper-angel-turret-roamer-01",
         "src": "./assets/card-art/upper-angel-turret-roamer/upper-angel-turret-roamer-01.png"
@@ -47632,13 +47818,13 @@
         "src": "./assets/card-art/upper-angel-turret-roamer/upper-angel-turret-roamer-02.png"
       }
     ],
-    "MCC-028": [
+    "MCC-024": [
       {
         "id": "upper-angel-oracle-01",
         "src": "./assets/card-art/upper-angel-oracle/upper-angel-oracle-01.png"
       }
     ],
-    "MCC-029": [
+    "MCC-025": [
       {
         "id": "albi-zero-data-angel-01",
         "src": "./assets/card-art/albi-zero-data-angel/albi-zero-data-angel-01.png"
@@ -47648,7 +47834,7 @@
         "src": "./assets/card-art/albi-zero-data-angel/albi-zero-data-angel-02.png"
       }
     ],
-    "MCC-030": [
+    "MCC-026": [
       {
         "id": "the-mentor-01",
         "src": "./assets/card-art/the-mentor/the-mentor-01.png"
@@ -47664,7 +47850,7 @@
         "src": "./assets/card-art/celestial-sprite/celestial-sprite-02.png"
       }
     ],
-    "MCC-013": [
+    "MCC-011": [
       {
         "id": "stellar-acceleration-01",
         "src": "./assets/card-art/stellar-acceleration/stellar-acceleration-01.png"
@@ -47777,25 +47963,25 @@
     "SA-019": "veteran-explorer-04",
     "MCC-005": "celestial-court-musician-01",
     "MCC-000": "mira-10k-02",
-    "MCC-009": "borrowed-time-mayfly-01",
-    "MCC-009-01": "ascended-sword-jinbai-01",
-    "MCC-014": "defensive-barrage-01",
-    "MCC-015": "star-energy-recirculation-module-01",
-    "MCC-016": "star-core-overload-01",
-    "MCC-017": "sprite-boot-sequence-02",
-    "MCC-018": "multi-agent-warlock-01",
-    "MCC-019": "scaling-law-01",
-    "MCC-020": "angel-starlight-enlightener-03",
+    "MCC-028": "borrowed-time-mayfly-01",
+    "MCC-009-01": "swarm-drone-phantom-01",
+    "MCC-012": "defensive-barrage-01",
+    "MCC-013": "star-energy-recirculation-module-01",
+    "MCC-014": "star-core-overload-01",
+    "MCC-015": "sprite-boot-sequence-02",
+    "MCC-016": "multi-agent-warlock-01",
+    "MCC-029": "scaling-law-01",
+    "MCC-022": "angel-starlight-enlightener-03",
     "MCC-001": "flash-of-insight-01",
     "MCC-002": "training-service-swarm-01",
     "MCC-003": "starlight-transit-pipeline-01",
     "MCC-004": "celestial-mcp-nexus-01",
-    "MCC-006": "swarm-overmind-emilys-05",
-    "MCC-007": "beyond-the-radix-01",
-    "MCC-008": "lost-sword-jinbai-01",
-    "MCC-010": "angel-frontline-commander-02",
-    "MCC-011": "swarm-drone-01",
-    "MCC-012": "angel-home-guardian-01",
+    "MCC-030": "swarm-overmind-emilys-05",
+    "MCC-006": "beyond-the-radix-01",
+    "MCC-007": "lost-sword-jinbai-01",
+    "MCC-008": "angel-frontline-commander-02",
+    "MCC-009": "swarm-drone-01",
+    "MCC-010": "angel-home-guardian-01",
     "FNG-036": "domain-shield-01",
     "FNG-037": "armor-quartermaster-01",
     "FNG-038": "dawn-of-the-frontline-02",
@@ -47864,23 +48050,22 @@
     "FNG-EV-039": "traceless-existence-erasure-01",
     "SA-021": "vivian-the-phantom-02",
     "SA-022": "aggregate-of-longing-01",
-    "MCC-008-01": "ascended-sword-jinbai-01",
-    "MCC-011-01": "swarm-drone-phantom-01",
-    "MCC-021": "machine-reawakening-02",
-    "MCC-022": "a-miners-last-light-01",
-    "MCC-023": "burst-distillation-01",
-    "MCC-024": "assault-retrofit-03",
-    "MCC-024-01": "celestial-sprite-assault-form-01",
-    "MCC-025": "bulwark-retrofit-03",
-    "MCC-025-01": "celestial-sprite-bulwark-form-01",
-    "MCC-026": "command-retrofit-03",
-    "MCC-026-01": "celestial-sprite-command-form-01",
-    "MCC-027": "upper-angel-turret-roamer-02",
-    "MCC-028": "upper-angel-oracle-01",
-    "MCC-029": "albi-zero-data-angel-02",
-    "MCC-030": "the-mentor-02",
+    "MCC-007-01": "ascended-sword-jinbai-01",
+    "MCC-017": "machine-reawakening-02",
+    "MCC-018": "a-miners-last-light-01",
+    "MCC-027": "burst-distillation-01",
+    "MCC-019": "assault-retrofit-03",
+    "MCC-019-01": "celestial-sprite-assault-form-01",
+    "MCC-020": "bulwark-retrofit-03",
+    "MCC-020-01": "celestial-sprite-bulwark-form-01",
+    "MCC-021": "command-retrofit-03",
+    "MCC-021-01": "celestial-sprite-command-form-01",
+    "MCC-023": "upper-angel-turret-roamer-02",
+    "MCC-024": "upper-angel-oracle-01",
+    "MCC-025": "albi-zero-data-angel-02",
+    "MCC-026": "the-mentor-02",
     "MCC-UN-001": "celestial-sprite-02",
-    "MCC-013": "stellar-acceleration-01"
+    "MCC-011": "stellar-acceleration-01"
   },
   "customRaces": [
     "机械",
